@@ -1,0 +1,148 @@
+[
+  {
+    "step": 0,
+    "n_train": 7117,
+    "dev_macro_f1": 0.4674,
+    "dev_acc": 0.7728
+  },
+  {
+    "step": 1,
+    "n_train": 7213,
+    "n_new": 96,
+    "dev_macro_f1": 0.5018,
+    "dev_acc": 0.7835
+  },
+  {
+    "step": 2,
+    "n_train": 7309,
+    "n_new": 96,
+    "dev_macro_f1": 0.4235,
+    "dev_acc": 0.7809
+  },
+  {
+    "step": 3,
+    "n_train": 7405,
+    "n_new": 96,
+    "dev_macro_f1": 0.416,
+    "dev_acc": 0.7826
+  },
+  {
+    "step": 4,
+    "n_train": 7501,
+    "n_new": 96,
+    "dev_macro_f1": 0.5175,
+    "dev_acc": 0.7826
+  },
+  {
+    "step": 5,
+    "n_train": 7597,
+    "n_new": 96,
+    "dev_macro_f1": 0.4412,
+    "dev_acc": 0.7898
+  },
+  {
+    "step": 6,
+    "n_train": 7693,
+    "n_new": 96,
+    "dev_macro_f1": 0.4789,
+    "dev_acc": 0.7853
+  },
+  {
+    "step": 7,
+    "n_train": 7789,
+    "n_new": 96,
+    "dev_macro_f1": 0.4895,
+    "dev_acc": 0.7826
+  },
+  {
+    "step": 8,
+    "n_train": 7885,
+    "n_new": 96,
+    "dev_macro_f1": 0.4737,
+    "dev_acc": 0.7424
+  },
+  {
+    "step": 9,
+    "n_train": 7981,
+    "n_new": 96,
+    "dev_macro_f1": 0.4515,
+    "dev_acc": 0.771
+  },
+  {
+    "step": 10,
+    "n_train": 8077,
+    "n_new": 96,
+    "dev_macro_f1": 0.4139,
+    "dev_acc": 0.7853
+  },
+  {
+    "step": 11,
+    "n_train": 8173,
+    "n_new": 96,
+    "dev_macro_f1": 0.4499,
+    "dev_acc": 0.7844
+  },
+  {
+    "step": 12,
+    "n_train": 8269,
+    "n_new": 96,
+    "dev_macro_f1": 0.438,
+    "dev_acc": 0.7665
+  },
+  {
+    "step": 13,
+    "n_train": 8365,
+    "n_new": 96,
+    "dev_macro_f1": 0.4821,
+    "dev_acc": 0.7755
+  },
+  {
+    "step": 14,
+    "n_train": 8461,
+    "n_new": 96,
+    "dev_macro_f1": 0.4409,
+    "dev_acc": 0.7683
+  },
+  {
+    "step": 15,
+    "n_train": 8557,
+    "n_new": 96,
+    "dev_macro_f1": 0.4208,
+    "dev_acc": 0.7925
+  },
+  {
+    "step": 16,
+    "n_train": 8653,
+    "n_new": 96,
+    "dev_macro_f1": 0.4436,
+    "dev_acc": 0.771
+  },
+  {
+    "step": 17,
+    "n_train": 8749,
+    "n_new": 96,
+    "dev_macro_f1": 0.4453,
+    "dev_acc": 0.7719
+  },
+  {
+    "step": 18,
+    "n_train": 8845,
+    "n_new": 96,
+    "dev_macro_f1": 0.4656,
+    "dev_acc": 0.7728
+  },
+  {
+    "step": 19,
+    "n_train": 8941,
+    "n_new": 96,
+    "dev_macro_f1": 0.4396,
+    "dev_acc": 0.7943
+  },
+  {
+    "step": 20,
+    "n_train": 9037,
+    "n_new": 96,
+    "dev_macro_f1": 0.421,
+    "dev_acc": 0.7665
+  }
+]

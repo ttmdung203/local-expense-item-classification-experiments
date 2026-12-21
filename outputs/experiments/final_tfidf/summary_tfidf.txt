@@ -1,0 +1,76 @@
+============================================================
+TF-IDF char(2-5) + logreg
+============================================================
+[CONFIG] selected on dev: C=30 class_weight=balanced dev_macro_f1=0.5477 dev_acc=0.7987
+  train=7117 dev=1118 test=2622  test_infer_ms_per_item=0.0008 (CPU)
+  n_features    : 76267
+  total_params  : 762680
+  train_seconds : 3.71
+  (train_seconds = TF-IDF fit + final classifier fit, CPU; excludes the dev grid search)
+[OVERALL ACCURACY]
+  accuracy    : 0.7822
+  macro F1    : 0.3413
+  weighted F1 : 0.7638
+  macro F1 (9 categories, test support > 0)   : 0.4551
+[CLASSIFICATION REPORT]
+                                    precision    recall  f1-score   support
+
+                 Food and beverage       0.82      0.92      0.87      1860
+                         Groceries       0.60      0.54      0.57       409
+                    Transportation       0.63      0.45      0.52        38
+                          Shopping       0.65      0.38      0.48       165
+                     Entertainment       1.00      0.29      0.44         7
+Health, Wellness and Personal Care       0.86      0.24      0.37        51
+                           Housing       0.00      0.00      0.00         0
+                         Utilities       1.00      0.33      0.50         6
+                         Education       0.00      0.00      0.00         0
+                            Travel       0.00      0.00      0.00         0
+                         Financial       0.00      0.00      0.00         1
+                             Other       0.73      0.22      0.34        85
+
+                          accuracy                           0.78      2622
+                         macro avg       0.52      0.28      0.34      2622
+                      weighted avg       0.77      0.78      0.76      2622
+
+[SEEN vs UNSEEN ITEM NAMES (relative to the training records used)]
+  seen  : n=  362  acc=0.9972  macro F1 (classes with support, k=6)=0.9974
+  unseen: n= 2260  acc=0.7478  macro F1 (classes with support, k=9)=0.4004
+
+============================================================
+TF-IDF char(2-5) + linsvc
+============================================================
+[CONFIG] selected on dev: C=10 class_weight=None dev_macro_f1=0.5504 dev_acc=0.7987
+  train=7117 dev=1118 test=2622  test_infer_ms_per_item=0.0007 (CPU)
+  n_features    : 76267
+  total_params  : 762680
+  train_seconds : 0.59
+  (train_seconds = TF-IDF fit + final classifier fit, CPU; excludes the dev grid search)
+[OVERALL ACCURACY]
+  accuracy    : 0.7895
+  macro F1    : 0.3177
+  weighted F1 : 0.7632
+  macro F1 (9 categories, test support > 0)   : 0.4235
+[CLASSIFICATION REPORT]
+                                    precision    recall  f1-score   support
+
+                 Food and beverage       0.81      0.95      0.88      1860
+                         Groceries       0.68      0.48      0.56       409
+                    Transportation       0.70      0.50      0.58        38
+                          Shopping       0.67      0.33      0.45       165
+                     Entertainment       1.00      0.29      0.44         7
+Health, Wellness and Personal Care       0.73      0.22      0.33        51
+                           Housing       0.00      0.00      0.00         0
+                         Utilities       1.00      0.17      0.29         6
+                         Education       0.00      0.00      0.00         0
+                            Travel       0.00      0.00      0.00         0
+                         Financial       0.00      0.00      0.00         1
+                             Other       0.65      0.18      0.28        85
+
+                          accuracy                           0.79      2622
+                         macro avg       0.52      0.26      0.32      2622
+                      weighted avg       0.77      0.79      0.76      2622
+
+[SEEN vs UNSEEN ITEM NAMES (relative to the training records used)]
+  seen  : n=  362  acc=1.0000  macro F1 (classes with support, k=6)=1.0000
+  unseen: n= 2260  acc=0.7558  macro F1 (classes with support, k=9)=0.3557
+

@@ -1,0 +1,92 @@
+============================================================
+bert-base-uncased + PGKD (new dev protocol) — EICD
+============================================================
+
+[CONFIG]
+  checkpoint    : bert-base-uncased
+  seed          : 46
+  lr            : 0.0001
+  epochs_per_step: 5
+  batch_size    : 16
+  use_rules     : False
+  num_kd_steps  : 20
+  pgkd_batch_size: 96
+  patience_limit: 15
+  teacher_model : claude-sonnet-5
+  train_file    : dev_split_s42/train_sub.jsonl
+  dev_file      : dev_split_s42/dev.jsonl
+  model_selection: dev_macro_f1 (within run and across KD steps)
+  best_step     : 15
+  best_dev_macro_f1: 0.5687
+  n_synthetic_total: 1920
+  n_synthetic_in_best_model: 1440
+  train_seconds_total: 11056.5
+  test_infer_ms_per_item: 1.066
+
+[OVERALL ACCURACY]
+  accuracy    : 0.7574
+
+  macro F1    : 0.3389
+  weighted F1 : 0.7514
+
+[CLASSIFICATION REPORT]
+                                    precision    recall  f1-score   support
+
+                 Food and beverage       0.84      0.88      0.86      1860
+                         Groceries       0.56      0.49      0.52       409
+                    Transportation       0.56      0.53      0.54        38
+                          Shopping       0.52      0.44      0.48       165
+                     Entertainment       1.00      0.29      0.44         7
+Health, Wellness and Personal Care       0.48      0.49      0.49        51
+                           Housing       0.00      0.00      0.00         0
+                         Utilities       0.67      0.33      0.44         6
+                         Education       0.00      0.00      0.00         0
+                            Travel       0.00      0.00      0.00         0
+                         Financial       0.00      0.00      0.00         1
+                             Other       0.34      0.26      0.29        85
+
+                          accuracy                           0.76      2622
+                         macro avg       0.41      0.31      0.34      2622
+                      weighted avg       0.75      0.76      0.75      2622
+
+[CONFUSION MATRIX]
+                              Food and b  Groceries   Transporta  Shopping    Entertainm  Health, We  Housing     Utilities   Education   Travel      Financial   Other     
+Food and beverage             1643        128         13          40          0           8           1           0           0           0           0           27        
+Groceries                     185         200         0           13          0           3           0           0           0           0           2           6         
+Transportation                9           1           20          2           0           2           0           0           0           0           1           3         
+Shopping                      57          16          1           72          0           11          1           1           0           0           1           5         
+Entertainment                 2           2           0           1           2           0           0           0           0           0           0           0         
+Health, Wellness and Persona  10          8           0           5           0           25          0           0           1           0           0           2         
+Housing                       0           0           0           0           0           0           0           0           0           0           0           0         
+Utilities                     4           0           0           0           0           0           0           2           0           0           0           0         
+Education                     0           0           0           0           0           0           0           0           0           0           0           0         
+Travel                        0           0           0           0           0           0           0           0           0           0           0           0         
+Financial                     1           0           0           0           0           0           0           0           0           0           0           0         
+Other                         43          3           2           5           0           3           1           0           0           0           6           22        
+
+[DISTRIBUTION COMPARISON — TEST SET]
+Category                           True  Predicted
+--------------------------------------------------
+Food and beverage                  1860       1954
+Groceries                           409        358
+Transportation                       38         36
+Shopping                            165        138
+Entertainment                         7          2
+Health, Wellness and Personal Care       51         52
+Housing                               0          3
+Utilities                             6          3
+Education                             0          1
+Travel                                0          0
+Financial                             1         10
+Other                                85         65
+
+[MACRO F1 — ZERO-SUPPORT ADJUSTED]
+  macro F1 (all 12 categories)                 : 0.3389
+  macro F1 (9 categories, test support > 0)   : 0.4518
+
+[SEEN vs UNSEEN ITEM NAMES (relative to the REAL training records)]
+  seen  : n=  362  acc=0.9945  macro F1 (classes with support, k=6)=0.9853
+  unseen: n= 2260  acc=0.7195  macro F1 (classes with support, k=9)=0.4034
+
+[CONTAMINATION CHECK]
+  test items whose exact name was generated by the teacher: 0/2622

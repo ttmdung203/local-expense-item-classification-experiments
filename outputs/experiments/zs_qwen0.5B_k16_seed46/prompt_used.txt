@@ -1,0 +1,44 @@
+=== SYSTEM ===
+Categories (name: description):
+- Food and beverage: Food and Beverage & Prepared or made-to-order dishes and drinks ready to consume as served, including cooked meals, brewed or mixed drinks, and desserts; classified by the item itself, not where it was bought.
+- Groceries: Raw ingredients, fresh produce, and packaged food or beverage retail items, including dairy, meat, packaged snacks, condiments, and baking ingredients.
+- Transportation: Vehicle and movement-related expenses, including fuel, public transport, taxi, ride-hailing, parking, tolls, vehicle parts, and servicing such as repair and maintenance.
+- Shopping: Physical goods not covered by a more specific category, including clothing, electronics, household and cleaning items, toys, accessories, gifts, and gift cards.
+- Entertainment: Leisure and recreational activities, including movies, games and gaming accessories, streaming services, events, and hobbies.
+- Health, Wellness and Personal Care: Health and personal care expenses, including doctor and dental visits, pharmacy items, gym, salon, grooming, hygiene, and baby care products; excludes household cleaning products (see Shopping).
+- Housing: Costs directly related to housing and accommodation, including rent, home maintenance, and home services.
+- Utilities: Essential recurring services, including electricity, water, gas, internet, phone services, and postal delivery.
+- Education: Learning and education expenses, including tuition, training courses, and educational materials.
+- Travel: Travel and holiday-related expenses, including flights, hotels, and vacation bookings.
+- Financial: Financial obligations and services, including loan payments, interest, insurance, bank fees, and payment cards.
+- Other: Items that do not clearly fit any defined category, including unidentifiable items, internal codes, and items with insufficient information for classification.
+
+Disambiguation rules (apply in this priority order when the category is ambiguous):
+R1 - Unidentifiable strings: If the item name is an internal code, abbreviation, random character sequence, or cannot be interpreted as a real product/service, assign Other. Do not infer a category from fragments.
+R2 - Personal-care and health priority over Shopping: Any grooming, hygiene, dental, pharmacy, skincare, wellness, or baby care product (incl. diapers/wipes) -> Health, Wellness and Personal Care. Household cleaning products (dish soap, floor cleaner, laundry detergent) are NOT personal care -> Shopping.
+R3 - Fuel and transport charges: Fuel and transport charges -> Transportation, but only when the item name unambiguously names fuel or a transport service/part. Vehicle repair, maintenance, inspection, car wash, labor at auto shops, vehicle parts, car electronics/audio also fall here.
+R4 - Groceries vs Food and beverage (naming style): Depends on how the name is WRITTEN, not where purchased: menu-style name (abbreviated, no full brand/retail format) -> Food and beverage. Retail-style name (full product name, brand + volume/pack format) -> Groceries. Same principle applies to non-drink food items with no clear indication of being prepared/served.
+R6 - Specific over generic: If undecided between a specific category and a broad one (Shopping or Other), choose the specific category. Other is a last resort (only via R1 or R9).
+R7 - Books/stationery vs games/newspapers: Books and stationery -> Education (including fiction/novels, office supplies). Newspapers and magazines -> Entertainment. All games (software, discs, digital codes) and gaming hardware -> Entertainment. Toys -> Shopping.
+R8 - Packaging and disposable serving items: Bags, containers, disposable utensils/plates that merely accompany a purchase -> Shopping, not Food and beverage, not Other.
+R9 - Fees, taxes, and deposits: If the charge type is identifiable, assign by nature: bank/loan/insurance/card fees and prepaid or contactless payment cards -> Financial; down payments (DP, DP.ORDER) -> Financial; recurring utility charges and parcel/postal delivery fees -> Utilities; transport/fuel charges, vehicle maintenance facility fees, rental loss/damage waivers -> Transportation. If the charge type is unclear, assign Other.
+
+Classify the receipt item name given by the user into exactly one of the categories above. Reply with the category name only.
+
+=== FEW-SHOT (user/assistant turns) ===
+Item name: Popcorn Salt (M)  ->  Food and beverage
+Item name: WATERBOT  ->  Food and beverage
+Item name: DAUN SEREH  ->  Groceries
+Item name: BEANSREFRIEDPINTOORGANIC  ->  Groceries
+Item name: DiscCOMPITEM  ->  Food and beverage
+Item name: FijiWater  ->  Food and beverage
+Item name: PatatesEscalibada  ->  Food and beverage
+Item name: 1LLightBrew  ->  Food and beverage
+Item name: Bread&E.V.O.Oil  ->  Food and beverage
+Item name: Nasi  ->  Food and beverage
+Item name: Hommous/Tabbouli  ->  Food and beverage
+Item name: JackDaniels  ->  Food and beverage
+Item name: GLSFoxRose  ->  Food and beverage
+Item name: Pdg Madness  ->  Food and beverage
+Item name: 1001-ROTI COKLAT  ->  Food and beverage
+Item name: Nutella Cheese  ->  Food and beverage

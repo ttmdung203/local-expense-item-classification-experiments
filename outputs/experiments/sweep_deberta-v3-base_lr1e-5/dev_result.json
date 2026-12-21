@@ -1,0 +1,20 @@
+{
+  "checkpoint": "microsoft/deberta-v3-base",
+  "method": "full",
+  "seed": 42,
+  "lr": 1e-05,
+  "selection_metric": "macro_f1",
+  "train_file": "dev_split_s42/train_sub.jsonl",
+  "dev_file": "dev_split_s42/dev.jsonl",
+  "best_dev": {
+    "eval_loss": 0.7848,
+    "eval_accuracy": 0.7692,
+    "eval_macro_f1": 0.2687,
+    "eval_weighted_f1": 0.7535,
+    "eval_runtime": 3.1556,
+    "eval_samples_per_second": 354.287,
+    "eval_steps_per_second": 22.183,
+    "epoch": 5.0
+  },
+  "train_seconds": 1192.4
+}

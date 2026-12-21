@@ -1,0 +1,33 @@
+============================================================
+Qwen/Qwen2.5-0.5B-Instruct (qwen) — 0-shot, NO training on EICD
+============================================================
+[CONFIG] rules_file=rules_classification.json k=0 fewshot_seed=42 test=2622 ms_per_item=353.65
+  INVALID answers (not mappable to a category, scored as wrong): 3
+[OVERALL ACCURACY]
+  accuracy    : 0.6941
+  macro F1    : 0.1453
+  weighted F1 : 0.6531
+  macro F1 (9 categories, test support > 0)   : 0.1938
+[CLASSIFICATION REPORT]
+                                    precision    recall  f1-score   support
+
+                 Food and beverage       0.78      0.90      0.83      1860
+                         Groceries       0.30      0.29      0.30       409
+                    Transportation       0.32      0.18      0.23        38
+                          Shopping       0.43      0.02      0.03       165
+                     Entertainment       0.00      0.00      0.00         7
+Health, Wellness and Personal Care       0.43      0.06      0.10        51
+                           Housing       0.00      0.00      0.00         0
+                         Utilities       0.00      0.00      0.00         6
+                         Education       0.00      0.00      0.00         0
+                            Travel       0.00      0.00      0.00         0
+                         Financial       0.00      0.00      0.00         1
+                             Other       0.59      0.15      0.24        85
+
+                         micro avg       0.69      0.69      0.69      2622
+                         macro avg       0.24      0.13      0.15      2622
+                      weighted avg       0.66      0.69      0.65      2622
+
+[SEEN vs UNSEEN ITEM NAMES (relative to train_sub)]
+  seen  : n=  362  acc=0.8039  macro F1 (classes with support, k=6)=0.2018
+  unseen: n= 2260  acc=0.6765  macro F1 (classes with support, k=9)=0.1983

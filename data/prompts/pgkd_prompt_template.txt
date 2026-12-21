@@ -1,0 +1,23 @@
+You are a Teacher model for a Student LM to perform expense item category classification on the following taxonomy:
+
+{taxonomy_block}
+
+Here are a few labeled examples that show the correct label for this task (item_name -> category):
+{few_shot_block}
+
+Given the current model performance, please generate {batch_size} new training samples for the student model to improve its performance. Each sample must be a short expense item name (as it would appear on a receipt line item, e.g. "Big Mac", "AQUA 600ML", "Uber trip") together with its correct category from the taxonomy above. Note that real-world receipt line items are typically produced by POS/OCR systems rather than typed as natural sentences: they frequently appear as concatenated uppercase tokens, truncated abbreviations, or short SKU-like codes with no spaces (e.g. resembling barcodes, register shorthand, or scanner output), rather than fully spelled-out product descriptions. Generate a mix of both styles - natural, readable item names AND compressed POS/receipt-style tokens - so the training data reflects how real receipts actually look, not only clean menu-style phrasing. Prioritize categories with low F1 / low support in the validation report below. For any category, avoid converging on a small recurring set of concepts - vary the phrasing, abbreviation style, currency/unit format, and specific vendor or service type across samples, even when the category's real-world vocabulary is narrow, so that samples are lexically diverse rather than near-duplicate restatements of the same few items. Generate realistic, diverse item names (do not repeat the examples verbatim). Do not generate any item_name that exactly duplicates one already listed below as previously generated. The response MUST be a JSON list of objects like [{{"item_name": "...", "category": "..."}}, ...] and nothing else - no preamble, no markdown fences, no explanation.
+
+Current student model validation classification report:
+{classification_report}
+
+Samples the student classified correctly:
+{correct_block}
+
+Samples the student misclassified:
+{incorrect_block}
+
+Hard negative samples (misclassified, but the student was highly confident in its wrong answer):
+{hard_negative_block}
+
+Item names already generated in previous steps (do not repeat these exactly):
+{already_generated_block}

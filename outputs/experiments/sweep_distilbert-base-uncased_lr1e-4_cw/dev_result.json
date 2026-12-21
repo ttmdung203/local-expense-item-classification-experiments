@@ -1,0 +1,21 @@
+{
+  "checkpoint": "distilbert-base-uncased",
+  "method": "full",
+  "seed": 42,
+  "lr": 0.0001,
+  "selection_metric": "macro_f1",
+  "class_weight": "balanced",
+  "train_file": "dev_split_s42/train_sub.jsonl",
+  "dev_file": "dev_split_s42/dev.jsonl",
+  "best_dev": {
+    "eval_loss": 1.8401,
+    "eval_accuracy": 0.7835,
+    "eval_macro_f1": 0.5856,
+    "eval_weighted_f1": 0.776,
+    "eval_runtime": 0.9926,
+    "eval_samples_per_second": 1126.311,
+    "eval_steps_per_second": 70.52,
+    "epoch": 5.0
+  },
+  "train_seconds": 358.1
+}

@@ -221,3 +221,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# Training checkpoint debris (optimizer state, not needed for reproducibility)
+**/outputs/experiments/**/_ckpt/**

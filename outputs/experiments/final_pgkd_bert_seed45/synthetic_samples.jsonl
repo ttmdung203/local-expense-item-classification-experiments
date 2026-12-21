@@ -1,0 +1,1920 @@
+{"item_name": "GREEK YOGURT 32OZ", "category": "Groceries"}
+{"item_name": "ORGBANANASLB", "category": "Groceries"}
+{"item_name": "Eggs Dozen Large", "category": "Groceries"}
+{"item_name": "CHKNBRST1.2LB", "category": "Groceries"}
+{"item_name": "PASTA PENNE 500G", "category": "Groceries"}
+{"item_name": "OLIVEOILEVOO1L", "category": "Groceries"}
+{"item_name": "Frozen Peas 1kg", "category": "Groceries"}
+{"item_name": "WHLMILK2%GAL", "category": "Groceries"}
+{"item_name": "SHREDCHEDCHZ8OZ", "category": "Groceries"}
+{"item_name": "Brown Rice 5lb Bag", "category": "Groceries"}
+{"item_name": "CANNEDTOMATOES14OZ", "category": "Groceries"}
+{"item_name": "Sea Salt Fine 26oz", "category": "Groceries"}
+{"item_name": "SHELL UNLEADED 10.2GAL", "category": "Transportation"}
+{"item_name": "EZPASS TOLL CHG", "category": "Transportation"}
+{"item_name": "LYFTRIDE4521", "category": "Transportation"}
+{"item_name": "PARKGARAGELOT3", "category": "Transportation"}
+{"item_name": "OILCHGQUICKLUBE", "category": "Transportation"}
+{"item_name": "CARWASHEXPRESS", "category": "Transportation"}
+{"item_name": "TIREBALANCE4WHL", "category": "Transportation"}
+{"item_name": "METRO FARE CARD RELOAD", "category": "Transportation"}
+{"item_name": "TAXI FARE 12.50", "category": "Transportation"}
+{"item_name": "BRAKEPADREPL", "category": "Transportation"}
+{"item_name": "VALETPARKING", "category": "Transportation"}
+{"item_name": "AUTODETLSVC", "category": "Transportation"}
+{"item_name": "NIKE RUNNING SHOES SZ10", "category": "Shopping"}
+{"item_name": "HDMICABLE6FT", "category": "Shopping"}
+{"item_name": "TOASTER2SLICE", "category": "Shopping"}
+{"item_name": "GIFTCARDTARGET25", "category": "Shopping"}
+{"item_name": "LEGOBUILDSET", "category": "Shopping"}
+{"item_name": "BEDSHEETSQUEEN", "category": "Shopping"}
+{"item_name": "WIRELESSMOUSEBT", "category": "Shopping"}
+{"item_name": "KIDSJACKETWNTR", "category": "Shopping"}
+{"item_name": "AMC MOVIE TICKET 2D", "category": "Entertainment"}
+{"item_name": "XBOXGAMEPASSULT", "category": "Entertainment"}
+{"item_name": "BOWLINGLANE1HR", "category": "Entertainment"}
+{"item_name": "CONCERTTIXSEC12", "category": "Entertainment"}
+{"item_name": "PUZZLE1000PC", "category": "Entertainment"}
+{"item_name": "NETFLIXSUB MO", "category": "Entertainment"}
+{"item_name": "ARCADETOKENS20", "category": "Entertainment"}
+{"item_name": "MINIGOLFADMIT", "category": "Entertainment"}
+{"item_name": "RX#5541239", "category": "Health, Wellness and Personal Care"}
+{"item_name": "IBUPROFEN200MG", "category": "Health, Wellness and Personal Care"}
+{"item_name": "GYM MEMBERSHIP MO", "category": "Health, Wellness and Personal Care"}
+{"item_name": "HAIRCUTSALONWMN", "category": "Health, Wellness and Personal Care"}
+{"item_name": "BABYDIAPERSSZ3", "category": "Health, Wellness and Personal Care"}
+{"item_name": "TOOTHPASTEWHITEN", "category": "Health, Wellness and Personal Care"}
+{"item_name": "VITAMINC1000MG", "category": "Health, Wellness and Personal Care"}
+{"item_name": "DEODORANTSTICK", "category": "Health, Wellness and Personal Care"}
+{"item_name": "MASSAGETHERAPY60M", "category": "Health, Wellness and Personal Care"}
+{"item_name": "CONTACTLENSSOLN", "category": "Health, Wellness and Personal Care"}
+{"item_name": "RENT PAYMENT JUNE", "category": "Housing"}
+{"item_name": "PLUMBERSVCCALL", "category": "Housing"}
+{"item_name": "LAWNCAREMOWING", "category": "Housing"}
+{"item_name": "HVACFILTERREPL", "category": "Housing"}
+{"item_name": "LOCKSMITHSVC", "category": "Housing"}
+{"item_name": "HOMEOWNERASSOCFEE", "category": "Housing"}
+{"item_name": "PESTCONTROLQTR", "category": "Housing"}
+{"item_name": "ROOFREPAIRPATCH", "category": "Housing"}
+{"item_name": "ELECBILLMAY", "category": "Utilities"}
+{"item_name": "WATERUTILQTR", "category": "Utilities"}
+{"item_name": "GASHEATSVC", "category": "Utilities"}
+{"item_name": "INTERNETFIBER100M", "category": "Utilities"}
+{"item_name": "MOBILEPLANUNLTD", "category": "Utilities"}
+{"item_name": "USPSPRIORITYMAIL", "category": "Utilities"}
+{"item_name": "CABLETVBNDL", "category": "Utilities"}
+{"item_name": "SEWERUTILFEE", "category": "Utilities"}
+{"item_name": "TUITIONFALLSEM", "category": "Education"}
+{"item_name": "ONLINECOURSEUDEMY", "category": "Education"}
+{"item_name": "TEXTBOOKCALC101", "category": "Education"}
+{"item_name": "SCHOOLSUPPLIESPK", "category": "Education"}
+{"item_name": "SATPREPCLASS", "category": "Education"}
+{"item_name": "SPANISHLANGAPP", "category": "Education"}
+{"item_name": "DELTAFLIGHTJFK-LAX", "category": "Travel"}
+{"item_name": "HOTELRESVMARRIOTT", "category": "Travel"}
+{"item_name": "AIRBNBBOOKING3N", "category": "Travel"}
+{"item_name": "CARRENTALHERTZ", "category": "Travel"}
+{"item_name": "CRUISEDEPOSIT", "category": "Travel"}
+{"item_name": "TRAVELINSPKG", "category": "Travel"}
+{"item_name": "LOANPAYMENTAUTO", "category": "Financial"}
+{"item_name": "CCINTERESTCHG", "category": "Financial"}
+{"item_name": "OVERDRAFTFEE", "category": "Financial"}
+{"item_name": "INSURANCEPREMAUTO", "category": "Financial"}
+{"item_name": "ATMWITHDRAWALFEE", "category": "Financial"}
+{"item_name": "WIREXFERFEE", "category": "Financial"}
+{"item_name": "LIFEINSPREM", "category": "Financial"}
+{"item_name": "LATEPAYMENTFEE", "category": "Financial"}
+{"item_name": "MISC0012", "category": "Other"}
+{"item_name": "ADJCODE99", "category": "Other"}
+{"item_name": "REFUND-REV", "category": "Other"}
+{"item_name": "ITEM#UNKNOWN", "category": "Other"}
+{"item_name": "VOIDTRANS", "category": "Other"}
+{"item_name": "SVCCHG-GEN", "category": "Other"}
+{"item_name": "ICEDCHAI16OZ", "category": "Food and beverage"}
+{"item_name": "BBQPULLEDPORKSAND", "category": "Food and beverage"}
+{"item_name": "ESPRESSOSHOTDBL", "category": "Food and beverage"}
+{"item_name": "PHOBEEFLG", "category": "Food and beverage"}
+{"item_name": "FROZEN BROCCOLI 12OZ", "category": "Groceries"}
+{"item_name": "ALMONDMILKUNSWT64OZ", "category": "Groceries"}
+{"item_name": "KETCHUPHEINZ32OZ", "category": "Groceries"}
+{"item_name": "Canned Black Beans 15oz", "category": "Groceries"}
+{"item_name": "SPAGHETTISAUCEJAR", "category": "Groceries"}
+{"item_name": "PEANUTBUTTERCRUNCHY16OZ", "category": "Groceries"}
+{"item_name": "Sliced Turkey Deli 1lb", "category": "Groceries"}
+{"item_name": "ORANGEJUICE64OZ", "category": "Groceries"}
+{"item_name": "FLOURALLPURP5LB", "category": "Groceries"}
+{"item_name": "SUGARGRAN4LB", "category": "Groceries"}
+{"item_name": "YOGURTCUPSTRWBRY4PK", "category": "Groceries"}
+{"item_name": "Bacon Strips 12oz Pack", "category": "Groceries"}
+{"item_name": "CEREALCORNFLAKES18OZ", "category": "Groceries"}
+{"item_name": "BABYCARROTSBAG1LB", "category": "Groceries"}
+{"item_name": "SALSAMEDIUM16OZ", "category": "Groceries"}
+{"item_name": "Canned Tuna in Oil 5oz", "category": "Groceries"}
+{"item_name": "SHAMPOOANTIDNDRFF", "category": "Health, Wellness and Personal Care"}
+{"item_name": "DENTALFLOSSWAX", "category": "Health, Wellness and Personal Care"}
+{"item_name": "PRENATALVITAMIN60CT", "category": "Health, Wellness and Personal Care"}
+{"item_name": "BAND-AIDASSTD", "category": "Health, Wellness and Personal Care"}
+{"item_name": "ACETAMINOPHEN500MG", "category": "Health, Wellness and Personal Care"}
+{"item_name": "BABYWIPESUNSCNT", "category": "Health, Wellness and Personal Care"}
+{"item_name": "SUNSCREENSPF50", "category": "Health, Wellness and Personal Care"}
+{"item_name": "FACEMOISTURIZER50ML", "category": "Health, Wellness and Personal Care"}
+{"item_name": "RAZORCARTRIDGE4PK", "category": "Health, Wellness and Personal Care"}
+{"item_name": "CHIROPRACTORVISIT", "category": "Health, Wellness and Personal Care"}
+{"item_name": "ALLERGYMEDSEASON", "category": "Health, Wellness and Personal Care"}
+{"item_name": "USBCCHARGER65W", "category": "Shopping"}
+{"item_name": "THROWPILLOWSET2", "category": "Shopping"}
+{"item_name": "KIDSBACKPACKSCHL", "category": "Shopping"}
+{"item_name": "SUNGLASSESPOLAR", "category": "Shopping"}
+{"item_name": "WATCHBATTERYREPL", "category": "Shopping"}
+{"item_name": "SCARFWOOLBLND", "category": "Shopping"}
+{"item_name": "DESKLAMPLED", "category": "Shopping"}
+{"item_name": "UMBRELLACOMPACT", "category": "Shopping"}
+{"item_name": "WALLETLEATHERBLK", "category": "Shopping"}
+{"item_name": "CANDLEHOLIDAYSET", "category": "Shopping"}
+{"item_name": "GIFTWRAPROLL", "category": "Shopping"}
+{"item_name": "LASERTAGSESSION", "category": "Entertainment"}
+{"item_name": "ESCAPEROOMBOOKING", "category": "Entertainment"}
+{"item_name": "STREAMINGMUSICPREM", "category": "Entertainment"}
+{"item_name": "THEATERPLAYTIX2", "category": "Entertainment"}
+{"item_name": "COMICBOOKISSUE12", "category": "Entertainment"}
+{"item_name": "KARAOKEROOM1HR", "category": "Entertainment"}
+{"item_name": "ZOOTICKETADULT", "category": "Entertainment"}
+{"item_name": "BOARDGAMENIGHTFEE", "category": "Entertainment"}
+{"item_name": "UBERTRIP8842", "category": "Transportation"}
+{"item_name": "SUBWAYFAREPASS", "category": "Transportation"}
+{"item_name": "RENTALCARENTERPRISE", "category": "Transportation"}
+{"item_name": "GASSTATIONSHELL15G", "category": "Transportation"}
+{"item_name": "SCOOTERRENTAL30M", "category": "Transportation"}
+{"item_name": "FERRYTICKETONE-WAY", "category": "Transportation"}
+{"item_name": "WINDSHIELDWIPERRPL", "category": "Transportation"}
+{"item_name": "TOLLROADEZPASS2", "category": "Transportation"}
+{"item_name": "KINDERGARTENTUITION", "category": "Education"}
+{"item_name": "MATHTUTORSESSION", "category": "Education"}
+{"item_name": "LIBRARYFEEOVERDUE", "category": "Education"}
+{"item_name": "CODINGBOOTCAMPFEE", "category": "Education"}
+{"item_name": "SCHOOLFIELDTRIPFEE", "category": "Education"}
+{"item_name": "GRADAPPFEEUNIV", "category": "Education"}
+{"item_name": "PIANOLESSONSMO", "category": "Education"}
+{"item_name": "CERTEXAMPREPGUIDE", "category": "Education"}
+{"item_name": "SOUTHWESTAIRFARE", "category": "Travel"}
+{"item_name": "RESORTFEE3NIGHT", "category": "Travel"}
+{"item_name": "TRAVELAGENCYBKNG", "category": "Travel"}
+{"item_name": "EXPEDIAHOTELSTAY", "category": "Travel"}
+{"item_name": "VISAAPPLICATIONFEE", "category": "Travel"}
+{"item_name": "LUGGAGESTORAGEFEE", "category": "Travel"}
+{"item_name": "MONTHLYACCTMAINTFEE", "category": "Financial"}
+{"item_name": "MORTGAGEINTERESTPMT", "category": "Financial"}
+{"item_name": "CREDITSCOREMONITOR", "category": "Financial"}
+{"item_name": "FOREIGNTXNFEE", "category": "Financial"}
+{"item_name": "STOCKTRADECOMMISSION", "category": "Financial"}
+{"item_name": "CHECKBOOKREORDERFEE", "category": "Financial"}
+{"item_name": "APARTMENTRENTJULY", "category": "Housing"}
+{"item_name": "CARPETCLEANSVC", "category": "Housing"}
+{"item_name": "WINDOWREPLACEWIND", "category": "Housing"}
+{"item_name": "GARDENERSVCWKLY", "category": "Housing"}
+{"item_name": "HOACONDOFEE", "category": "Housing"}
+{"item_name": "GUTTERCLEANSVC", "category": "Housing"}
+{"item_name": "ELECTRICBILLJUNE", "category": "Utilities"}
+{"item_name": "NATGASUTILMO", "category": "Utilities"}
+{"item_name": "WATERSEWERBILL", "category": "Utilities"}
+{"item_name": "PHONESVCPOSTPAID", "category": "Utilities"}
+{"item_name": "BROADBANDINTERNETMO", "category": "Utilities"}
+{"item_name": "TRASHCOLLECTFEE", "category": "Utilities"}
+{"item_name": "MISCADJ-01", "category": "Other"}
+{"item_name": "UNKNOWNCHG773", "category": "Other"}
+{"item_name": "ROUNDUPDONATION", "category": "Other"}
+{"item_name": "ITEMCODE####", "category": "Other"}
+{"item_name": "TXNFEEGENERAL", "category": "Other"}
+{"item_name": "SVCFEEUNSPEC", "category": "Other"}
+{"item_name": "DARK ROAST COFFEE CUP", "category": "Food and beverage"}
+{"item_name": "GRILLEDCHZSANDWCH", "category": "Food and beverage"}
+{"item_name": "MANGOLASSIDRINK", "category": "Food and beverage"}
+{"item_name": "CHOCOLATECROISSANT", "category": "Food and beverage"}
+{"item_name": "RAW SALMON FILET 1LB", "category": "Groceries"}
+{"item_name": "FRZNSHRIMP2LB", "category": "Groceries"}
+{"item_name": "GRND BEEF 80/20 1LB", "category": "Groceries"}
+{"item_name": "CHKNWINGSRAW3LB", "category": "Groceries"}
+{"item_name": "CARROTSBAGGED2LB", "category": "Groceries"}
+{"item_name": "LETTUCEROMAINEHEAD", "category": "Groceries"}
+{"item_name": "POTATOES RUSSET 5LB BAG", "category": "Groceries"}
+{"item_name": "CHEESESLICEDAMER12CT", "category": "Groceries"}
+{"item_name": "BREADLOAFWHTWHEAT", "category": "Groceries"}
+{"item_name": "COOKIEDOUGHRAW16OZ", "category": "Groceries"}
+{"item_name": "CRACKERSALTINE1BOX", "category": "Groceries"}
+{"item_name": "RICEBASMATI10LB", "category": "Groceries"}
+{"item_name": "OATMEALINSTANTPK", "category": "Groceries"}
+{"item_name": "APPLESGALABAG3LB", "category": "Groceries"}
+{"item_name": "PORKCHOPSRAWPK", "category": "Groceries"}
+{"item_name": "BLUETOOTHSPEAKERPORT", "category": "Shopping"}
+{"item_name": "RAINCOATWOMENSM", "category": "Shopping"}
+{"item_name": "KITCHENKNIFESET6PC", "category": "Shopping"}
+{"item_name": "PHONECASECLR", "category": "Shopping"}
+{"item_name": "VACUUMCLEANERUPRIGHT", "category": "Shopping"}
+{"item_name": "GIFTCARDAMZN50", "category": "Shopping"}
+{"item_name": "TOWELSETBATH4PC", "category": "Shopping"}
+{"item_name": "SNEAKERSKIDSSZ3", "category": "Shopping"}
+{"item_name": "HEADPHONESNOISECANC", "category": "Shopping"}
+{"item_name": "LAUNDRYBASKETLRG", "category": "Shopping"}
+{"item_name": "CLEANINGSUPPLYKIT", "category": "Shopping"}
+{"item_name": "DESKORGANIZERSET", "category": "Shopping"}
+{"item_name": "DISNEYPLUSANNUAL", "category": "Entertainment"}
+{"item_name": "PAINTBALLSESSION", "category": "Entertainment"}
+{"item_name": "GOLFCOURSEGREENFEE", "category": "Entertainment"}
+{"item_name": "VRARCADEENTRY", "category": "Entertainment"}
+{"item_name": "STANDUPCOMEDYTIX", "category": "Entertainment"}
+{"item_name": "FISHINGTRIPCHARTER", "category": "Entertainment"}
+{"item_name": "TRAMPOLINEPARKADMIT", "category": "Entertainment"}
+{"item_name": "PS5GAMEDISC", "category": "Entertainment"}
+{"item_name": "DERMATOLOGYVISITCOPAY", "category": "Health, Wellness and Personal Care"}
+{"item_name": "PHYSICALTHERAPYSESS", "category": "Health, Wellness and Personal Care"}
+{"item_name": "EYEEXAMANNUAL", "category": "Health, Wellness and Personal Care"}
+{"item_name": "MOUTHWASHANTISEPT", "category": "Health, Wellness and Personal Care"}
+{"item_name": "NAILSALONMANIPED", "category": "Health, Wellness and Personal Care"}
+{"item_name": "PROTEINPOWDERWHEY", "category": "Health, Wellness and Personal Care"}
+{"item_name": "ACUPUNCTURESESSION", "category": "Health, Wellness and Personal Care"}
+{"item_name": "COLDMEDSYRUP", "category": "Health, Wellness and Personal Care"}
+{"item_name": "BABYFORMULAPWD", "category": "Health, Wellness and Personal Care"}
+{"item_name": "YOGACLASSDROPIN", "category": "Health, Wellness and Personal Care"}
+{"item_name": "GRABRIDE3321", "category": "Transportation"}
+{"item_name": "AMTRAKTICKETONEWAY", "category": "Transportation"}
+{"item_name": "CARBATTERYREPL", "category": "Transportation"}
+{"item_name": "SPARKPLUGSET4", "category": "Transportation"}
+{"item_name": "BUSFAREMETRO2.75", "category": "Transportation"}
+{"item_name": "MOTORCYCLEOILCHG", "category": "Transportation"}
+{"item_name": "TOLLBRIDGEFEE4.00", "category": "Transportation"}
+{"item_name": "RIDESHAREPOOL", "category": "Transportation"}
+{"item_name": "WATERHEATERREPL", "category": "Housing"}
+{"item_name": "FENCEREPAIRSVC", "category": "Housing"}
+{"item_name": "PAINTEXTERIORSVC", "category": "Housing"}
+{"item_name": "CONDOMAINTFEEMO", "category": "Housing"}
+{"item_name": "SECURITYDEPOSITRENT", "category": "Housing"}
+{"item_name": "APPLIANCEREPAIRTECH", "category": "Housing"}
+{"item_name": "ELECTRICITYBILLAPR", "category": "Utilities"}
+{"item_name": "LANDLINEPHONEFEE", "category": "Utilities"}
+{"item_name": "WATERBILLQTRLY", "category": "Utilities"}
+{"item_name": "SATELLITETVSVC", "category": "Utilities"}
+{"item_name": "PROPANEREFILL", "category": "Utilities"}
+{"item_name": "MOBILEDATAADDON", "category": "Utilities"}
+{"item_name": "ONLINECERTCOURSE", "category": "Education"}
+{"item_name": "ARTCLASSFEE", "category": "Education"}
+{"item_name": "COLLEGEAPPFEE", "category": "Education"}
+{"item_name": "DRIVERSEDCOURSE", "category": "Education"}
+{"item_name": "MUSICSHEETBOOK", "category": "Education"}
+{"item_name": "WORKSHOPREGFEE", "category": "Education"}
+{"item_name": "BUSINESSCLASS(AIR)", "category": "Travel"}
+{"item_name": "HOSTELBOOKINGNIGHT", "category": "Travel"}
+{"item_name": "TOURGUIDEFEE", "category": "Travel"}
+{"item_name": "VACATIONPKGALLINCL", "category": "Travel"}
+{"item_name": "TRAINPASSEURAIL", "category": "Travel"}
+{"item_name": "BAGGAGEFEEFLIGHT", "category": "Travel"}
+{"item_name": "ANNUALCARDFEE", "category": "Financial"}
+{"item_name": "INSURANCECLAIMPROC", "category": "Financial"}
+{"item_name": "IRASTMTFEE", "category": "Financial"}
+{"item_name": "PAYPALTRANSFEE", "category": "Financial"}
+{"item_name": "AUTOLOANINTPMT", "category": "Financial"}
+{"item_name": "NSF CHECK FEE", "category": "Financial"}
+{"item_name": "BROKERAGEACCTFEE", "category": "Financial"}
+{"item_name": "RENTERSINSPREM", "category": "Financial"}
+{"item_name": "ADJ-REV-002", "category": "Other"}
+{"item_name": "UNSPECIFIEDCHG", "category": "Other"}
+{"item_name": "CODE77MISC", "category": "Other"}
+{"item_name": "BALANCEFWD", "category": "Other"}
+{"item_name": "PENDINGITEM", "category": "Other"}
+{"item_name": "GENERICFEE-XX", "category": "Other"}
+{"item_name": "CARAMELMACCHIATOGR", "category": "Food and beverage"}
+{"item_name": "CHICKENSHAWARMAWRAP", "category": "Food and beverage"}
+{"item_name": "MISOSOUPCUP", "category": "Food and beverage"}
+{"item_name": "PEPPERONIPIZZASLICE", "category": "Food and beverage"}
+{"item_name": "MANGOSMOOTHIE16OZ", "category": "Food and beverage"}
+{"item_name": "RAWCHKNBRST2LB", "category": "Groceries"}
+{"item_name": "Diced Tomatoes Canned 14oz", "category": "Groceries"}
+{"item_name": "WHEATBREADSLICED24OZ", "category": "Groceries"}
+{"item_name": "MILK2%GAL", "category": "Groceries"}
+{"item_name": "EGGSLRGDZN", "category": "Groceries"}
+{"item_name": "CheddarBlockCheese8oz", "category": "Groceries"}
+{"item_name": "FrznPeas1LB", "category": "Groceries"}
+{"item_name": "PastaPenne16OZ", "category": "Groceries"}
+{"item_name": "OliveOilEVOO500ML", "category": "Groceries"}
+{"item_name": "GreekYogurtPlain32oz", "category": "Groceries"}
+{"item_name": "BananasBunch", "category": "Groceries"}
+{"item_name": "GroundTurkey93/7", "category": "Groceries"}
+{"item_name": "TODDLERRAINBOOTS", "category": "Shopping"}
+{"item_name": "WIRELESSMOUSEUSB", "category": "Shopping"}
+{"item_name": "BEDSHEETSETQUEEN", "category": "Shopping"}
+{"item_name": "SUNHATBEACH", "category": "Shopping"}
+{"item_name": "PHONECHARGERCABLE6FT", "category": "Shopping"}
+{"item_name": "NOTEBOOKSPIRAL3PK", "category": "Shopping"}
+{"item_name": "GIFTCARDSTARBUCKS25", "category": "Shopping"}
+{"item_name": "EARBUDSWIRELESSBT", "category": "Shopping"}
+{"item_name": "DOGLEASHRETRACT", "category": "Shopping"}
+{"item_name": "CURTAINPANELSET2PC", "category": "Shopping"}
+{"item_name": "BOWLINGALLEYGAME2", "category": "Entertainment"}
+{"item_name": "CONCERTTIXFLOOR", "category": "Entertainment"}
+{"item_name": "NETFLIXMONTHLYSUB", "category": "Entertainment"}
+{"item_name": "MINIGOLFADMIT2", "category": "Entertainment"}
+{"item_name": "PAINTNIGHTEVENT", "category": "Entertainment"}
+{"item_name": "ARCADETOKENS50CT", "category": "Entertainment"}
+{"item_name": "MOVIETIXIMAX2D", "category": "Entertainment"}
+{"item_name": "PUZZLE1000PCGAME", "category": "Entertainment"}
+{"item_name": "IBUPROFEN200MGBTL", "category": "Health, Wellness and Personal Care"}
+{"item_name": "TOOTHPASTEWHITENING", "category": "Health, Wellness and Personal Care"}
+{"item_name": "DEODORANTSTICKMEN", "category": "Health, Wellness and Personal Care"}
+{"item_name": "CONTACTLENSSOLN", "category": "Health, Wellness and Personal Care"}
+{"item_name": "MASSAGETHERAPY60MIN", "category": "Health, Wellness and Personal Care"}
+{"item_name": "PRENATALCHECKUPCOPAY", "category": "Health, Wellness and Personal Care"}
+{"item_name": "HAIRCUTBARBERSHOP", "category": "Health, Wellness and Personal Care"}
+{"item_name": "BABYDIAPERSSZ3PK", "category": "Health, Wellness and Personal Care"}
+{"item_name": "VITAMINCCHEW90CT", "category": "Health, Wellness and Personal Care"}
+{"item_name": "LIPBALMSPF15", "category": "Health, Wellness and Personal Care"}
+{"item_name": "LOCKSMITHSVCCALL", "category": "Housing"}
+{"item_name": "LAWNMOWINGWKLY", "category": "Housing"}
+{"item_name": "HVACFILTERREPL", "category": "Housing"}
+{"item_name": "DRIVEWAYSEALCOAT", "category": "Housing"}
+{"item_name": "RENTAPTMAY2024", "category": "Housing"}
+{"item_name": "PESTCONTROLSVCQTR", "category": "Housing"}
+{"item_name": "CEILINGFANINSTALL", "category": "Housing"}
+{"item_name": "BASEMENTWATERPROOF", "category": "Housing"}
+{"item_name": "CABLETVBUNDLEMO", "category": "Utilities"}
+{"item_name": "GASUTILITYBILLFEB", "category": "Utilities"}
+{"item_name": "WIFIROUTERRENTFEE", "category": "Utilities"}
+{"item_name": "SEWERLINEFEE", "category": "Utilities"}
+{"item_name": "MOBILEPHONEPLANUNLTD", "category": "Utilities"}
+{"item_name": "POSTALBOXRENTALANN", "category": "Utilities"}
+{"item_name": "ELECTRICCOOPDUESMO", "category": "Utilities"}
+{"item_name": "WATERUTILAUTOPAY", "category": "Utilities"}
+{"item_name": "SATPREPCOURSEFEE", "category": "Education"}
+{"item_name": "TEXTBOOKRENTALBIO101", "category": "Education"}
+{"item_name": "UNIVTUITIONFALLSEM", "category": "Education"}
+{"item_name": "ONLINEWEBINARREGFEE", "category": "Education"}
+{"item_name": "SCIENCEFAIRSUPPLY", "category": "Education"}
+{"item_name": "LANGUAGEAPPSUBANN", "category": "Education"}
+{"item_name": "GUITARLESSONPKG4", "category": "Education"}
+{"item_name": "STUDENTLABFEE", "category": "Education"}
+{"item_name": "DELTAAIRFARERT", "category": "Travel"}
+{"item_name": "AIRBNBSTAYWEEKEND", "category": "Travel"}
+{"item_name": "CRUISEDEPOSITPMT", "category": "Travel"}
+{"item_name": "CARRENTALAVIS3DAY", "category": "Travel"}
+{"item_name": "TRAVELINSURANCEPLAN", "category": "Travel"}
+{"item_name": "HOTELMARRIOTT2NT", "category": "Travel"}
+{"item_name": "PASSPORTRENEWALFEE", "category": "Travel"}
+{"item_name": "SKIRESORTLIFTPASS", "category": "Travel"}
+{"item_name": "WIRETRANSFERFEEINTL", "category": "Financial"}
+{"item_name": "LATEPYMTPENALTYCC", "category": "Financial"}
+{"item_name": "LIFEINSPREMMO", "category": "Financial"}
+{"item_name": "ATMWITHDRAWALFEE", "category": "Financial"}
+{"item_name": "OVERDRAFTPROTECTFEE", "category": "Financial"}
+{"item_name": "HOMELOANPRINCIPAL", "category": "Financial"}
+{"item_name": "CREDITCARDANNUALFEE2", "category": "Financial"}
+{"item_name": "INVESTMENTMGMTFEE", "category": "Financial"}
+{"item_name": "PARKINGMETERDWNTWN", "category": "Transportation"}
+{"item_name": "LYFTRIDE4471", "category": "Transportation"}
+{"item_name": "TIRESROTATE4", "category": "Transportation"}
+{"item_name": "TRAINPASSMONTHLY", "category": "Transportation"}
+{"item_name": "CARWASHEXPRESS", "category": "Transportation"}
+{"item_name": "FUELDIESEL20G", "category": "Transportation"}
+{"item_name": "OILFILTERCHG", "category": "Transportation"}
+{"item_name": "HIGHWAYTOLLE-ZPASS", "category": "Transportation"}
+{"item_name": "MISCCHARGE99", "category": "Other"}
+{"item_name": "UNKNOWNITEM4521", "category": "Other"}
+{"item_name": "ADJUSTMENTCR", "category": "Other"}
+{"item_name": "POSERRCODE02", "category": "Other"}
+{"item_name": "GENERICLINE001", "category": "Other"}
+{"item_name": "REFCODE-XX77", "category": "Other"}
+{"item_name": "GrilledSalmonPlate", "category": "Food and beverage"}
+{"item_name": "IcedMatchaLatteLg", "category": "Food and beverage"}
+{"item_name": "Minced Pork 500g", "category": "Groceries"}
+{"item_name": "FRZNFISHFILLET2LB", "category": "Groceries"}
+{"item_name": "Tofu Firm Pack", "category": "Groceries"}
+{"item_name": "SHRIMPRAW1LB", "category": "Groceries"}
+{"item_name": "Coconut Milk Can 400ml", "category": "Groceries"}
+{"item_name": "BEANSPROUTSBAG", "category": "Groceries"}
+{"item_name": "Fish Sauce 700ml", "category": "Groceries"}
+{"item_name": "GARLICBULB3CT", "category": "Groceries"}
+{"item_name": "Soy Sauce Bottle 1L", "category": "Groceries"}
+{"item_name": "SquidWholeFrzn", "category": "Groceries"}
+{"item_name": "ChickenThighsRawPk", "category": "Groceries"}
+{"item_name": "Oyster Sauce 510g", "category": "Groceries"}
+{"item_name": "CABBAGENAPAHEAD", "category": "Groceries"}
+{"item_name": "Bacon Sliced 12oz", "category": "Groceries"}
+{"item_name": "SALTEDFISHDRIED", "category": "Groceries"}
+{"item_name": "Butter Unsalted 1lb", "category": "Groceries"}
+{"item_name": "TOASTER4SLICE", "category": "Shopping"}
+{"item_name": "BLENDERCOUNTERTOP", "category": "Shopping"}
+{"item_name": "UMBRELLAFOLDING", "category": "Shopping"}
+{"item_name": "BACKPACKSCHOOL", "category": "Shopping"}
+{"item_name": "WATCHBANDSILICONE", "category": "Shopping"}
+{"item_name": "CURTAINRODSET", "category": "Shopping"}
+{"item_name": "TUPPERWARESET5PC", "category": "Shopping"}
+{"item_name": "FLASHLIGHTLED", "category": "Shopping"}
+{"item_name": "WALLETLEATHERMENS", "category": "Shopping"}
+{"item_name": "SCARFWINTERKNIT", "category": "Shopping"}
+{"item_name": "GIFTWRAPROLL", "category": "Shopping"}
+{"item_name": "BATTERIESAA8PK", "category": "Shopping"}
+{"item_name": "PILLOWMEMORYFOAM", "category": "Shopping"}
+{"item_name": "HAIRDRYERTRAVEL", "category": "Shopping"}
+{"item_name": "ESCAPEROOMBOOKING", "category": "Entertainment"}
+{"item_name": "LASERTAGSESSION", "category": "Entertainment"}
+{"item_name": "BOARDGAMECAFEENTRY", "category": "Entertainment"}
+{"item_name": "SPOTIFYPREMIUMMO", "category": "Entertainment"}
+{"item_name": "ZOOADMISSIONTIX", "category": "Entertainment"}
+{"item_name": "KARAOKEROOMHR", "category": "Entertainment"}
+{"item_name": "THEMEPARKPASSDAY", "category": "Entertainment"}
+{"item_name": "COMICCONTIX", "category": "Entertainment"}
+{"item_name": "STREAMINGHULUMO", "category": "Entertainment"}
+{"item_name": "BOWLINGSHOERENT", "category": "Entertainment"}
+{"item_name": "MAGICSHOWTIX", "category": "Entertainment"}
+{"item_name": "PINBALLARCADECARD", "category": "Entertainment"}
+{"item_name": "CHIROPRACTORVISIT", "category": "Health, Wellness and Personal Care"}
+{"item_name": "SUNSCREENSPF50", "category": "Health, Wellness and Personal Care"}
+{"item_name": "ALLERGYMEDSCAP", "category": "Health, Wellness and Personal Care"}
+{"item_name": "FACEWASHCLEANSER", "category": "Health, Wellness and Personal Care"}
+{"item_name": "GYMMEMBERSHIPMO", "category": "Health, Wellness and Personal Care"}
+{"item_name": "PRENATALVITAMINS", "category": "Health, Wellness and Personal Care"}
+{"item_name": "DENTALCLEANINGVISIT", "category": "Health, Wellness and Personal Care"}
+{"item_name": "HEARINGAIDBATTERY", "category": "Health, Wellness and Personal Care"}
+{"item_name": "BANDAGEBOXASST", "category": "Health, Wellness and Personal Care"}
+{"item_name": "SHAMPOOANTIDANDRUFF", "category": "Health, Wellness and Personal Care"}
+{"item_name": "THERAPYSESSIONCOPAY", "category": "Health, Wellness and Personal Care"}
+{"item_name": "BABYWIPESPK3", "category": "Health, Wellness and Personal Care"}
+{"item_name": "ROOFREPAIRSVC", "category": "Housing"}
+{"item_name": "PLUMBERCALLOUTFEE", "category": "Housing"}
+{"item_name": "GARDENERSVCMONTHLY", "category": "Housing"}
+{"item_name": "HOAFEEQTRLY", "category": "Housing"}
+{"item_name": "CARPETCLEANINGSVC", "category": "Housing"}
+{"item_name": "WINDOWREPLACEMENTSVC", "category": "Housing"}
+{"item_name": "GUTTERCLEANINGSVC", "category": "Housing"}
+{"item_name": "LOCKCHANGESVC", "category": "Housing"}
+{"item_name": "TERMITEINSPECTIONFEE", "category": "Housing"}
+{"item_name": "DRIVEWAYPAVINGSVC", "category": "Housing"}
+{"item_name": "INTERNETBILLMO", "category": "Utilities"}
+{"item_name": "TRASHCOLLECTIONFEE", "category": "Utilities"}
+{"item_name": "NATURALGASBILLMAR", "category": "Utilities"}
+{"item_name": "CELLPHONEBILLUNLTD", "category": "Utilities"}
+{"item_name": "WATERSEWERCOMBOBILL", "category": "Utilities"}
+{"item_name": "STREAMINGINTERNETBNDL", "category": "Utilities"}
+{"item_name": "POSTAGESTAMPSBOOK", "category": "Utilities"}
+{"item_name": "ELECTRICUSAGECHGMAY", "category": "Utilities"}
+{"item_name": "SCHOOLSUPPLYKITPK", "category": "Education"}
+{"item_name": "TUTORINGSESSIONHR", "category": "Education"}
+{"item_name": "EXAMFEESTANDARDIZED", "category": "Education"}
+{"item_name": "COLLEGEBOOKSTORECHG", "category": "Education"}
+{"item_name": "ONLINECOURSEPLATFORM", "category": "Education"}
+{"item_name": "GRADAPPFEEMBA", "category": "Education"}
+{"item_name": "SCHOOLACTIVITYFEE", "category": "Education"}
+{"item_name": "FIELDTRIPFEESCH", "category": "Education"}
+{"item_name": "EXPEDIAHOTELBOOKING", "category": "Travel"}
+{"item_name": "RENTALCARUPGRADEFEE", "category": "Travel"}
+{"item_name": "RESORTFEEDAILY", "category": "Travel"}
+{"item_name": "FLIGHTCHANGEFEE", "category": "Travel"}
+{"item_name": "TOURPACKAGEDEPOSIT", "category": "Travel"}
+{"item_name": "AIRPORTLOUNGEACCESS", "category": "Travel"}
+{"item_name": "MORTGAGEINTERESTPMT", "category": "Financial"}
+{"item_name": "CREDITCARDLATEFEE", "category": "Financial"}
+{"item_name": "CHECKINGACCTMAINTFEE", "category": "Financial"}
+{"item_name": "STOCKTRADECOMMISSION", "category": "Financial"}
+{"item_name": "LOANORIGINATIONFEE", "category": "Financial"}
+{"item_name": "FOREIGNTXNFEE", "category": "Financial"}
+{"item_name": "MISCADJCODE19", "category": "Other"}
+{"item_name": "LINEITEMUNDEF", "category": "Other"}
+{"item_name": "REF#00231", "category": "Other"}
+{"item_name": "VOIDTRANSACTION", "category": "Other"}
+{"item_name": "CHKNBRTH32OZ", "category": "Groceries"}
+{"item_name": "Frozen Broccoli 1kg", "category": "Groceries"}
+{"item_name": "PRKCHOPBNLESS", "category": "Groceries"}
+{"item_name": "Cereal CornFlakes 500g", "category": "Groceries"}
+{"item_name": "TOMATOPASTE6OZ", "category": "Groceries"}
+{"item_name": "Almond Milk Unsweetened 1L", "category": "Groceries"}
+{"item_name": "GRNDBEEF80/20", "category": "Groceries"}
+{"item_name": "Parmesan Wedge 200g", "category": "Groceries"}
+{"item_name": "SPAGHETTINOODLE1LB", "category": "Groceries"}
+{"item_name": "Mayo Jar 30oz", "category": "Groceries"}
+{"item_name": "APPLESFUJI3LB", "category": "Groceries"}
+{"item_name": "Brown Rice 5LB Bag", "category": "Groceries"}
+{"item_name": "YOGURTCUPSTRWBRY6PK", "category": "Groceries"}
+{"item_name": "Lentils Dry 1kg", "category": "Groceries"}
+{"item_name": "SMOKEDHAM1LB", "category": "Groceries"}
+{"item_name": "Peanut Butter Creamy 18oz", "category": "Groceries"}
+{"item_name": "UBERTRIP8827", "category": "Transportation"}
+{"item_name": "METROCARDRELOAD", "category": "Transportation"}
+{"item_name": "PARKGARAGEDWNTN", "category": "Transportation"}
+{"item_name": "CARBATTERYREPL", "category": "Transportation"}
+{"item_name": "BRAKEPADSSET", "category": "Transportation"}
+{"item_name": "ETOLLACCTRELOAD", "category": "Transportation"}
+{"item_name": "TAXIFARECASH", "category": "Transportation"}
+{"item_name": "SCOOTERSHAREMIN", "category": "Transportation"}
+{"item_name": "WIPERBLADESET2", "category": "Transportation"}
+{"item_name": "AIRFILTERENGINE", "category": "Transportation"}
+{"item_name": "VALETPARKINGFEE", "category": "Transportation"}
+{"item_name": "MOTOROIL5QT", "category": "Transportation"}
+{"item_name": "YOGA MAT PURPLE", "category": "Shopping"}
+{"item_name": "PHONECASESILICONE", "category": "Shopping"}
+{"item_name": "DESKLAMPLED", "category": "Shopping"}
+{"item_name": "RAINCOATMENSMED", "category": "Shopping"}
+{"item_name": "SNEAKERSRUNNING", "category": "Shopping"}
+{"item_name": "THROWBLANKETFLEECE", "category": "Shopping"}
+{"item_name": "KEYCHAINMETAL", "category": "Shopping"}
+{"item_name": "SUNGLASSESAVIATOR", "category": "Shopping"}
+{"item_name": "HANDBAGLEATHER", "category": "Shopping"}
+{"item_name": "GIFTCARDAMAZON50", "category": "Shopping"}
+{"item_name": "TOOLKITBASIC", "category": "Shopping"}
+{"item_name": "CANDLESCENTEDJAR", "category": "Shopping"}
+{"item_name": "PICTUREFRAME8X10", "category": "Shopping"}
+{"item_name": "LUNCHBOXINSULATED", "category": "Shopping"}
+{"item_name": "PAINTBALLADMIT", "category": "Entertainment"}
+{"item_name": "TRAMPOLINEPARKHR", "category": "Entertainment"}
+{"item_name": "DISNEYPLUSMO", "category": "Entertainment"}
+{"item_name": "VINYLRECORDALBUM", "category": "Entertainment"}
+{"item_name": "GOLFDRIVINGRANGE", "category": "Entertainment"}
+{"item_name": "TICKETMASTERFEE", "category": "Entertainment"}
+{"item_name": "VIDEOGAMEDWNLD", "category": "Entertainment"}
+{"item_name": "AQUARIUMADMIT2", "category": "Entertainment"}
+{"item_name": "RAZORCARTRIDGE4PK", "category": "Health, Wellness and Personal Care"}
+{"item_name": "EYEDROPSLUBRICANT", "category": "Health, Wellness and Personal Care"}
+{"item_name": "PODIATRISTVISITCOPAY", "category": "Health, Wellness and Personal Care"}
+{"item_name": "PROTEINPWDRVANILLA", "category": "Health, Wellness and Personal Care"}
+{"item_name": "ACNECREAMTUBE", "category": "Health, Wellness and Personal Care"}
+{"item_name": "PHYSICALTHERAPYSESS", "category": "Health, Wellness and Personal Care"}
+{"item_name": "NAILSALONMANI", "category": "Health, Wellness and Personal Care"}
+{"item_name": "COUGHSYRUPBTL", "category": "Health, Wellness and Personal Care"}
+{"item_name": "ORTHOINSOLEPAIR", "category": "Health, Wellness and Personal Care"}
+{"item_name": "FACIALSPAPKG", "category": "Health, Wellness and Personal Care"}
+{"item_name": "APPLIANCEREPAIRSVC", "category": "Housing"}
+{"item_name": "FENCEREPAIRCALLOUT", "category": "Housing"}
+{"item_name": "CONDOASSOCFEE", "category": "Housing"}
+{"item_name": "SMOKEDETECTORINSTALL", "category": "Housing"}
+{"item_name": "FLOORREFINISHSVC", "category": "Housing"}
+{"item_name": "RENTJUNE2024", "category": "Housing"}
+{"item_name": "LANDLINEPHONEBILL", "category": "Utilities"}
+{"item_name": "RECYCLINGPICKUPFEE", "category": "Utilities"}
+{"item_name": "PROPANEDELIVERYQTR", "category": "Utilities"}
+{"item_name": "BROADBANDUPGRADEFEE", "category": "Utilities"}
+{"item_name": "WATERHEATERRENTALFEE", "category": "Utilities"}
+{"item_name": "STREAMINGDATAADDON", "category": "Utilities"}
+{"item_name": "MUNICIPALWATERCHG", "category": "Utilities"}
+{"item_name": "COURIERPKGDELIVERY", "category": "Utilities"}
+{"item_name": "ARTCLASSSUPPLYFEE", "category": "Education"}
+{"item_name": "CERTEXAMPROCTORFEE", "category": "Education"}
+{"item_name": "KINDERGARTENREGFEE", "category": "Education"}
+{"item_name": "COLLEGEAPPFEE", "category": "Education"}
+{"item_name": "MUSICTHEORYCOURSE", "category": "Education"}
+{"item_name": "LIBRARYLATEFEEBK", "category": "Education"}
+{"item_name": "TRAINTICKETEURORAIL", "category": "Travel"}
+{"item_name": "VACATIONPKGBALI", "category": "Travel"}
+{"item_name": "BAGGAGEFEEINTL", "category": "Travel"}
+{"item_name": "YACHTCHARTERDAY", "category": "Travel"}
+{"item_name": "TOURISTVISAAPPFEE", "category": "Travel"}
+{"item_name": "HOSTELBOOKINGNT", "category": "Travel"}
+{"item_name": "WIREFEEDOMESTIC", "category": "Financial"}
+{"item_name": "CDRENEWALFEE", "category": "Financial"}
+{"item_name": "AUTOLOANPAYMENTMO", "category": "Financial"}
+{"item_name": "NOTARYPUBLICFEE", "category": "Financial"}
+{"item_name": "CREDITREPORTPULLFEE", "category": "Financial"}
+{"item_name": "SAVINGSACCTMINBALFEE", "category": "Financial"}
+{"item_name": "CODE88XZ", "category": "Other"}
+{"item_name": "LINEADJ-00", "category": "Other"}
+{"item_name": "UNSPECIFIEDCHG", "category": "Other"}
+{"item_name": "TXNREF4432", "category": "Other"}
+{"item_name": "WHLWHEATBRD24OZ", "category": "Groceries"}
+{"item_name": "Ground Turkey 1lb", "category": "Groceries"}
+{"item_name": "FRZNPEAS2LB", "category": "Groceries"}
+{"item_name": "Cheddar Block 8oz", "category": "Groceries"}
+{"item_name": "EGGSDZNLRG", "category": "Groceries"}
+{"item_name": "Basmati Rice 2kg", "category": "Groceries"}
+{"item_name": "OLIVEOILEVOO500ML", "category": "Groceries"}
+{"item_name": "Canned Tuna 3pk", "category": "Groceries"}
+{"item_name": "CRNFLAKESCEREAL", "category": "Groceries"}
+{"item_name": "Milk Whole 1Gal", "category": "Groceries"}
+{"item_name": "APPLESAUCECUPS6PK", "category": "Groceries"}
+{"item_name": "Ketchup Squeeze 20oz", "category": "Groceries"}
+{"item_name": "FRZNCORNKERNEL", "category": "Groceries"}
+{"item_name": "Pasta Penne 1lb", "category": "Groceries"}
+{"item_name": "BBQSAUCEBTL18OZ", "category": "Groceries"}
+{"item_name": "Raisins Box 12oz", "category": "Groceries"}
+{"item_name": "BLUETOOTHSPEAKERMINI", "category": "Shopping"}
+{"item_name": "Throw Pillow Cover", "category": "Shopping"}
+{"item_name": "LAUNDRYBASKETXL", "category": "Shopping"}
+{"item_name": "Garden Hose 50ft", "category": "Shopping"}
+{"item_name": "STAPLERHVYDTY", "category": "Shopping"}
+{"item_name": "Picture Frame Set 3pc", "category": "Shopping"}
+{"item_name": "WALLCLOCKROUND", "category": "Shopping"}
+{"item_name": "Bath Towel Set 4pc", "category": "Shopping"}
+{"item_name": "EXTCORD25FT", "category": "Shopping"}
+{"item_name": "Notebook Spiral 5pk", "category": "Shopping"}
+{"item_name": "DOORMATCOIR", "category": "Shopping"}
+{"item_name": "Phone Charger Cable", "category": "Shopping"}
+{"item_name": "NETFLIXANNUALSUB", "category": "Entertainment"}
+{"item_name": "Concert Ticket GA", "category": "Entertainment"}
+{"item_name": "ARCADETOKENS20PK", "category": "Entertainment"}
+{"item_name": "Movie Ticket Matinee", "category": "Entertainment"}
+{"item_name": "MINIGOLFADMIT2", "category": "Entertainment"}
+{"item_name": "Xbox Game Pass Mo", "category": "Entertainment"}
+{"item_name": "PAINTNSIPCLASS", "category": "Entertainment"}
+{"item_name": "Comedy Club Cover Chg", "category": "Entertainment"}
+{"item_name": "TOOTHPASTEWHITENING", "category": "Health, Wellness and Personal Care"}
+{"item_name": "Deodorant Stick Mens", "category": "Health, Wellness and Personal Care"}
+{"item_name": "VITAMINCGUMMIES", "category": "Health, Wellness and Personal Care"}
+{"item_name": "Prenatal Massage Sess", "category": "Health, Wellness and Personal Care"}
+{"item_name": "CONTACTLENSSOLN", "category": "Health, Wellness and Personal Care"}
+{"item_name": "Hand Sanitizer 8oz", "category": "Health, Wellness and Personal Care"}
+{"item_name": "LIPBALMSPF15", "category": "Health, Wellness and Personal Care"}
+{"item_name": "Eyebrow Threading Svc", "category": "Health, Wellness and Personal Care"}
+{"item_name": "MULTIVITAMINADULT", "category": "Health, Wellness and Personal Care"}
+{"item_name": "Body Lotion 16oz", "category": "Health, Wellness and Personal Care"}
+{"item_name": "FLUSHOTCOPAY", "category": "Health, Wellness and Personal Care"}
+{"item_name": "Acupuncture Session", "category": "Health, Wellness and Personal Care"}
+{"item_name": "RENTPYMTAPRIL", "category": "Housing"}
+{"item_name": "HVACFILTERSVC", "category": "Housing"}
+{"item_name": "Lawn Mowing Svc Wkly", "category": "Housing"}
+{"item_name": "HOMEOWNERASSESSFEE", "category": "Housing"}
+{"item_name": "Pest Control Qtrly", "category": "Housing"}
+{"item_name": "DRYWALLREPAIRSVC", "category": "Housing"}
+{"item_name": "Security Deposit Refund Adj", "category": "Housing"}
+{"item_name": "CHIMNEYSWEEPSVC", "category": "Housing"}
+{"item_name": "Property Mgmt Fee Mo", "category": "Housing"}
+{"item_name": "DECKSTAININGSVC", "category": "Housing"}
+{"item_name": "ELECBILLJUN", "category": "Utilities"}
+{"item_name": "Water Bill Monthly", "category": "Utilities"}
+{"item_name": "PHONEPLANFAMILY", "category": "Utilities"}
+{"item_name": "Cable TV Bundle", "category": "Utilities"}
+{"item_name": "SEWERUSAGEFEE", "category": "Utilities"}
+{"item_name": "Internet Install Fee", "category": "Utilities"}
+{"item_name": "PROPANETANKREFILL", "category": "Utilities"}
+{"item_name": "Mobile Data Topup", "category": "Utilities"}
+{"item_name": "TRASHBINRENTALFEE", "category": "Utilities"}
+{"item_name": "Mail Forwarding Svc", "category": "Utilities"}
+{"item_name": "SATPREPCOURSE", "category": "Education"}
+{"item_name": "Textbook Rental Fee", "category": "Education"}
+{"item_name": "SWIMLESSONSKIDS", "category": "Education"}
+{"item_name": "Online Cert Exam Fee", "category": "Education"}
+{"item_name": "SCHOOLYEARBOOKFEE", "category": "Education"}
+{"item_name": "Piano Lesson Hourly", "category": "Education"}
+{"item_name": "FLIGHTBAGGAGEUPGRADE", "category": "Travel"}
+{"item_name": "Hotel Resort Deposit", "category": "Travel"}
+{"item_name": "CARRENTALDAILY", "category": "Travel"}
+{"item_name": "Cruise Excursion Fee", "category": "Travel"}
+{"item_name": "AIRBNBCLEANINGFEE", "category": "Travel"}
+{"item_name": "Travel Insurance Premium", "category": "Travel"}
+{"item_name": "ATMWITHDRAWALFEE", "category": "Financial"}
+{"item_name": "Overdraft Protection Fee", "category": "Financial"}
+{"item_name": "INSURANCEPREMIUMAUTO", "category": "Financial"}
+{"item_name": "Late Payment Penalty", "category": "Financial"}
+{"item_name": "WIRETXNINTL", "category": "Financial"}
+{"item_name": "Credit Card Annual Fee", "category": "Financial"}
+{"item_name": "LOANPAYMENTSTUDENT", "category": "Financial"}
+{"item_name": "Safe Deposit Box Fee", "category": "Financial"}
+{"item_name": "MISCTXN0098", "category": "Other"}
+{"item_name": "Unidentified Charge", "category": "Other"}
+{"item_name": "CODEERR471", "category": "Other"}
+{"item_name": "Adjustment Entry", "category": "Other"}
+{"item_name": "REFNUM88812", "category": "Other"}
+{"item_name": "Placeholder Item", "category": "Other"}
+{"item_name": "SUNDRYCHARGE", "category": "Other"}
+{"item_name": "Lorem Ipsum Text", "category": "Other"}
+{"item_name": "Bio Greek Yogurt 500g", "category": "Groceries"}
+{"item_name": "MINICHOCOBARS12PK", "category": "Groceries"}
+{"item_name": "Cream Cheese Philly 8oz", "category": "Groceries"}
+{"item_name": "DARKCHOCOCHIPS200G", "category": "Groceries"}
+{"item_name": "Bio Full Fat Milk 1L", "category": "Groceries"}
+{"item_name": "SHREDDEDMOZZARELLA1LB", "category": "Groceries"}
+{"item_name": "Cottage Cheese Tub", "category": "Groceries"}
+{"item_name": "ALMONDBUTTERJAR", "category": "Groceries"}
+{"item_name": "Granola Bars Box 6ct", "category": "Groceries"}
+{"item_name": "FRZNSHRIMP1LB", "category": "Groceries"}
+{"item_name": "Canned Chickpeas 15oz", "category": "Groceries"}
+{"item_name": "ORGANICSPINACHBAG", "category": "Groceries"}
+{"item_name": "Whole Milk 1 Gallon", "category": "Groceries"}
+{"item_name": "BUTTERUNSALTED454G", "category": "Groceries"}
+{"item_name": "Crackers Saltine Box", "category": "Groceries"}
+{"item_name": "HONEYJAR12OZ", "category": "Groceries"}
+{"item_name": "Bio Eggs 12ct", "category": "Groceries"}
+{"item_name": "INSTANTNOODLESPACK", "category": "Groceries"}
+{"item_name": "Sunscreen SPF50 Spray", "category": "Health, Wellness and Personal Care"}
+{"item_name": "ELECTRICTOOTHBRUSHHEAD", "category": "Health, Wellness and Personal Care"}
+{"item_name": "Prenatal Vitamins 90ct", "category": "Health, Wellness and Personal Care"}
+{"item_name": "ALLERGYRELIEFTABS", "category": "Health, Wellness and Personal Care"}
+{"item_name": "Baby Diapers Size 3", "category": "Health, Wellness and Personal Care"}
+{"item_name": "BABYWIPESFRAGFREE", "category": "Health, Wellness and Personal Care"}
+{"item_name": "Hearing Aid Battery", "category": "Health, Wellness and Personal Care"}
+{"item_name": "CHIROPRACTORSESSFEE", "category": "Health, Wellness and Personal Care"}
+{"item_name": "Massage Therapy 60min", "category": "Health, Wellness and Personal Care"}
+{"item_name": "DENTALCLEANINGCOPAY", "category": "Health, Wellness and Personal Care"}
+{"item_name": "Gym Membership Monthly", "category": "Health, Wellness and Personal Care"}
+{"item_name": "HAIRCUTMENSSVC", "category": "Health, Wellness and Personal Care"}
+{"item_name": "Waxing Svc Legs", "category": "Health, Wellness and Personal Care"}
+{"item_name": "BLOODPRESSUREMONITOR", "category": "Health, Wellness and Personal Care"}
+{"item_name": "First Aid Kit Small", "category": "Health, Wellness and Personal Care"}
+{"item_name": "Blender Countertop", "category": "Shopping"}
+{"item_name": "TODDLERTOYPUZZLE", "category": "Shopping"}
+{"item_name": "Wireless Mouse Blk", "category": "Shopping"}
+{"item_name": "SCARFWOOLKNIT", "category": "Shopping"}
+{"item_name": "Umbrella Compact", "category": "Shopping"}
+{"item_name": "DOGLEASHNYLON", "category": "Shopping"}
+{"item_name": "Vacuum Bags Set 4pk", "category": "Shopping"}
+{"item_name": "WALLETLEATHERBIFOLD", "category": "Shopping"}
+{"item_name": "Gift Wrap Roll", "category": "Shopping"}
+{"item_name": "HEADPHONESOVEREAR", "category": "Shopping"}
+{"item_name": "Kids Backpack Print", "category": "Shopping"}
+{"item_name": "CUTLERYSET12PC", "category": "Shopping"}
+{"item_name": "Bowling Lane Hr", "category": "Entertainment"}
+{"item_name": "ESCAPEROOMADMIT4", "category": "Entertainment"}
+{"item_name": "Spotify Premium Mo", "category": "Entertainment"}
+{"item_name": "BOARDGAMECAFEENTRY", "category": "Entertainment"}
+{"item_name": "Zoo Ticket Adult", "category": "Entertainment"}
+{"item_name": "COMICBOOKISSUE", "category": "Entertainment"}
+{"item_name": "Karaoke Room Hr", "category": "Entertainment"}
+{"item_name": "LASERTAGADMIT", "category": "Entertainment"}
+{"item_name": "Streaming Rental Movie", "category": "Entertainment"}
+{"item_name": "PAINTBALLGEARRENTAL", "category": "Entertainment"}
+{"item_name": "MISCFEECODE77", "category": "Other"}
+{"item_name": "Unknown Item 002", "category": "Other"}
+{"item_name": "ADJUSTMENTCR09", "category": "Other"}
+{"item_name": "Placeholder Line", "category": "Other"}
+{"item_name": "TAXREMITCODE", "category": "Other"}
+{"item_name": "City of Austin Permit Fee", "category": "Other"}
+{"item_name": "GENERICSKU0001", "category": "Other"}
+{"item_name": "Rounding Adj", "category": "Other"}
+{"item_name": "COUPONREDEEMCODE", "category": "Other"}
+{"item_name": "System Generated Txn", "category": "Other"}
+{"item_name": "Gutter Cleaning Svc", "category": "Housing"}
+{"item_name": "LOCKSMITHCALLOUT", "category": "Housing"}
+{"item_name": "HOA Late Fee", "category": "Housing"}
+{"item_name": "ROOFINSPECTIONSVC", "category": "Housing"}
+{"item_name": "Gas Bill Winter Qtr", "category": "Utilities"}
+{"item_name": "CELLPHONEDATAPLAN", "category": "Utilities"}
+{"item_name": "Septic Svc Fee", "category": "Utilities"}
+{"item_name": "STREAMINGINTERNETBNDL", "category": "Utilities"}
+{"item_name": "Water Softener Rental", "category": "Utilities"}
+{"item_name": "POSTALBOXRENTALFEE", "category": "Utilities"}
+{"item_name": "SVCMATLSTDPACKUTIL", "category": "Utilities"}
+{"item_name": "Oil Change Svc", "category": "Transportation"}
+{"item_name": "RIDESHAREAIRPORT", "category": "Transportation"}
+{"item_name": "Bus Pass Monthly", "category": "Transportation"}
+{"item_name": "TIREPATCHSVC", "category": "Transportation"}
+{"item_name": "Ferry Ticket One Way", "category": "Transportation"}
+{"item_name": "CARWASHEXPRESS", "category": "Transportation"}
+{"item_name": "Toll Tag Reload", "category": "Transportation"}
+{"item_name": "PARKINGMETERCOINS", "category": "Transportation"}
+{"item_name": "Wire Transfer Fee Out", "category": "Financial"}
+{"item_name": "CREDITLINEANNUALFEE", "category": "Financial"}
+{"item_name": "IRA Mgmt Fee", "category": "Financial"}
+{"item_name": "MORTGAGEPAYMENTMO", "category": "Financial"}
+{"item_name": "Check Order Fee", "category": "Financial"}
+{"item_name": "Resort Reserv Fee", "category": "Travel"}
+{"item_name": "FLIGHTCHANGEFEE", "category": "Travel"}
+{"item_name": "Tour Guide Tip", "category": "Travel"}
+{"item_name": "TRAVELVISAPROCESSING", "category": "Travel"}
+{"item_name": "Online Course Enroll Fee", "category": "Education"}
+{"item_name": "TUTORINGSESSIONHR", "category": "Education"}
+{"item_name": "DINEINORDER#4521", "category": "Food and beverage"}
+{"item_name": "FRZNBROCCOLI16OZ", "category": "Groceries"}
+{"item_name": "Jasmine Rice 5kg", "category": "Groceries"}
+{"item_name": "CannedCornNiblets", "category": "Groceries"}
+{"item_name": "PeanutButterCrunchy340G", "category": "Groceries"}
+{"item_name": "SOYSAUCEBTL500ML", "category": "Groceries"}
+{"item_name": "Frozen Waffles 10ct", "category": "Groceries"}
+{"item_name": "ParmesanWedge200G", "category": "Groceries"}
+{"item_name": "OatMilk1L", "category": "Groceries"}
+{"item_name": "CANNEDBLACKBEANS15OZ", "category": "Groceries"}
+{"item_name": "Tortilla Wraps 8pk", "category": "Groceries"}
+{"item_name": "BrownSugar1KG", "category": "Groceries"}
+{"item_name": "SlicedHamDeli200G", "category": "Groceries"}
+{"item_name": "APPLEJUICECARTON1.5L", "category": "Groceries"}
+{"item_name": "Frozen Mixed Berries 500g", "category": "Groceries"}
+{"item_name": "TaxiFareNightSurge", "category": "Transportation"}
+{"item_name": "GRABCARFARE12.50", "category": "Transportation"}
+{"item_name": "Metro Card Topup", "category": "Transportation"}
+{"item_name": "SHELLFUEL91OCT", "category": "Transportation"}
+{"item_name": "ParkingGarageDailyRate", "category": "Transportation"}
+{"item_name": "CARBATTERYREPLACE", "category": "Transportation"}
+{"item_name": "UberXTripDowntown", "category": "Transportation"}
+{"item_name": "TOLLROADEZPASS", "category": "Transportation"}
+{"item_name": "Brake Pad Replacement", "category": "Transportation"}
+{"item_name": "TrainTicketOneWay", "category": "Transportation"}
+{"item_name": "SCOOTERRENTAL30MIN", "category": "Transportation"}
+{"item_name": "Windshield Wiper Blades", "category": "Transportation"}
+{"item_name": "USBCCHARGERBRICK", "category": "Shopping"}
+{"item_name": "Throw Blanket Fleece", "category": "Shopping"}
+{"item_name": "SNEAKERSRUNNINGMENS", "category": "Shopping"}
+{"item_name": "KitchenKnifeSet6PC", "category": "Shopping"}
+{"item_name": "WRAPPINGPAPERROLL", "category": "Shopping"}
+{"item_name": "Yoga Mat Nonslip", "category": "Shopping"}
+{"item_name": "PHONECASECLEAR", "category": "Shopping"}
+{"item_name": "Desk Lamp LED", "category": "Shopping"}
+{"item_name": "SUNGLASSESAVIATOR", "category": "Shopping"}
+{"item_name": "Kids Puzzle 100pc", "category": "Shopping"}
+{"item_name": "HAIRDRYERCOMPACT", "category": "Shopping"}
+{"item_name": "GIFTCARDAMAZON25", "category": "Shopping"}
+{"item_name": "ThemeParkDayPass", "category": "Entertainment"}
+{"item_name": "VRGAMEARCADETKN", "category": "Entertainment"}
+{"item_name": "ConcertVIPUpgrade", "category": "Entertainment"}
+{"item_name": "PoolTableRentalHr", "category": "Entertainment"}
+{"item_name": "DisneyPlusAnnual", "category": "Entertainment"}
+{"item_name": "TRIVIANIGHTENTRY", "category": "Entertainment"}
+{"item_name": "GolfDrivingRangeBkt", "category": "Entertainment"}
+{"item_name": "Live Music Cover Charge", "category": "Entertainment"}
+{"item_name": "RX#5512390", "category": "Health, Wellness and Personal Care"}
+{"item_name": "IBUPROFEN200MGBTL", "category": "Health, Wellness and Personal Care"}
+{"item_name": "Physical Therapy Session", "category": "Health, Wellness and Personal Care"}
+{"item_name": "SHAMPOOANTIDANDRUFF", "category": "Health, Wellness and Personal Care"}
+{"item_name": "NailSalonManiPedi", "category": "Health, Wellness and Personal Care"}
+{"item_name": "COLDMEDSYRUP4OZ", "category": "Health, Wellness and Personal Care"}
+{"item_name": "Yoga Class Drop-in", "category": "Health, Wellness and Personal Care"}
+{"item_name": "RAZORREFILLCARTRIDGE4PK", "category": "Health, Wellness and Personal Care"}
+{"item_name": "Dermatologist Copay", "category": "Health, Wellness and Personal Care"}
+{"item_name": "PRENATALVITAMINGUMMIES", "category": "Health, Wellness and Personal Care"}
+{"item_name": "WindowReplacementSvc", "category": "Housing"}
+{"item_name": "LAWNFERTILIZERSVC", "category": "Housing"}
+{"item_name": "Carpet Cleaning Svc", "category": "Housing"}
+{"item_name": "GARAGEDOORREPAIR", "category": "Housing"}
+{"item_name": "Home Insurance Inspection Fee", "category": "Housing"}
+{"item_name": "PLUMBINGREPAIRCALL", "category": "Housing"}
+{"item_name": "WATERBILLQTR", "category": "Utilities"}
+{"item_name": "Internet Service Fee Mo", "category": "Utilities"}
+{"item_name": "ELECUSAGECHGMAY", "category": "Utilities"}
+{"item_name": "Landline Phone Bill", "category": "Utilities"}
+{"item_name": "GASBILLSUMMERQTR", "category": "Utilities"}
+{"item_name": "Trash Collection Fee Mo", "category": "Utilities"}
+{"item_name": "ONLINECODINGBOOTCAMP", "category": "Education"}
+{"item_name": "Spanish Textbook 3rd Ed", "category": "Education"}
+{"item_name": "SATPREPMATERIALS", "category": "Education"}
+{"item_name": "Guitar Lesson Package", "category": "Education"}
+{"item_name": "UNIVERSITYAPPFEE", "category": "Education"}
+{"item_name": "Science Fair Supplies Kit", "category": "Education"}
+{"item_name": "HOTELDEPOSITNONREF", "category": "Travel"}
+{"item_name": "Flight Change Fee Intl", "category": "Travel"}
+{"item_name": "AIRBNBCLEANFEEEXTRA", "category": "Travel"}
+{"item_name": "Rental Car Insurance Addon", "category": "Travel"}
+{"item_name": "CRUISEPORTFEE", "category": "Travel"}
+{"item_name": "Travel Visa Application Fee", "category": "Travel"}
+{"item_name": "WIREFEEOUTGOINGINTL", "category": "Financial"}
+{"item_name": "Late Fee Credit Card", "category": "Financial"}
+{"item_name": "LOANORIGINATIONFEE", "category": "Financial"}
+{"item_name": "Overdraft Fee Checking", "category": "Financial"}
+{"item_name": "ANNUALMEMBERSHIPCARDFEE", "category": "Financial"}
+{"item_name": "Check Printing Fee", "category": "Financial"}
+{"item_name": "CODEUNSPEC992", "category": "Other"}
+{"item_name": "City of Denver Fee", "category": "Other"}
+{"item_name": "ADJLINE00213", "category": "Other"}
+{"item_name": "Misc Charge Pending", "category": "Other"}
+{"item_name": "TXNERR5521", "category": "Other"}
+{"item_name": "Rounding Correction", "category": "Other"}
+{"item_name": "GrilledSalmonPlate", "category": "Food and beverage"}
+{"item_name": "IcedMochaLarge", "category": "Food and beverage"}
+{"item_name": "ChickenCaesarWrap", "category": "Food and beverage"}
+{"item_name": "DraftBeerPint", "category": "Food and beverage"}
+{"item_name": "FRZNPEAS1LB", "category": "Groceries"}
+{"item_name": "Greek Olives Jar 250g", "category": "Groceries"}
+{"item_name": "RAWCHKNBRST2LB", "category": "Groceries"}
+{"item_name": "Basmati Rice 10kg Bag", "category": "Groceries"}
+{"item_name": "CANNEDTUNAINWATER", "category": "Groceries"}
+{"item_name": "Sourdough Loaf Fresh", "category": "Groceries"}
+{"item_name": "MILKCHOC2PCT1GAL", "category": "Groceries"}
+{"item_name": "Brown Eggs Dozen", "category": "Groceries"}
+{"item_name": "SHRIMPRAWFRZN1KG", "category": "Groceries"}
+{"item_name": "Cheddar Block 400g", "category": "Groceries"}
+{"item_name": "PASTASPAGHETTI500G", "category": "Groceries"}
+{"item_name": "Fresh Basil Bunch", "category": "Groceries"}
+{"item_name": "CANNEDTOMATOESDICED", "category": "Groceries"}
+{"item_name": "Tofu Firm Block", "category": "Groceries"}
+{"item_name": "BELLPEPPERSMIXED3CT", "category": "Groceries"}
+{"item_name": "Maple Syrup Bottle", "category": "Groceries"}
+{"item_name": "GROUNDBEEF1LB80/20", "category": "Groceries"}
+{"item_name": "Coconut Milk Can 400ml", "category": "Groceries"}
+{"item_name": "THROWPILLOWCOVER18X18", "category": "Shopping"}
+{"item_name": "Area Rug 5x7", "category": "Shopping"}
+{"item_name": "BLUETOOTHSPEAKERMINI", "category": "Shopping"}
+{"item_name": "Men's Dress Shoes Sz10", "category": "Shopping"}
+{"item_name": "LAUNDRYDETERGENTPODS", "category": "Shopping"}
+{"item_name": "Kids Rain Jacket", "category": "Shopping"}
+{"item_name": "PHONESCREENPROTECTOR", "category": "Shopping"}
+{"item_name": "Ceramic Mug Set 4pc", "category": "Shopping"}
+{"item_name": "GARDENHOSE50FT", "category": "Shopping"}
+{"item_name": "Picture Frame 8x10", "category": "Shopping"}
+{"item_name": "TABLETCASEFOLIO", "category": "Shopping"}
+{"item_name": "Bath Towel Set", "category": "Shopping"}
+{"item_name": "STORAGEBINSPLASTIC3PK", "category": "Shopping"}
+{"item_name": "Gift Card Starbucks 20", "category": "Shopping"}
+{"item_name": "BACKPACKLAPTOP15IN", "category": "Shopping"}
+{"item_name": "TOOTHPASTEWHITENING", "category": "Health, Wellness and Personal Care"}
+{"item_name": "Acne Treatment Cream", "category": "Health, Wellness and Personal Care"}
+{"item_name": "VITAMINCTABS500MG", "category": "Health, Wellness and Personal Care"}
+{"item_name": "Deodorant Stick Men", "category": "Health, Wellness and Personal Care"}
+{"item_name": "CONTACTLENSSOLUTION", "category": "Health, Wellness and Personal Care"}
+{"item_name": "Prenatal Massage Session", "category": "Health, Wellness and Personal Care"}
+{"item_name": "EARPLUGSFOAM50PR", "category": "Health, Wellness and Personal Care"}
+{"item_name": "Allergy Nasal Spray", "category": "Health, Wellness and Personal Care"}
+{"item_name": "BABYFORMULAPOWDER", "category": "Health, Wellness and Personal Care"}
+{"item_name": "Podiatrist Visit Copay", "category": "Health, Wellness and Personal Care"}
+{"item_name": "HANDSANITIZER8OZ", "category": "Health, Wellness and Personal Care"}
+{"item_name": "Therapy Session Copay", "category": "Health, Wellness and Personal Care"}
+{"item_name": "LYFTRIDEHOME", "category": "Transportation"}
+{"item_name": "Diesel Fuel 45L", "category": "Transportation"}
+{"item_name": "CARINSPECTIONFEE", "category": "Transportation"}
+{"item_name": "Rental Car Daily Rate", "category": "Transportation"}
+{"item_name": "MOTORCYCLEHELMETREPL", "category": "Transportation"}
+{"item_name": "Subway Fare Card", "category": "Transportation"}
+{"item_name": "SPARKPLUGSET4PC", "category": "Transportation"}
+{"item_name": "Valet Parking Fee", "category": "Transportation"}
+{"item_name": "AUTODETAILINGSVC", "category": "Transportation"}
+{"item_name": "Highway Toll E-ZPass", "category": "Transportation"}
+{"item_name": "ARCADETOKENS20PK", "category": "Entertainment"}
+{"item_name": "Movie Ticket IMAX", "category": "Entertainment"}
+{"item_name": "NETFLIXMONTHLYSUB", "category": "Entertainment"}
+{"item_name": "Mini Golf Round", "category": "Entertainment"}
+{"item_name": "CONCERTTICKETGA", "category": "Entertainment"}
+{"item_name": "Board Game Purchase", "category": "Entertainment"}
+{"item_name": "PAINTNIGHTEVENTFEE", "category": "Entertainment"}
+{"item_name": "Streaming Service Annual", "category": "Entertainment"}
+{"item_name": "MISCADJ00987", "category": "Other"}
+{"item_name": "Unclassified Entry", "category": "Other"}
+{"item_name": "CODEPENDING221", "category": "Other"}
+{"item_name": "Reversal Txn", "category": "Other"}
+{"item_name": "GENERICCHARGE5512", "category": "Other"}
+{"item_name": "Unknown SKU 4471", "category": "Other"}
+{"item_name": "FEEUNSPECIFIED", "category": "Other"}
+{"item_name": "Placeholder Fee", "category": "Other"}
+{"item_name": "SYSAUTOGENLINE", "category": "Other"}
+{"item_name": "City Processing Fee Misc", "category": "Other"}
+{"item_name": "ELECTRICBILLAPR", "category": "Utilities"}
+{"item_name": "Water Usage Charge", "category": "Utilities"}
+{"item_name": "GASSVCMONTHLY", "category": "Utilities"}
+{"item_name": "Internet Bill Fiber", "category": "Utilities"}
+{"item_name": "MOBILEDATATOPUP", "category": "Utilities"}
+{"item_name": "Postal Forwarding Fee", "category": "Utilities"}
+{"item_name": "ONLINEQUIZPLATFORMFEE", "category": "Education"}
+{"item_name": "Music Theory Book", "category": "Education"}
+{"item_name": "CERTIFICATIONEXAMFEE", "category": "Education"}
+{"item_name": "Chemistry Lab Kit", "category": "Education"}
+{"item_name": "COLLEGEAPPFEE", "category": "Education"}
+{"item_name": "Piano Lesson Monthly", "category": "Education"}
+{"item_name": "HOTELROOMNIGHTLY", "category": "Travel"}
+{"item_name": "Flight Baggage Fee", "category": "Travel"}
+{"item_name": "CRUISEEXCURSIONFEE", "category": "Travel"}
+{"item_name": "Vacation Rental Deposit", "category": "Travel"}
+{"item_name": "AIRPORTSHUTTLEFEE", "category": "Travel"}
+{"item_name": "ATMWITHDRAWALFEE", "category": "Financial"}
+{"item_name": "Insurance Premium Auto", "category": "Financial"}
+{"item_name": "LOANPAYMENTMO", "category": "Financial"}
+{"item_name": "Card Replacement Fee", "category": "Financial"}
+{"item_name": "RENTPAYMENTMAY", "category": "Housing"}
+{"item_name": "HOMEWARRANTYPLAN", "category": "Housing"}
+{"item_name": "HERSHEYBAR1.55OZ", "category": "Groceries"}
+{"item_name": "Ground Turkey 1kg Pack", "category": "Groceries"}
+{"item_name": "SALTEDCASHEWS200G", "category": "Groceries"}
+{"item_name": "Whole Milk Gallon", "category": "Groceries"}
+{"item_name": "DICEDONIONSFRZN", "category": "Groceries"}
+{"item_name": "GreekYogurtTub500g", "category": "Groceries"}
+{"item_name": "CANNEDCHICKPEAS400G", "category": "Groceries"}
+{"item_name": "RyeBreadLoaf", "category": "Groceries"}
+{"item_name": "MUSTARDDIJON250ML", "category": "Groceries"}
+{"item_name": "Baby Spinach Bag 150g", "category": "Groceries"}
+{"item_name": "ALMONDMILKUNSWTND1L", "category": "Groceries"}
+{"item_name": "ChocolateChips12OZ", "category": "Groceries"}
+{"item_name": "FROZENSHRIMP1LB", "category": "Groceries"}
+{"item_name": "Pita Bread 6pk", "category": "Groceries"}
+{"item_name": "CELERYSTICKSBAG", "category": "Groceries"}
+{"item_name": "InstantNoodlesCup", "category": "Groceries"}
+{"item_name": "FerryTicketOneWay", "category": "Transportation"}
+{"item_name": "BIKERENTALHOURLY", "category": "Transportation"}
+{"item_name": "OilChangeService", "category": "Transportation"}
+{"item_name": "GRABBIKEFARE8.00", "category": "Transportation"}
+{"item_name": "TireRotationSvc", "category": "Transportation"}
+{"item_name": "BUSPASSMONTHLY", "category": "Transportation"}
+{"item_name": "ParkingMeterCoins", "category": "Transportation"}
+{"item_name": "EVCHARGINGSTATIONFEE", "category": "Transportation"}
+{"item_name": "CARWASHSVC", "category": "Transportation"}
+{"item_name": "WirelessMouseUSB", "category": "Shopping"}
+{"item_name": "ToasterOven2Slice", "category": "Shopping"}
+{"item_name": "KIDSBACKPACKSCHOOL", "category": "Shopping"}
+{"item_name": "UmbrellaCompactFolding", "category": "Shopping"}
+{"item_name": "WATCHBANDLEATHER", "category": "Shopping"}
+{"item_name": "Throw Pillow Set 2pc", "category": "Shopping"}
+{"item_name": "SCARFWOOLKNIT", "category": "Shopping"}
+{"item_name": "LEDSTRINGLIGHTS10M", "category": "Shopping"}
+{"item_name": "Notebook Set 3pk", "category": "Shopping"}
+{"item_name": "BowlingLaneRentalHr", "category": "Entertainment"}
+{"item_name": "ESCAPEROOMTICKET2PX", "category": "Entertainment"}
+{"item_name": "SpotifyPremiumMonthly", "category": "Entertainment"}
+{"item_name": "Comic Book Issue #12", "category": "Entertainment"}
+{"item_name": "LASERTAGSESSION", "category": "Entertainment"}
+{"item_name": "ZooAdmissionAdult", "category": "Entertainment"}
+{"item_name": "PINBALLARCADECREDIT", "category": "Entertainment"}
+{"item_name": "SUNSCREENSPF50", "category": "Health, Wellness and Personal Care"}
+{"item_name": "Chiropractor Visit Copay", "category": "Health, Wellness and Personal Care"}
+{"item_name": "COTTONSWABSPACK", "category": "Health, Wellness and Personal Care"}
+{"item_name": "FacialCleanserGel", "category": "Health, Wellness and Personal Care"}
+{"item_name": "DENTALFLOSSWAXED", "category": "Health, Wellness and Personal Care"}
+{"item_name": "Eye Drops Lubricant", "category": "Health, Wellness and Personal Care"}
+{"item_name": "PROTEINPOWDERVANILLA", "category": "Health, Wellness and Personal Care"}
+{"item_name": "GymMembershipMonthly", "category": "Health, Wellness and Personal Care"}
+{"item_name": "BABYWIPESUNSCENTED", "category": "Health, Wellness and Personal Care"}
+{"item_name": "HairGelStrongHold", "category": "Health, Wellness and Personal Care"}
+{"item_name": "HOAFEEMONTHLY", "category": "Housing"}
+{"item_name": "Pest Control Service", "category": "Housing"}
+{"item_name": "ROOFREPAIRINVOICE", "category": "Housing"}
+{"item_name": "Locksmith Service Call", "category": "Housing"}
+{"item_name": "GUTTERCLEANINGSVC", "category": "Housing"}
+{"item_name": "Condo Maintenance Fee", "category": "Housing"}
+{"item_name": "APPLIANCEREPAIRTECH", "category": "Housing"}
+{"item_name": "WATERHEATERRENTALFEE", "category": "Utilities"}
+{"item_name": "Cable TV Bill", "category": "Utilities"}
+{"item_name": "INTERNETINSTALLFEE", "category": "Utilities"}
+{"item_name": "Sewer Usage Charge", "category": "Utilities"}
+{"item_name": "PHONEPLANMONTHLY", "category": "Utilities"}
+{"item_name": "Recycling Pickup Fee", "category": "Utilities"}
+{"item_name": "SATELLITEINTERNETBILL", "category": "Utilities"}
+{"item_name": "School Supplies Bundle", "category": "Education"}
+{"item_name": "ONLINELANGUAGEAPPSUB", "category": "Education"}
+{"item_name": "Field Trip Fee", "category": "Education"}
+{"item_name": "MATHWORKBOOKGR5", "category": "Education"}
+{"item_name": "ArtClassSupplyFee", "category": "Education"}
+{"item_name": "STUDENTIDCARDREPLACE", "category": "Education"}
+{"item_name": "TrainPassEurail", "category": "Travel"}
+{"item_name": "HOTELRESORTFEE", "category": "Travel"}
+{"item_name": "Luggage Storage Fee", "category": "Travel"}
+{"item_name": "VACATIONPKGDEPOSIT", "category": "Travel"}
+{"item_name": "Travel Insurance Premium", "category": "Travel"}
+{"item_name": "AIRPORTLOUNGEACCESS", "category": "Travel"}
+{"item_name": "WIRETRANSFERFEEDOM", "category": "Financial"}
+{"item_name": "Life Insurance Premium", "category": "Financial"}
+{"item_name": "CREDITCARDANNUALFEE", "category": "Financial"}
+{"item_name": "Late Payment Penalty", "category": "Financial"}
+{"item_name": "FOREIGNTXNFEE", "category": "Financial"}
+{"item_name": "Mortgage Payment Mo", "category": "Financial"}
+{"item_name": "MISCLINEITEM001", "category": "Other"}
+{"item_name": "Adjustment Credit", "category": "Other"}
+{"item_name": "UNSPECIFIEDCHG", "category": "Other"}
+{"item_name": "Balance Carry Forward", "category": "Other"}
+{"item_name": "CODE7789UNK", "category": "Other"}
+{"item_name": "Vanilla Latte", "category": "Food and beverage"}
+{"item_name": "Minced Chicken Stir Fry", "category": "Food and beverage"}
+{"item_name": "Caramel Sundae", "category": "Food and beverage"}
+{"item_name": "KITKATMCFLURRY", "category": "Food and beverage"}
+{"item_name": "HotChocolateLarge", "category": "Food and beverage"}
+{"item_name": "GrilledChickenSalad", "category": "Food and beverage"}
+{"item_name": "StrawberryShake", "category": "Food and beverage"}
+{"item_name": "ColdBrewCoffee", "category": "Food and beverage"}
+{"item_name": "FROZENCORNKRNL1LB", "category": "Groceries"}
+{"item_name": "Peanut Butter Jar 500g", "category": "Groceries"}
+{"item_name": "OATMILKBARISTA1L", "category": "Groceries"}
+{"item_name": "Canned Black Beans 15oz", "category": "Groceries"}
+{"item_name": "SHREDDEDCHEDDAR8OZ", "category": "Groceries"}
+{"item_name": "Jasmine Rice 5kg", "category": "Groceries"}
+{"item_name": "BACONSTRIPS12CT", "category": "Groceries"}
+{"item_name": "Honey Squeeze Bottle", "category": "Groceries"}
+{"item_name": "FROZENBROCCOLIFLORETS", "category": "Groceries"}
+{"item_name": "Tortilla Wraps 10pk", "category": "Groceries"}
+{"item_name": "KETCHUPHEINZ32OZ", "category": "Groceries"}
+{"item_name": "Butter Unsalted 250g", "category": "Groceries"}
+{"item_name": "CEREALCORNFLAKES500G", "category": "Groceries"}
+{"item_name": "Smoked Salmon Pack 100g", "category": "Groceries"}
+{"item_name": "SOYSAUCELOWSODIUM", "category": "Groceries"}
+{"item_name": "GRABCARFAREPM", "category": "Transportation"}
+{"item_name": "TOLLWAYEZPASSTXN", "category": "Transportation"}
+{"item_name": "Brake Pad Replacement", "category": "Transportation"}
+{"item_name": "Scooter Rental 30min", "category": "Transportation"}
+{"item_name": "TRAINTICKETONEWAY", "category": "Transportation"}
+{"item_name": "CARBATTERYREPLACE", "category": "Transportation"}
+{"item_name": "PARKINGGARAGEDAILY", "category": "Transportation"}
+{"item_name": "MotorOilSynthetic5L", "category": "Transportation"}
+{"item_name": "WindshieldWiperBlades", "category": "Transportation"}
+{"item_name": "AIRPORTPARKINGWEEKLY", "category": "Transportation"}
+{"item_name": "Taxi Fare Receipt#4521", "category": "Transportation"}
+{"item_name": "CARREGISTRATIONRENEWAL", "category": "Transportation"}
+{"item_name": "Wireless Earbuds Case", "category": "Shopping"}
+{"item_name": "KIDSPUZZLE100PC", "category": "Shopping"}
+{"item_name": "Throw Blanket Fleece", "category": "Shopping"}
+{"item_name": "DESKLAMPLED", "category": "Shopping"}
+{"item_name": "Men's Leather Belt", "category": "Shopping"}
+{"item_name": "PHONECHARGERCABLE6FT", "category": "Shopping"}
+{"item_name": "Wall Clock Round", "category": "Shopping"}
+{"item_name": "SNEAKERSRUNNINGWMN", "category": "Shopping"}
+{"item_name": "Gift Wrap Roll", "category": "Shopping"}
+{"item_name": "KITCHENKNIFESET6PC", "category": "Shopping"}
+{"item_name": "Sunglasses Aviator", "category": "Shopping"}
+{"item_name": "DOORMATRUBBER", "category": "Shopping"}
+{"item_name": "Jewelry Box Small", "category": "Shopping"}
+{"item_name": "VACUUMCLEANERBAGLESS", "category": "Shopping"}
+{"item_name": "Electric Kettle 1.7L", "category": "Shopping"}
+{"item_name": "TRIVIANIGHTENTRYFEE", "category": "Entertainment"}
+{"item_name": "Karaoke Room Hourly", "category": "Entertainment"}
+{"item_name": "GAMINGCONTROLLERWIRELESS", "category": "Entertainment"}
+{"item_name": "Theme Park Day Pass", "category": "Entertainment"}
+{"item_name": "POOLHALLTABLEHR", "category": "Entertainment"}
+{"item_name": "Vinyl Record Purchase", "category": "Entertainment"}
+{"item_name": "DISNEYPLUSANNUALSUB", "category": "Entertainment"}
+{"item_name": "Paintball Session Fee", "category": "Entertainment"}
+{"item_name": "Shampoo Anti-Dandruff", "category": "Health, Wellness and Personal Care"}
+{"item_name": "RAZORBLADESREFILL4PK", "category": "Health, Wellness and Personal Care"}
+{"item_name": "Dermatologist Copay", "category": "Health, Wellness and Personal Care"}
+{"item_name": "LIPBALMSPF15", "category": "Health, Wellness and Personal Care"}
+{"item_name": "Massage Therapy Session", "category": "Health, Wellness and Personal Care"}
+{"item_name": "COUGHSYRUPNIGHT", "category": "Health, Wellness and Personal Care"}
+{"item_name": "Electric Toothbrush Head", "category": "Health, Wellness and Personal Care"}
+{"item_name": "PRENATALVITAMINS90CT", "category": "Health, Wellness and Personal Care"}
+{"item_name": "Nail Salon Manicure", "category": "Health, Wellness and Personal Care"}
+{"item_name": "HEARINGAIDBATTERIES", "category": "Health, Wellness and Personal Care"}
+{"item_name": "Acupuncture Session Fee", "category": "Health, Wellness and Personal Care"}
+{"item_name": "BABYDIAPERSSIZE3", "category": "Health, Wellness and Personal Care"}
+{"item_name": "Lawn Mowing Service", "category": "Housing"}
+{"item_name": "HVACFILTERREPLACEMENT", "category": "Housing"}
+{"item_name": "Plumber Service Call", "category": "Housing"}
+{"item_name": "HOMEOWNERASSOCDUES", "category": "Housing"}
+{"item_name": "CARPETCLEANINGSVC", "category": "Housing"}
+{"item_name": "Window Repair Invoice", "category": "Housing"}
+{"item_name": "SECURITYSYSTEMINSTALL", "category": "Housing"}
+{"item_name": "Driveway Sealing Service", "category": "Housing"}
+{"item_name": "WATERBILLQUARTERLY", "category": "Utilities"}
+{"item_name": "Electric Co-op Charge", "category": "Utilities"}
+{"item_name": "GASUTILITYAUTOPAY", "category": "Utilities"}
+{"item_name": "Landline Phone Bill", "category": "Utilities"}
+{"item_name": "TRASHCOLLECTIONFEE", "category": "Utilities"}
+{"item_name": "Broadband Renewal", "category": "Utilities"}
+{"item_name": "PREPAIDPHONETOPUP20", "category": "Utilities"}
+{"item_name": "Streaming Bundle Cable", "category": "Utilities"}
+{"item_name": "OVERDRAFTFEEBANK", "category": "Financial"}
+{"item_name": "Home Insurance Premium", "category": "Financial"}
+{"item_name": "LATEFEEPENALTYCC", "category": "Financial"}
+{"item_name": "Stock Trade Commission", "category": "Financial"}
+{"item_name": "WIRETRANSFEROUTBOUND", "category": "Financial"}
+{"item_name": "Checking Account Fee", "category": "Financial"}
+{"item_name": "LOANORIGINATIONFEE", "category": "Financial"}
+{"item_name": "Notary Service Fee", "category": "Financial"}
+{"item_name": "MISCLN00456", "category": "Other"}
+{"item_name": "Unknown Item Code", "category": "Other"}
+{"item_name": "ADJENTRYBATCH12", "category": "Other"}
+{"item_name": "Pending Transaction Line", "category": "Other"}
+{"item_name": "CODEX9981UNSPEC", "category": "Other"}
+{"item_name": "Store Credit Applied", "category": "Other"}
+{"item_name": "GrilledCheeseSandwich", "category": "Food and beverage"}
+{"item_name": "MangoLassiCup", "category": "Food and beverage"}
+{"item_name": "PHOBEEFBOWL", "category": "Food and beverage"}
+{"item_name": "ChickenShawarmaWrap", "category": "Food and beverage"}
+{"item_name": "FROZENPEAS1LB", "category": "Groceries"}
+{"item_name": "Organic Eggs Dozen", "category": "Groceries"}
+{"item_name": "PARMESANCHEESEWEDGE", "category": "Groceries"}
+{"item_name": "Basmati Rice 2kg Bag", "category": "Groceries"}
+{"item_name": "CANNEDTUNAINWATER", "category": "Groceries"}
+{"item_name": "Sliced Ham Deli Pack", "category": "Groceries"}
+{"item_name": "OLIVEOILEXTRAVIRGIN1L", "category": "Groceries"}
+{"item_name": "Brown Sugar 1kg", "category": "Groceries"}
+{"item_name": "FROZENPIZZATHINCRUST", "category": "Groceries"}
+{"item_name": "Greek Olives Jar 250g", "category": "Groceries"}
+{"item_name": "WHEATFLOUR5KG", "category": "Groceries"}
+{"item_name": "Granola Bars Box 12ct", "category": "Groceries"}
+{"item_name": "APPLEJUICECARTON1.5L", "category": "Groceries"}
+{"item_name": "Red Lentils Bag 500g", "category": "Groceries"}
+{"item_name": "SOURCREAM16OZ", "category": "Groceries"}
+{"item_name": "Frozen Mixed Berries 400g", "category": "Groceries"}
+{"item_name": "BLUETOOTHSPEAKERMINI", "category": "Shopping"}
+{"item_name": "Throw Rug 5x7", "category": "Shopping"}
+{"item_name": "KIDSRAINCOATYELLOW", "category": "Shopping"}
+{"item_name": "Picture Frame 8x10", "category": "Shopping"}
+{"item_name": "HAIRDRYERCERAMIC", "category": "Shopping"}
+{"item_name": "Men's Dress Shirt L", "category": "Shopping"}
+{"item_name": "LAPTOPSLEEVE15IN", "category": "Shopping"}
+{"item_name": "Birthday Gift Card $25", "category": "Shopping"}
+{"item_name": "CERAMICMUGSET4PC", "category": "Shopping"}
+{"item_name": "Garden Hose 50ft", "category": "Shopping"}
+{"item_name": "WALLETLEATHERBIFOLD", "category": "Shopping"}
+{"item_name": "Storage Bins Plastic 3pk", "category": "Shopping"}
+{"item_name": "LYFTRIDESHAREFARE", "category": "Transportation"}
+{"item_name": "PARKINGLOTVALET", "category": "Transportation"}
+{"item_name": "VEHICLEINSPECTIONFEE", "category": "Transportation"}
+{"item_name": "Muffler Repair Invoice", "category": "Transportation"}
+{"item_name": "TOLLBRIDGECASH", "category": "Transportation"}
+{"item_name": "CARDETAILINGSVC", "category": "Transportation"}
+{"item_name": "SPAREKEYFOBREPLACE", "category": "Transportation"}
+{"item_name": "RIDESHARETIPADDON", "category": "Transportation"}
+{"item_name": "MOPEDRENTALDAILY", "category": "Transportation"}
+{"item_name": "Taxi Dispatch Fee", "category": "Transportation"}
+{"item_name": "VITAMINCGUMMIES120CT", "category": "Health, Wellness and Personal Care"}
+{"item_name": "Podiatrist Office Visit", "category": "Health, Wellness and Personal Care"}
+{"item_name": "DEODORANTSTICKUNSCENT", "category": "Health, Wellness and Personal Care"}
+{"item_name": "Contact Lens Solution", "category": "Health, Wellness and Personal Care"}
+{"item_name": "ANTIAGINGCREAM50ML", "category": "Health, Wellness and Personal Care"}
+{"item_name": "Therapist Session Copay", "category": "Health, Wellness and Personal Care"}
+{"item_name": "BANDAGESASSORTED", "category": "Health, Wellness and Personal Care"}
+{"item_name": "Prenatal Yoga Class Fee", "category": "Health, Wellness and Personal Care"}
+{"item_name": "EARPLUGSFOAMPACK", "category": "Health, Wellness and Personal Care"}
+{"item_name": "Hand Sanitizer Travel Size", "category": "Health, Wellness and Personal Care"}
+{"item_name": "MOVIETICKETIMAX", "category": "Entertainment"}
+{"item_name": "BOARDGAMENIGHTENTRY", "category": "Entertainment"}
+{"item_name": "Concert Ticket Standing", "category": "Entertainment"}
+{"item_name": "ARCADETOKENSX20", "category": "Entertainment"}
+{"item_name": "MINIGOLFROUND", "category": "Entertainment"}
+{"item_name": "Netflix Standard Plan", "category": "Entertainment"}
+{"item_name": "TRAMPOLINEPARKADMIT", "category": "Entertainment"}
+{"item_name": "Book Club Hobby Kit", "category": "Entertainment"}
+{"item_name": "WATERUTILITYAUTOPAYMAR", "category": "Utilities"}
+{"item_name": "Mobile Data Plan Renewal", "category": "Utilities"}
+{"item_name": "GASLINEMAINTFEE", "category": "Utilities"}
+{"item_name": "Internet Service Fee Apr", "category": "Utilities"}
+{"item_name": "ELECTRICITYBILLJUN", "category": "Utilities"}
+{"item_name": "Postal Box Rental Annual", "category": "Utilities"}
+{"item_name": "CABLETVPACKAGEBASIC", "category": "Utilities"}
+{"item_name": "Landline Service Charge", "category": "Utilities"}
+{"item_name": "RENTDUEAPR", "category": "Housing"}
+{"item_name": "Furnace Repair Invoice", "category": "Housing"}
+{"item_name": "LAWNCAREPACKAGEMO", "category": "Housing"}
+{"item_name": "Window Cleaning Service", "category": "Housing"}
+{"item_name": "HOMESECURITYMONITORFEE", "category": "Housing"}
+{"item_name": "Painting Contractor Fee", "category": "Housing"}
+{"item_name": "DRIVEWAYREPAVEINVOICE", "category": "Housing"}
+{"item_name": "Property Management Fee", "category": "Housing"}
+{"item_name": "ONLINECOURSEENROLLFEE", "category": "Education"}
+{"item_name": "Textbook Rental Fee", "category": "Education"}
+{"item_name": "SATPREPCLASSPKG", "category": "Education"}
+{"item_name": "Tuition Installment Pay", "category": "Education"}
+{"item_name": "SCHOOLLABFEEBIO", "category": "Education"}
+{"item_name": "Workshop Registration Fee", "category": "Education"}
+{"item_name": "FLIGHTBOOKINGDELTA", "category": "Travel"}
+{"item_name": "Hotel Reservation Deposit", "category": "Travel"}
+{"item_name": "VACATIONPACKAGEBALI", "category": "Travel"}
+{"item_name": "CRUISELINEFAREBAL", "category": "Travel"}
+{"item_name": "Rental Villa Booking", "category": "Travel"}
+{"item_name": "AIRBNBSTAYCONFIRM", "category": "Travel"}
+{"item_name": "CREDITLINEINTERESTCHG", "category": "Financial"}
+{"item_name": "Investment Account Fee", "category": "Financial"}
+{"item_name": "LOANREPAYMENTINSTALL", "category": "Financial"}
+{"item_name": "Overdraft Protection Fee", "category": "Financial"}
+{"item_name": "INSURANCEDEDUCTIBLEPAY", "category": "Financial"}
+{"item_name": "Wire Transfer Inbound Fee", "category": "Financial"}
+{"item_name": "MISCADJ00213", "category": "Other"}
+{"item_name": "Unlabeled Transaction", "category": "Other"}
+{"item_name": "CODEUNKNOWN44", "category": "Other"}
+{"item_name": "Reversal Entry Line", "category": "Other"}
+{"item_name": "IcedMochaFrappe", "category": "Food and beverage"}
+{"item_name": "BEEFRENDANGPLATE", "category": "Food and beverage"}
+{"item_name": "DRIEDAPRICOTS8OZ", "category": "Groceries"}
+{"item_name": "Raw Shrimp Tray 1lb", "category": "Groceries"}
+{"item_name": "WHOLEMILKGALLON", "category": "Groceries"}
+{"item_name": "Canned Chickpeas 400g", "category": "Groceries"}
+{"item_name": "SMOKEDBACONRAW1LB", "category": "Groceries"}
+{"item_name": "Frozen Salmon Fillets 2ct", "category": "Groceries"}
+{"item_name": "ALMONDBUTTERJAR16OZ", "category": "Groceries"}
+{"item_name": "Cabbage Head Fresh", "category": "Groceries"}
+{"item_name": "GVSHREDDEDMOZZ", "category": "Groceries"}
+{"item_name": "Raw Chicken Thighs Pack", "category": "Groceries"}
+{"item_name": "CORNMEALBAG2LB", "category": "Groceries"}
+{"item_name": "Pickled Herring Jar", "category": "Groceries"}
+{"item_name": "RAWCASHEWSUNSALTED", "category": "Groceries"}
+{"item_name": "Avocados 4ct Bag", "category": "Groceries"}
+{"item_name": "DRIEDSEAWEEDSNACK", "category": "Groceries"}
+{"item_name": "Hummus Plate w/Pita", "category": "Food and beverage"}
+{"item_name": "Coconut Curry Soup Cup", "category": "Food and beverage"}
+{"item_name": "USBFLASHDRIVE32GB", "category": "Shopping"}
+{"item_name": "Throw Pillow Cover 18x18", "category": "Shopping"}
+{"item_name": "BLUETOOTHHEADPHONES", "category": "Shopping"}
+{"item_name": "Umbrella Compact Auto", "category": "Shopping"}
+{"item_name": "PHONECASE IPHONE14", "category": "Shopping"}
+{"item_name": "Area Rug 4x6", "category": "Shopping"}
+{"item_name": "NOTEBOOKSPIRAL5SUBJ", "category": "Shopping"}
+{"item_name": "Baby Stroller Lightweight", "category": "Shopping"}
+{"item_name": "TOOLSETRATCHET40PC", "category": "Shopping"}
+{"item_name": "Scarf Wool Winter", "category": "Shopping"}
+{"item_name": "GIFTCARDAMAZON50", "category": "Shopping"}
+{"item_name": "Curtains Blackout Pair", "category": "Shopping"}
+{"item_name": "UBERTRIPPM4521", "category": "Transportation"}
+{"item_name": "Bus Pass Monthly", "category": "Transportation"}
+{"item_name": "FUELDIESEL40L", "category": "Transportation"}
+{"item_name": "Oil Change Service Receipt", "category": "Transportation"}
+{"item_name": "TOLLACCTRELOAD", "category": "Transportation"}
+{"item_name": "Parking Meter Downtown", "category": "Transportation"}
+{"item_name": "TIREROTATIONSVC", "category": "Transportation"}
+{"item_name": "Ferry Ticket Roundtrip", "category": "Transportation"}
+{"item_name": "CARWASHEXPRESS", "category": "Transportation"}
+{"item_name": "Subway Fare Card Reload", "category": "Transportation"}
+{"item_name": "Dental Cleaning Copay", "category": "Health, Wellness and Personal Care"}
+{"item_name": "IBUPROFEN200MGBTL", "category": "Health, Wellness and Personal Care"}
+{"item_name": "Gym Membership Monthly", "category": "Health, Wellness and Personal Care"}
+{"item_name": "FACEWASHGENTLE150ML", "category": "Health, Wellness and Personal Care"}
+{"item_name": "Eye Exam Fee", "category": "Health, Wellness and Personal Care"}
+{"item_name": "SUNSCREENSPF50 3OZ", "category": "Health, Wellness and Personal Care"}
+{"item_name": "Chiropractor Visit", "category": "Health, Wellness and Personal Care"}
+{"item_name": "BABYWIPESFRAGFREE", "category": "Health, Wellness and Personal Care"}
+{"item_name": "Hair Salon Haircut", "category": "Health, Wellness and Personal Care"}
+{"item_name": "MULTIVITAMINADULT60CT", "category": "Health, Wellness and Personal Care"}
+{"item_name": "Bowling Alley Lane Fee", "category": "Entertainment"}
+{"item_name": "VIDEOGAMEDOWNLOADCODE", "category": "Entertainment"}
+{"item_name": "Escape Room Booking", "category": "Entertainment"}
+{"item_name": "SPOTIFYPREMIUMMONTHLY", "category": "Entertainment"}
+{"item_name": "Zoo Admission Ticket", "category": "Entertainment"}
+{"item_name": "LASERTAGSESSIONFEE", "category": "Entertainment"}
+{"item_name": "Comic Book Issue #12", "category": "Entertainment"}
+{"item_name": "AMUSEMENTPARKFASTPASS", "category": "Entertainment"}
+{"item_name": "Mortgage Payment Monthly", "category": "Housing"}
+{"item_name": "ROOFREPAIRINVOICE", "category": "Housing"}
+{"item_name": "Pest Control Service", "category": "Housing"}
+{"item_name": "APARTMENTAPPFEE", "category": "Housing"}
+{"item_name": "Gutter Cleaning Service", "category": "Housing"}
+{"item_name": "LOCKSMITHSERVICECALL", "category": "Housing"}
+{"item_name": "Furniture Assembly Service", "category": "Housing"}
+{"item_name": "CONDOFEEMONTHLY", "category": "Housing"}
+{"item_name": "Sewer Service Charge", "category": "Utilities"}
+{"item_name": "PROPANETANKREFILL", "category": "Utilities"}
+{"item_name": "Mobile Phone Bill May", "category": "Utilities"}
+{"item_name": "INTERNETINSTALLFEE", "category": "Utilities"}
+{"item_name": "Water Heater Rental Fee", "category": "Utilities"}
+{"item_name": "SATELLITETVMONTHLY", "category": "Utilities"}
+{"item_name": "Postage Stamps Book", "category": "Utilities"}
+{"item_name": "ELECTRICDEPOSITFEE", "category": "Utilities"}
+{"item_name": "Credit Card Annual Fee", "category": "Financial"}
+{"item_name": "ATMWITHDRAWALFEE", "category": "Financial"}
+{"item_name": "Life Insurance Premium", "category": "Financial"}
+{"item_name": "FOREIGNTXNFEE", "category": "Financial"}
+{"item_name": "Mortgage Interest Charge", "category": "Financial"}
+{"item_name": "SAFEDEPOSITBOXFEE", "category": "Financial"}
+{"item_name": "MISCCHG00987", "category": "Other"}
+{"item_name": "VOIDTRANSACTIONLINE", "category": "Other"}
+{"item_name": "UNIDENTIFIEDFEE22", "category": "Other"}
+{"item_name": "ROUNDUPDONATION", "category": "Other"}
+{"item_name": "TXNCODE7731", "category": "Other"}
+{"item_name": "Balance Adjustment Entry", "category": "Other"}
+{"item_name": "DISCOUNTAPPLIEDLN", "category": "Other"}
+{"item_name": "STORECOUPONREDEEM", "category": "Other"}
+{"item_name": "School Supplies Fee Bundle", "category": "Education"}
+{"item_name": "ONLINETUTORINGSESSION", "category": "Education"}
+{"item_name": "Certification Exam Fee", "category": "Education"}
+{"item_name": "LANGUAGEAPPSUBSCRIPTION", "category": "Education"}
+{"item_name": "Field Trip Fee School", "category": "Education"}
+{"item_name": "Travel Insurance Policy", "category": "Travel"}
+{"item_name": "BAGGAGEFEEAIRLINE", "category": "Travel"}
+{"item_name": "Resort Booking Deposit", "category": "Travel"}
+{"item_name": "CARRENTALAGENCYFEE", "category": "Travel"}
+{"item_name": "2%MILKHALFGAL", "category": "Groceries"}
+{"item_name": "Frozen Edamame 12oz", "category": "Groceries"}
+{"item_name": "CANNEDCORN15OZ", "category": "Groceries"}
+{"item_name": "Rotisserie Chicken Whole", "category": "Groceries"}
+{"item_name": "PNUTBUTTRCRNCHY", "category": "Groceries"}
+{"item_name": "Sliced Swiss Cheese 8oz", "category": "Groceries"}
+{"item_name": "DICEDTOMATOESCAN", "category": "Groceries"}
+{"item_name": "Jasmine Rice 5kg", "category": "Groceries"}
+{"item_name": "FRZNBROCCOLIFLOR", "category": "Groceries"}
+{"item_name": "Greek Yogurt 32oz Tub", "category": "Groceries"}
+{"item_name": "RAWGROUNDBEEF1LB", "category": "Groceries"}
+{"item_name": "DESKLAMPLEDADJ", "category": "Shopping"}
+{"item_name": "Yoga Mat Non-Slip", "category": "Shopping"}
+{"item_name": "KIDSBACKPACKSCHOOL", "category": "Shopping"}
+{"item_name": "Ceramic Vase Decor", "category": "Shopping"}
+{"item_name": "SOCKSPACK6PR", "category": "Shopping"}
+{"item_name": "Phone Charger Cable 6ft", "category": "Shopping"}
+{"item_name": "WINDOWBLINDSROLLER", "category": "Shopping"}
+{"item_name": "Luggage Set 2pc", "category": "Shopping"}
+{"item_name": "GARDENGLOVESPR", "category": "Shopping"}
+{"item_name": "GRABCARFAREPM", "category": "Transportation"}
+{"item_name": "EZPASSTOPUP", "category": "Transportation"}
+{"item_name": "Scooter Rental 30min", "category": "Transportation"}
+{"item_name": "BRAKEPADREPLACESVC", "category": "Transportation"}
+{"item_name": "Train Ticket OneWay", "category": "Transportation"}
+{"item_name": "PARKGARAGEMONTHLY", "category": "Transportation"}
+{"item_name": "Windshield Wiper Replace", "category": "Transportation"}
+{"item_name": "CARBATTERYINSTALL", "category": "Transportation"}
+{"item_name": "Airport Shuttle Fare", "category": "Transportation"}
+{"item_name": "KARAOKEROOMHR", "category": "Entertainment"}
+{"item_name": "Theme Park Season Pass", "category": "Entertainment"}
+{"item_name": "VINYLRECORDALBUM", "category": "Entertainment"}
+{"item_name": "Paintball Session Fee", "category": "Entertainment"}
+{"item_name": "STREAMINGBUNDLEHULU", "category": "Entertainment"}
+{"item_name": "Live Music Ticket", "category": "Entertainment"}
+{"item_name": "PUZZLE1000PCBOX", "category": "Entertainment"}
+{"item_name": "Golf Course Green Fee", "category": "Entertainment"}
+{"item_name": "ALLERGYPILLS24CT", "category": "Health, Wellness and Personal Care"}
+{"item_name": "Massage Therapy Session", "category": "Health, Wellness and Personal Care"}
+{"item_name": "TOOTHPASTEWHITENING", "category": "Health, Wellness and Personal Care"}
+{"item_name": "Pediatrician Visit Copay", "category": "Health, Wellness and Personal Care"}
+{"item_name": "SHAVINGCREAMAEROSOL", "category": "Health, Wellness and Personal Care"}
+{"item_name": "Nail Salon Manicure", "category": "Health, Wellness and Personal Care"}
+{"item_name": "LIPBALMSPF15", "category": "Health, Wellness and Personal Care"}
+{"item_name": "Physical Therapy Session", "category": "Health, Wellness and Personal Care"}
+{"item_name": "BABYFORMULAPOWDER", "category": "Health, Wellness and Personal Care"}
+{"item_name": "Acne Treatment Gel 1oz", "category": "Health, Wellness and Personal Care"}
+{"item_name": "HVACSERVICECALL", "category": "Housing"}
+{"item_name": "Rent Deposit Refund Adj", "category": "Housing"}
+{"item_name": "PLUMBERINVOICE223", "category": "Housing"}
+{"item_name": "Carpet Cleaning Service", "category": "Housing"}
+{"item_name": "FENCEREPAIRLABOR", "category": "Housing"}
+{"item_name": "Housekeeping Service Fee", "category": "Housing"}
+{"item_name": "APPLIANCEREPAIRFRIDGE", "category": "Housing"}
+{"item_name": "Landscaping Monthly Fee", "category": "Housing"}
+{"item_name": "WATERBILLAPR", "category": "Utilities"}
+{"item_name": "GASUTILITYCHARGE", "category": "Utilities"}
+{"item_name": "Trash Collection Fee", "category": "Utilities"}
+{"item_name": "BROADBANDUPGRADEFEE", "category": "Utilities"}
+{"item_name": "Electric Usage Surcharge", "category": "Utilities"}
+{"item_name": "PHONEPLANDATAOVERAGE", "category": "Utilities"}
+{"item_name": "Recycling Service Fee", "category": "Utilities"}
+{"item_name": "CABLEMODEMRENTAL", "category": "Utilities"}
+{"item_name": "COLLEGEAPPFEE", "category": "Education"}
+{"item_name": "Art Supplies Class Kit", "category": "Education"}
+{"item_name": "MUSICLESSONPIANOWK", "category": "Education"}
+{"item_name": "Online Degree Program Fee", "category": "Education"}
+{"item_name": "STUDYGUIDEBOOKSET", "category": "Education"}
+{"item_name": "Driving School Course Fee", "category": "Education"}
+{"item_name": "GRADEXAMREGFEE", "category": "Education"}
+{"item_name": "Library Fine Payment", "category": "Education"}
+{"item_name": "HOTELMINIBARCHARGE", "category": "Travel"}
+{"item_name": "Flight Change Fee", "category": "Travel"}
+{"item_name": "TOURGUIDEBOOKINGFEE", "category": "Travel"}
+{"item_name": "Train Pass Europe", "category": "Travel"}
+{"item_name": "RESORTRESORTFEE", "category": "Travel"}
+{"item_name": "Luggage Storage Fee", "category": "Travel"}
+{"item_name": "VISAAPPLICATIONFEE", "category": "Travel"}
+{"item_name": "Car Rental Insurance Add", "category": "Travel"}
+{"item_name": "LATEPAYMENTFEE", "category": "Financial"}
+{"item_name": "Brokerage Account Fee", "category": "Financial"}
+{"item_name": "CHECKBOOKORDERFEE", "category": "Financial"}
+{"item_name": "Auto Loan Payment", "category": "Financial"}
+{"item_name": "WIRETRANSFEROUTFEE", "category": "Financial"}
+{"item_name": "Credit Report Monitoring", "category": "Financial"}
+{"item_name": "MISCLINEITEM09", "category": "Other"}
+{"item_name": "Adjustment Pending Review", "category": "Other"}
+{"item_name": "CODEX00456", "category": "Other"}
+{"item_name": "Unmapped SKU Entry", "category": "Other"}
+{"item_name": "TXNREF88213", "category": "Other"}
+{"item_name": "Batch Correction Line", "category": "Other"}
+{"item_name": "THAITEACANDRINK", "category": "Food and beverage"}
+{"item_name": "HONEYLEMONTEA500ML", "category": "Food and beverage"}
+{"item_name": "PROTEINSHAKEBTL", "category": "Food and beverage"}
+{"item_name": "COLDBREWCOFFEECAN", "category": "Food and beverage"}
+{"item_name": "SOYMILKDRINKBOX", "category": "Food and beverage"}
+{"item_name": "FRZNPEASCORN12OZ", "category": "Groceries"}
+{"item_name": "Organic Spinach Bunch", "category": "Groceries"}
+{"item_name": "CANNEDTUNAINWATER", "category": "Groceries"}
+{"item_name": "Brown Rice 2kg Bag", "category": "Groceries"}
+{"item_name": "SHREDDEDCHEDDAR8OZ", "category": "Groceries"}
+{"item_name": "Raw Salmon Steak 1lb", "category": "Groceries"}
+{"item_name": "OATMILKCARTON", "category": "Groceries"}
+{"item_name": "Fresh Basil Bunch", "category": "Groceries"}
+{"item_name": "DRIEDLENTILS1KG", "category": "Groceries"}
+{"item_name": "Sourdough Bread Loaf", "category": "Groceries"}
+{"item_name": "PEANUTOILBTL", "category": "Groceries"}
+{"item_name": "Bell Peppers 3ct", "category": "Groceries"}
+{"item_name": "GRNDTURKEY1LB", "category": "Groceries"}
+{"item_name": "Yogurt Cups 6pk", "category": "Groceries"}
+{"item_name": "THROWBLANKETFLEECE", "category": "Shopping"}
+{"item_name": "Wall Clock Modern", "category": "Shopping"}
+{"item_name": "KIDSSNEAKERSSZ3", "category": "Shopping"}
+{"item_name": "Travel Mug Stainless", "category": "Shopping"}
+{"item_name": "LAPTOPSLEEVE13IN", "category": "Shopping"}
+{"item_name": "Picture Frame 8x10", "category": "Shopping"}
+{"item_name": "RAINCOATWATERPROOF", "category": "Shopping"}
+{"item_name": "Doormat Welcome", "category": "Shopping"}
+{"item_name": "EARBUDSWIRELESSCASE", "category": "Shopping"}
+{"item_name": "Birthday Card w/Envelope", "category": "Shopping"}
+{"item_name": "TOASTER2SLICE", "category": "Shopping"}
+{"item_name": "Sunglasses Polarized", "category": "Shopping"}
+{"item_name": "STORAGEBINS3PK", "category": "Shopping"}
+{"item_name": "RIDESHAREPOOLFARE", "category": "Transportation"}
+{"item_name": "Motorcycle Oil Change", "category": "Transportation"}
+{"item_name": "PARKLOTAIRPORTDLY", "category": "Transportation"}
+{"item_name": "Tow Truck Service Fee", "category": "Transportation"}
+{"item_name": "BIKESHARE30MINPASS", "category": "Transportation"}
+{"item_name": "Muffler Repair Invoice", "category": "Transportation"}
+{"item_name": "TOLLBRIDGECASH", "category": "Transportation"}
+{"item_name": "Rideshare Tip Add", "category": "Transportation"}
+{"item_name": "SPAREKEYFOBPROG", "category": "Transportation"}
+{"item_name": "MOVIETIXADULT2CT", "category": "Entertainment"}
+{"item_name": "Board Game Night Fee", "category": "Entertainment"}
+{"item_name": "ARCADETOKENSPK20", "category": "Entertainment"}
+{"item_name": "Concert Ticket GA", "category": "Entertainment"}
+{"item_name": "NETFLIXSTANDARDPLAN", "category": "Entertainment"}
+{"item_name": "Mini Golf Round Fee", "category": "Entertainment"}
+{"item_name": "TRADINGCARDPACKBOX", "category": "Entertainment"}
+{"item_name": "Theater Play Ticket", "category": "Entertainment"}
+{"item_name": "DARTSLEAGUEFEE", "category": "Entertainment"}
+{"item_name": "CONTACTLENSSOLUTION", "category": "Health, Wellness and Personal Care"}
+{"item_name": "Prenatal Vitamins 90ct", "category": "Health, Wellness and Personal Care"}
+{"item_name": "BANDAGESASSORTED", "category": "Health, Wellness and Personal Care"}
+{"item_name": "Dermatologist Copay", "category": "Health, Wellness and Personal Care"}
+{"item_name": "DEODORANTSTICKMEN", "category": "Health, Wellness and Personal Care"}
+{"item_name": "Massage Oil Bottle", "category": "Health, Wellness and Personal Care"}
+{"item_name": "COUGHSYRUP4OZ", "category": "Health, Wellness and Personal Care"}
+{"item_name": "Eyebrow Threading Fee", "category": "Health, Wellness and Personal Care"}
+{"item_name": "HEARINGAIDBATTERY", "category": "Health, Wellness and Personal Care"}
+{"item_name": "Orthodontist Payment", "category": "Health, Wellness and Personal Care"}
+{"item_name": "LIPSTICKSHADE12", "category": "Health, Wellness and Personal Care"}
+{"item_name": "WATERUTILITYBILLJUN", "category": "Utilities"}
+{"item_name": "Landline Phone Charge", "category": "Utilities"}
+{"item_name": "GARBAGEPICKUPFEE", "category": "Utilities"}
+{"item_name": "Internet Overage Charge", "category": "Utilities"}
+{"item_name": "HEATINGOILDELIVERY", "category": "Utilities"}
+{"item_name": "Cell Phone Insurance Add", "category": "Utilities"}
+{"item_name": "CABLEBOXFEEMO", "category": "Utilities"}
+{"item_name": "OVERDRAFTFEECHG", "category": "Financial"}
+{"item_name": "Student Loan Payment", "category": "Financial"}
+{"item_name": "CURRENCYEXCHANGEFEE", "category": "Financial"}
+{"item_name": "Notary Service Fee", "category": "Financial"}
+{"item_name": "WIREINFEEDOM", "category": "Financial"}
+{"item_name": "Investment Advisory Fee", "category": "Financial"}
+{"item_name": "LATECHARGECC", "category": "Financial"}
+{"item_name": "TEXTBOOKRENTALFEE", "category": "Education"}
+{"item_name": "Spanish Class Tuition", "category": "Education"}
+{"item_name": "SCIENCEFAIRKIT", "category": "Education"}
+{"item_name": "Online Course Subscription", "category": "Education"}
+{"item_name": "GRADUATIONGOWNRENT", "category": "Education"}
+{"item_name": "Tutoring Session Hourly", "category": "Education"}
+{"item_name": "LAWNMOWERRPRSVC", "category": "Housing"}
+{"item_name": "Window Replacement Invoice", "category": "Housing"}
+{"item_name": "HOALATEFEEPAY", "category": "Housing"}
+{"item_name": "Garage Door Repair", "category": "Housing"}
+{"item_name": "SECURITYDEPOSITAPT", "category": "Housing"}
+{"item_name": "Chimney Sweep Service", "category": "Housing"}
+{"item_name": "FLIGHTCHANGEFEEINTL", "category": "Travel"}
+{"item_name": "Hostel Booking Night", "category": "Travel"}
+{"item_name": "CARRENTALDEPOSIT", "category": "Travel"}
+{"item_name": "Cruise Cabin Upgrade", "category": "Travel"}
+{"item_name": "AIRBNBCLEANINGFEE", "category": "Travel"}
+{"item_name": "Visa Processing Fee", "category": "Travel"}
+{"item_name": "MISCCODE882", "category": "Other"}
+{"item_name": "Unknown Charge Line", "category": "Other"}
+{"item_name": "ADJENTRY00345", "category": "Other"}
+{"item_name": "BATCHVOID221", "category": "Other"}
+{"item_name": "Unreadable SKU Item", "category": "Other"}
+{"item_name": "TXNERR5521", "category": "Other"}
+{"item_name": "GrilledSalmonPlate", "category": "Food and beverage"}
+{"item_name": "RoastedVeggieBowl", "category": "Food and beverage"}
+{"item_name": "FRZNSHRIMPRAW1LB", "category": "Groceries"}
+{"item_name": "Whole Chicken Raw 3lb", "category": "Groceries"}
+{"item_name": "CANNDBLACKBEANS15OZ", "category": "Groceries"}
+{"item_name": "Flour All-Purpose 5lb", "category": "Groceries"}
+{"item_name": "RAWBACONPKG12OZ", "category": "Groceries"}
+{"item_name": "Cheddar Block 16oz", "category": "Groceries"}
+{"item_name": "DRYPASTASPAGHETTI", "category": "Groceries"}
+{"item_name": "Almond Butter Jar 16oz", "category": "Groceries"}
+{"item_name": "RAWSHRIMPPEELED", "category": "Groceries"}
+{"item_name": "Egg Carton Dozen Lg", "category": "Groceries"}
+{"item_name": "SUGARGRANULATED2LB", "category": "Groceries"}
+{"item_name": "Frozen Pizza Dough Ball", "category": "Groceries"}
+{"item_name": "RAWCHICKENTHIGHS", "category": "Groceries"}
+{"item_name": "Olive Oil Extra Virgin 1L", "category": "Groceries"}
+{"item_name": "GrilledFishFillet", "category": "Food and beverage"}
+{"item_name": "DarkChocBar Single", "category": "Food and beverage"}
+{"item_name": "SteamedFishPlate", "category": "Food and beverage"}
+{"item_name": "ChocolateMoltenCake", "category": "Food and beverage"}
+{"item_name": "PanSearedSalmon", "category": "Food and beverage"}
+{"item_name": "FishTacosOrder", "category": "Food and beverage"}
+{"item_name": "LYFTRIDEAM", "category": "Transportation"}
+{"item_name": "Parking Meter Downtown", "category": "Transportation"}
+{"item_name": "OILCHANGEQUICKLUBE", "category": "Transportation"}
+{"item_name": "Bus Fare Monthly Pass", "category": "Transportation"}
+{"item_name": "TIREROTATIONSVC", "category": "Transportation"}
+{"item_name": "Toll Road E-ZPass Chg", "category": "Transportation"}
+{"item_name": "CARWASHEXPRESS", "category": "Transportation"}
+{"item_name": "Ferry Ticket OneWay", "category": "Transportation"}
+{"item_name": "GASSTATIONFUEL87", "category": "Transportation"}
+{"item_name": "Throw Pillow Set 2pc", "category": "Shopping"}
+{"item_name": "BLUETOOTHSPEAKERMINI", "category": "Shopping"}
+{"item_name": "Kids Winter Jacket", "category": "Shopping"}
+{"item_name": "WALLARTCANVASPRINT", "category": "Shopping"}
+{"item_name": "Gift Card Starbucks $25", "category": "Shopping"}
+{"item_name": "HAIRDRYERIONIC", "category": "Shopping"}
+{"item_name": "Laptop Backpack Nylon", "category": "Shopping"}
+{"item_name": "SCARFWOOLBLEND", "category": "Shopping"}
+{"item_name": "Table Lamp Ceramic", "category": "Shopping"}
+{"item_name": "USBFLASHDRIVE64GB", "category": "Shopping"}
+{"item_name": "Men's Dress Shirt", "category": "Shopping"}
+{"item_name": "PHONECASECLEAR", "category": "Shopping"}
+{"item_name": "Jewelry Box Wooden", "category": "Shopping"}
+{"item_name": "Bowling Alley Lane Fee", "category": "Entertainment"}
+{"item_name": "ESCAPEROOMBOOKING", "category": "Entertainment"}
+{"item_name": "Comic Book Issue #12", "category": "Entertainment"}
+{"item_name": "VIDEOGAMEDWNLDCODE", "category": "Entertainment"}
+{"item_name": "Zoo Admission Ticket", "category": "Entertainment"}
+{"item_name": "DISNEYPLUSSUBMO", "category": "Entertainment"}
+{"item_name": "Pottery Class Fee", "category": "Entertainment"}
+{"item_name": "LASERTAGSESSION", "category": "Entertainment"}
+{"item_name": "Aquarium Family Pass", "category": "Entertainment"}
+{"item_name": "TWEEZERKITSTEEL", "category": "Health, Wellness and Personal Care"}
+{"item_name": "Sunscreen SPF50 Lotion", "category": "Health, Wellness and Personal Care"}
+{"item_name": "VITAMINCGUMMIES60CT", "category": "Health, Wellness and Personal Care"}
+{"item_name": "Eye Drops Lubricant", "category": "Health, Wellness and Personal Care"}
+{"item_name": "RAZORBLADEREFILL4PK", "category": "Health, Wellness and Personal Care"}
+{"item_name": "Chiropractor Visit Copay", "category": "Health, Wellness and Personal Care"}
+{"item_name": "FACEMASKSHEET5PK", "category": "Health, Wellness and Personal Care"}
+{"item_name": "Hand Sanitizer 8oz", "category": "Health, Wellness and Personal Care"}
+{"item_name": "THERMOMETERDIGITAL", "category": "Health, Wellness and Personal Care"}
+{"item_name": "Prenatal Massage Session", "category": "Health, Wellness and Personal Care"}
+{"item_name": "SHAMPOOANTIDANDRUFF", "category": "Health, Wellness and Personal Care"}
+{"item_name": "ATMWITHDRAWALFEE", "category": "Financial"}
+{"item_name": "Life Insurance Premium", "category": "Financial"}
+{"item_name": "FOREIGNTXNFEE2PCT", "category": "Financial"}
+{"item_name": "Mortgage Payment Monthly", "category": "Financial"}
+{"item_name": "CREDITCARDANNUALFEE", "category": "Financial"}
+{"item_name": "Stock Trade Commission", "category": "Financial"}
+{"item_name": "LOANORIGINATIONFEE", "category": "Financial"}
+{"item_name": "Safe Deposit Box Rental", "category": "Financial"}
+{"item_name": "WIREXFERDOMFEE", "category": "Financial"}
+{"item_name": "MISCADJ7731", "category": "Other"}
+{"item_name": "Unidentified Charge", "category": "Other"}
+{"item_name": "CODE00912VOID", "category": "Other"}
+{"item_name": "Line Item Correction", "category": "Other"}
+{"item_name": "SVCCHGUNSPEC", "category": "Other"}
+{"item_name": "Pending Review Entry", "category": "Other"}
+{"item_name": "TXNHOLD4471", "category": "Other"}
+{"item_name": "WATERSEWERBILLQTR", "category": "Utilities"}
+{"item_name": "Internet Service Monthly", "category": "Utilities"}
+{"item_name": "NATGASUTILITYCHG", "category": "Utilities"}
+{"item_name": "Mobile Phone Plan Bill", "category": "Utilities"}
+{"item_name": "POSTALBOXRENTALFEE", "category": "Utilities"}
+{"item_name": "SCHOOLSUPPLYKITFEE", "category": "Education"}
+{"item_name": "Coding Bootcamp Tuition", "category": "Education"}
+{"item_name": "EXAMPROCTORFEE", "category": "Education"}
+{"item_name": "Graduate Application Fee", "category": "Education"}
+{"item_name": "HOTELRESERVATIONDEP", "category": "Travel"}
+{"item_name": "Flight Booking Economy", "category": "Travel"}
+{"item_name": "VACATIONPKGALLINCL", "category": "Travel"}
+{"item_name": "Airbnb Stay 3 Nights", "category": "Travel"}
+{"item_name": "Roof Repair Invoice", "category": "Housing"}
+{"item_name": "HOMEWARRANTYFEE", "category": "Housing"}
+{"item_name": "Lawn Fertilizer Service", "category": "Housing"}
+{"item_name": "PESTCONTROLSVCMO", "category": "Housing"}
+{"item_name": "Rent Payment June", "category": "Housing"}
+{"item_name": "CANNEDCORN15OZ", "category": "Groceries"}
+{"item_name": "Ketchup Bottle 20oz", "category": "Groceries"}
+{"item_name": "WHEATBREADLOAF", "category": "Groceries"}
+{"item_name": "Greek Yogurt 32oz Tub", "category": "Groceries"}
+{"item_name": "RAWGRNDBEEF80/20", "category": "Groceries"}
+{"item_name": "Baking Soda Box 1lb", "category": "Groceries"}
+{"item_name": "FROZENWAFFLES10CT", "category": "Groceries"}
+{"item_name": "Mayo Jar 30oz", "category": "Groceries"}
+{"item_name": "RICECAKESPLAIN", "category": "Groceries"}
+{"item_name": "Cottage Cheese 16oz", "category": "Groceries"}
+{"item_name": "APPLESAUCEPK4", "category": "Groceries"}
+{"item_name": "Pancake Mix 32oz", "category": "Groceries"}
+{"item_name": "FRZNBROCCOLI1LB", "category": "Groceries"}
+{"item_name": "Peanut Butter Jar 18oz", "category": "Groceries"}
+{"item_name": "SALTEDBUTTER4STICK", "category": "Groceries"}
+{"item_name": "WIRELESSMOUSEUSB", "category": "Shopping"}
+{"item_name": "Beach Towel Striped", "category": "Shopping"}
+{"item_name": "KIDSBACKPACKPRINT", "category": "Shopping"}
+{"item_name": "Umbrella Compact Auto", "category": "Shopping"}
+{"item_name": "CERAMICMUGSET4PK", "category": "Shopping"}
+{"item_name": "Yoga Mat Nonslip", "category": "Shopping"}
+{"item_name": "PHONECHARGERCABLE6FT", "category": "Shopping"}
+{"item_name": "Winter Gloves Leather", "category": "Shopping"}
+{"item_name": "DESKORGANIZERTRAY", "category": "Shopping"}
+{"item_name": "Area Rug 5x7", "category": "Shopping"}
+{"item_name": "SOCKSPK6MENS", "category": "Shopping"}
+{"item_name": "Candle Set Scented 3pk", "category": "Shopping"}
+{"item_name": "BATHTOWELSET2PC", "category": "Shopping"}
+{"item_name": "Garden Hose 50ft", "category": "Shopping"}
+{"item_name": "KEYCHAINMETAL", "category": "Shopping"}
+{"item_name": "TOOTHPASTEWHITENING", "category": "Health, Wellness and Personal Care"}
+{"item_name": "Allergy Relief Tablets 30ct", "category": "Health, Wellness and Personal Care"}
+{"item_name": "BODYLOTIONUNSCENT", "category": "Health, Wellness and Personal Care"}
+{"item_name": "Nail Clipper Set", "category": "Health, Wellness and Personal Care"}
+{"item_name": "COTTONSWABS200CT", "category": "Health, Wellness and Personal Care"}
+{"item_name": "Acupuncture Session Fee", "category": "Health, Wellness and Personal Care"}
+{"item_name": "MOUTHWASHANTISEPT", "category": "Health, Wellness and Personal Care"}
+{"item_name": "Baby Diaper Pack Sz2", "category": "Health, Wellness and Personal Care"}
+{"item_name": "FACIALCLEANSERGEL", "category": "Health, Wellness and Personal Care"}
+{"item_name": "Flu Shot Clinic Fee", "category": "Health, Wellness and Personal Care"}
+{"item_name": "HAIRGELSTRONGHOLD", "category": "Health, Wellness and Personal Care"}
+{"item_name": "Podiatrist Visit Copay", "category": "Health, Wellness and Personal Care"}
+{"item_name": "UBERXEVENING", "category": "Transportation"}
+{"item_name": "Car Battery Replacement", "category": "Transportation"}
+{"item_name": "SUBWAYTOKEN2CT", "category": "Transportation"}
+{"item_name": "Airport Shuttle Fare", "category": "Transportation"}
+{"item_name": "WINDSHIELDWIPERBLADE", "category": "Transportation"}
+{"item_name": "Valet Parking Fee", "category": "Transportation"}
+{"item_name": "BRAKEPADREPLACESVC", "category": "Transportation"}
+{"item_name": "Scooter Rental 1Hr", "category": "Transportation"}
+{"item_name": "DIESELFUEL89OCT", "category": "Transportation"}
+{"item_name": "Taxi Fare Night Surcharge", "category": "Transportation"}
+{"item_name": "VINYLRECORDALBUM", "category": "Entertainment"}
+{"item_name": "Golf Course Green Fee", "category": "Entertainment"}
+{"item_name": "PAINTBALLSESSIONFEE", "category": "Entertainment"}
+{"item_name": "Streaming Rental Movie HD", "category": "Entertainment"}
+{"item_name": "KARAOKEMICRENTAL", "category": "Entertainment"}
+{"item_name": "Trampoline Park Admission", "category": "Entertainment"}
+{"item_name": "BOARDGAMECAFEFEE", "category": "Entertainment"}
+{"item_name": "Music Festival Ticket", "category": "Entertainment"}
+{"item_name": "VRHEADSETRENTAL", "category": "Entertainment"}
+{"item_name": "Comedy Club Cover Charge", "category": "Entertainment"}
+{"item_name": "ELECTRICBILLMAY", "category": "Utilities"}
+{"item_name": "Water Softener Service Fee", "category": "Utilities"}
+{"item_name": "BROADBANDINSTALLFEE", "category": "Utilities"}
+{"item_name": "Propane Tank Refill", "category": "Utilities"}
+{"item_name": "TRASHCOLLECTIONQTR", "category": "Utilities"}
+{"item_name": "Satellite TV Monthly Fee", "category": "Utilities"}
+{"item_name": "PHONELINEACTIVATION", "category": "Utilities"}
+{"item_name": "Sewer Service Charge", "category": "Utilities"}
+{"item_name": "CHECKBOOKORDERFEE", "category": "Financial"}
+{"item_name": "Auto Loan Installment", "category": "Financial"}
+{"item_name": "OVERLIMITFEECC", "category": "Financial"}
+{"item_name": "Renters Insurance Premium", "category": "Financial"}
+{"item_name": "WIREFEEINTL25", "category": "Financial"}
+{"item_name": "Credit Report Pull Fee", "category": "Financial"}
+{"item_name": "INVESTMENTMGMTFEEQ3", "category": "Financial"}
+{"item_name": "Early Withdrawal Penalty", "category": "Financial"}
+{"item_name": "MISCLINE00219", "category": "Other"}
+{"item_name": "Unlabeled Transaction", "category": "Other"}
+{"item_name": "REFCODE4471X", "category": "Other"}
+{"item_name": "Pending Charge Hold", "category": "Other"}
+{"item_name": "BATCHENTRY551", "category": "Other"}
+{"item_name": "Unknown Item SKU882", "category": "Other"}
+{"item_name": "Adjustment Pending Rev", "category": "Other"}
+{"item_name": "TXNCODE99X", "category": "Other"}
+{"item_name": "Plumbing Repair Invoice", "category": "Housing"}
+{"item_name": "HOMEALARMMONITORFEE", "category": "Housing"}
+{"item_name": "Carpet Cleaning Service", "category": "Housing"}
+{"item_name": "Property Tax Installment", "category": "Housing"}
+{"item_name": "GUTTERCLEANINGSVC", "category": "Housing"}
+{"item_name": "Piano Lesson Hourly Fee", "category": "Education"}
+{"item_name": "COLLEGEAPPFEEPAY", "category": "Education"}
+{"item_name": "School Field Trip Fee", "category": "Education"}
+{"item_name": "Travel Insurance Policy", "category": "Travel"}
+{"item_name": "RESORTRESERVATIONDEP", "category": "Travel"}
+{"item_name": "BANANASLB", "category": "Groceries"}
+{"item_name": "Frozen Peas 1kg", "category": "Groceries"}
+{"item_name": "CRNFLKS18OZ", "category": "Groceries"}
+{"item_name": "Tofu Firm Block", "category": "Groceries"}
+{"item_name": "RAWSALMONFILET", "category": "Groceries"}
+{"item_name": "Oat Milk Carton 1L", "category": "Groceries"}
+{"item_name": "SPGHTTISAUCEJAR", "category": "Groceries"}
+{"item_name": "Brown Rice 5kg Bag", "category": "Groceries"}
+{"item_name": "GRNDTURKEY1LB", "category": "Groceries"}
+{"item_name": "Mozzarella Shredded 8oz", "category": "Groceries"}
+{"item_name": "CANNDTUNAINWATER", "category": "Groceries"}
+{"item_name": "Celery Bunch Fresh", "category": "Groceries"}
+{"item_name": "YGRTPLAIN32OZ", "category": "Groceries"}
+{"item_name": "Throw Blanket Fleece", "category": "Shopping"}
+{"item_name": "SNKRSWHITESZ9", "category": "Shopping"}
+{"item_name": "Desk Chair Office", "category": "Shopping"}
+{"item_name": "HDMICABLE6FT", "category": "Shopping"}
+{"item_name": "Kids Puzzle 100pc", "category": "Shopping"}
+{"item_name": "WALLCLOCKROUND", "category": "Shopping"}
+{"item_name": "Raincoat Yellow Sz M", "category": "Shopping"}
+{"item_name": "TABLETCASE10IN", "category": "Shopping"}
+{"item_name": "Picture Frame 8x10", "category": "Shopping"}
+{"item_name": "EARBUDSWIRELESS", "category": "Shopping"}
+{"item_name": "Luggage Set 2pc", "category": "Shopping"}
+{"item_name": "DOORMATCOIR", "category": "Shopping"}
+{"item_name": "Sunglasses Polarized", "category": "Shopping"}
+{"item_name": "Dental Cleaning Visit", "category": "Health, Wellness and Personal Care"}
+{"item_name": "IBUPROFEN200MG50CT", "category": "Health, Wellness and Personal Care"}
+{"item_name": "Gym Membership Monthly", "category": "Health, Wellness and Personal Care"}
+{"item_name": "DEODORANTSTICK", "category": "Health, Wellness and Personal Care"}
+{"item_name": "Massage Therapy Session", "category": "Health, Wellness and Personal Care"}
+{"item_name": "CONTACTLENSSOLUTION", "category": "Health, Wellness and Personal Care"}
+{"item_name": "Prenatal Vitamins 60ct", "category": "Health, Wellness and Personal Care"}
+{"item_name": "HAIRCUTSALONSVC", "category": "Health, Wellness and Personal Care"}
+{"item_name": "Nicotine Patch 14mg", "category": "Health, Wellness and Personal Care"}
+{"item_name": "BABYLOTION8OZ", "category": "Health, Wellness and Personal Care"}
+{"item_name": "Optometrist Exam Fee", "category": "Health, Wellness and Personal Care"}
+{"item_name": "HOMEOWNERASSOCFEE", "category": "Housing"}
+{"item_name": "Locksmith Service Call", "category": "Housing"}
+{"item_name": "LAWNMOWERREPAIRSVC", "category": "Housing"}
+{"item_name": "Window Cleaning Service", "category": "Housing"}
+{"item_name": "HVACMAINTENANCEVISIT", "category": "Housing"}
+{"item_name": "Driveway Sealing Service", "category": "Housing"}
+{"item_name": "APARTMENTAPPLICATIONFEE", "category": "Housing"}
+{"item_name": "Furnace Filter Replace Svc", "category": "Housing"}
+{"item_name": "CABLETVBUNDLEMO", "category": "Utilities"}
+{"item_name": "Electric Deposit Refund", "category": "Utilities"}
+{"item_name": "WIFIROUTERLEASEFEE", "category": "Utilities"}
+{"item_name": "Landline Phone Charge", "category": "Utilities"}
+{"item_name": "GARBAGEPICKUPMO", "category": "Utilities"}
+{"item_name": "Heating Oil Delivery", "category": "Utilities"}
+{"item_name": "TEXTBOOKRENTALFEE", "category": "Education"}
+{"item_name": "Online Course Subscription", "category": "Education"}
+{"item_name": "SATPREPCLASSFEE", "category": "Education"}
+{"item_name": "Language Tutoring Hourly", "category": "Education"}
+{"item_name": "STUDENTLABFEE", "category": "Education"}
+{"item_name": "Driving School Lesson", "category": "Education"}
+{"item_name": "CARRENTALWEEKLY", "category": "Travel"}
+{"item_name": "Cruise Deposit Payment", "category": "Travel"}
+{"item_name": "TRAINPASSEURAIL", "category": "Travel"}
+{"item_name": "Hostel Booking Fee", "category": "Travel"}
+{"item_name": "VISAAPPLICATIONFEE", "category": "Travel"}
+{"item_name": "Travel Agency Package", "category": "Travel"}
+{"item_name": "PERSONALLOANPAYMT", "category": "Financial"}
+{"item_name": "Overdraft Protection Fee", "category": "Financial"}
+{"item_name": "CCMINIMUMDUEPAY", "category": "Financial"}
+{"item_name": "Auto Insurance Premium", "category": "Financial"}
+{"item_name": "LATEFEEPENALTY", "category": "Financial"}
+{"item_name": "Brokerage Account Fee", "category": "Financial"}
+{"item_name": "STUDENTLOANINTEREST", "category": "Financial"}
+{"item_name": "Health Insurance Premium", "category": "Financial"}
+{"item_name": "WIRETRANSFERFEEOUT", "category": "Financial"}
+{"item_name": "Mortgage Insurance Premium", "category": "Financial"}
+{"item_name": "MISCFEEX991", "category": "Other"}
+{"item_name": "Unclassified Entry", "category": "Other"}
+{"item_name": "CODEERR4521", "category": "Other"}
+{"item_name": "Receipt Correction Line", "category": "Other"}
+{"item_name": "VOIDLINE2291", "category": "Other"}
+{"item_name": "General Store Credit", "category": "Other"}
+{"item_name": "NOITEMDESC", "category": "Other"}
+{"item_name": "Balance Adjustment", "category": "Other"}
+{"item_name": "SKUNOTFOUND", "category": "Other"}
+{"item_name": "Till Difference Entry", "category": "Other"}
+{"item_name": "RIDESHAREPOOLFARE", "category": "Transportation"}
+{"item_name": "Motorcycle Fuel Fill", "category": "Transportation"}
+{"item_name": "PARKINGGARAGEDAILY", "category": "Transportation"}
+{"item_name": "Train Ticket OneWay", "category": "Transportation"}
+{"item_name": "TIREPRESSURECHECK", "category": "Transportation"}
+{"item_name": "ARCADETOKENS20CT", "category": "Entertainment"}
+{"item_name": "Movie Ticket Matinee", "category": "Entertainment"}
+{"item_name": "NETFLIXSUBSCRMO", "category": "Entertainment"}
+{"item_name": "Mini Golf Round Fee", "category": "Entertainment"}
+{"item_name": "CONCERTTICKETGA", "category": "Entertainment"}
+{"item_name": "NASIGORENGSPECIAL", "category": "Food and beverage"}
+{"item_name": "MIEAYAMBAKSO", "category": "Food and beverage"}
+{"item_name": "ESTEHMANIS", "category": "Food and beverage"}
+{"item_name": "EGGSLRG12CT", "category": "Groceries"}
+{"item_name": "Sourdough Bread Loaf", "category": "Groceries"}
+{"item_name": "PRKCHOP1LB", "category": "Groceries"}
+{"item_name": "Almond Milk Unsweet 1.89L", "category": "Groceries"}
+{"item_name": "CHKNBRSTBNLESS", "category": "Groceries"}
+{"item_name": "Cherry Tomatoes Pint", "category": "Groceries"}
+{"item_name": "SHRDCHDDRCHS8OZ", "category": "Groceries"}
+{"item_name": "Frozen Shrimp 2lb Bag", "category": "Groceries"}
+{"item_name": "OLIVEOILEVOO500ML", "category": "Groceries"}
+{"item_name": "Granola Bars Box 12ct", "category": "Groceries"}
+{"item_name": "Toll Road E-Pass Charge", "category": "Transportation"}
+{"item_name": "CARWASHEXPRESS", "category": "Transportation"}
+{"item_name": "Bike Share Unlock Fee", "category": "Transportation"}
+{"item_name": "OILCHANGESVC5000MI", "category": "Transportation"}
+{"item_name": "Ferry Ticket Roundtrip", "category": "Transportation"}
+{"item_name": "PARKMTRDWNTWN", "category": "Transportation"}
+{"item_name": "Tire Rotation Service", "category": "Transportation"}
+{"item_name": "GASSTATIONFILLUP", "category": "Transportation"}
+{"item_name": "Rideshare Surge Fare", "category": "Transportation"}
+{"item_name": "MUFFLERREPAIRSVC", "category": "Transportation"}
+{"item_name": "Bluetooth Speaker Mini", "category": "Shopping"}
+{"item_name": "KIDSRAINBOOTSSZ3", "category": "Shopping"}
+{"item_name": "Throw Pillow Cover 18x18", "category": "Shopping"}
+{"item_name": "LEDDESKLAMP", "category": "Shopping"}
+{"item_name": "Gift Wrap Roll 3pk", "category": "Shopping"}
+{"item_name": "STAINLESSWATERBOTTLE", "category": "Shopping"}
+{"item_name": "Men's Leather Belt", "category": "Shopping"}
+{"item_name": "PHONESCREENPROTECTOR", "category": "Shopping"}
+{"item_name": "Wall Art Canvas Print", "category": "Shopping"}
+{"item_name": "HARDWARESCREWSET200PC", "category": "Shopping"}
+{"item_name": "Baby Stroller Lightweight", "category": "Shopping"}
+{"item_name": "GIFTCARDAMAZON50", "category": "Shopping"}
+{"item_name": "Bowling Lane Rental 1Hr", "category": "Entertainment"}
+{"item_name": "ESCAPEROOMTICKET", "category": "Entertainment"}
+{"item_name": "Disney+ Subscription Mo", "category": "Entertainment"}
+{"item_name": "LASERTAGADMISSION", "category": "Entertainment"}
+{"item_name": "Theme Park Day Pass", "category": "Entertainment"}
+{"item_name": "GAMECONTROLLERWRLS", "category": "Entertainment"}
+{"item_name": "Zoo Admission Ticket", "category": "Entertainment"}
+{"item_name": "POOLTABLEHOURFEE", "category": "Entertainment"}
+{"item_name": "Trivia Night Entry Fee", "category": "Entertainment"}
+{"item_name": "SKATERENTALPARK", "category": "Entertainment"}
+{"item_name": "Shampoo Anti-Dandruff 400ml", "category": "Health, Wellness and Personal Care"}
+{"item_name": "CHIROPRACTORSESSFEE", "category": "Health, Wellness and Personal Care"}
+{"item_name": "Multivitamin Gummies 90ct", "category": "Health, Wellness and Personal Care"}
+{"item_name": "RAZORCARTRIDGE4PK", "category": "Health, Wellness and Personal Care"}
+{"item_name": "Sunscreen SPF50 Lotion", "category": "Health, Wellness and Personal Care"}
+{"item_name": "THERAPYCOPAYSESSION", "category": "Health, Wellness and Personal Care"}
+{"item_name": "Hand Sanitizer 8oz", "category": "Health, Wellness and Personal Care"}
+{"item_name": "BABYWIPESFRGRNFREE", "category": "Health, Wellness and Personal Care"}
+{"item_name": "Eyebrow Threading Service", "category": "Health, Wellness and Personal Care"}
+{"item_name": "COLDPRESSVITAMINC", "category": "Health, Wellness and Personal Care"}
+{"item_name": "Dermatologist Visit Copay", "category": "Health, Wellness and Personal Care"}
+{"item_name": "LIPBALMSPF15", "category": "Health, Wellness and Personal Care"}
+{"item_name": "Security Deposit Payment", "category": "Housing"}
+{"item_name": "HOMEINSPECTIONFEE", "category": "Housing"}
+{"item_name": "Termite Treatment Service", "category": "Housing"}
+{"item_name": "WATERHEATERREPAIRSVC", "category": "Housing"}
+{"item_name": "Condo Association Dues", "category": "Housing"}
+{"item_name": "GARAGEDOORREPAIRSVC", "category": "Housing"}
+{"item_name": "Fence Installation Invoice", "category": "Housing"}
+{"item_name": "APARTMENTCLEANINGFEE", "category": "Housing"}
+{"item_name": "Internet Installation Charge", "category": "Utilities"}
+{"item_name": "MOBILEDATAPLANMO", "category": "Utilities"}
+{"item_name": "Water Bill Quarterly", "category": "Utilities"}
+{"item_name": "NATGASUTILCHG", "category": "Utilities"}
+{"item_name": "Postal Box Rental Annual", "category": "Utilities"}
+{"item_name": "ELECUSAGECHGKWH", "category": "Utilities"}
+{"item_name": "Streaming Phone Bundle Fee", "category": "Utilities"}
+{"item_name": "CELLPHONEROAMINGFEE", "category": "Utilities"}
+{"item_name": "Online Certification Exam Fee", "category": "Education"}
+{"item_name": "TUTORINGSESSIONHRLY", "category": "Education"}
+{"item_name": "School Supplies Fee", "category": "Education"}
+{"item_name": "WORKSHOPREGFEE", "category": "Education"}
+{"item_name": "University Application Fee", "category": "Education"}
+{"item_name": "ELEARNINGPLATFORMSUB", "category": "Education"}
+{"item_name": "Music Lesson Monthly Fee", "category": "Education"}
+{"item_name": "LIBRARYFINEPAID", "category": "Education"}
+{"item_name": "Hotel Resort Fee Nightly", "category": "Travel"}
+{"item_name": "FLGHTCHGFEEINTL", "category": "Travel"}
+{"item_name": "Vacation Rental Cleaning Fee", "category": "Travel"}
+{"item_name": "TOURGUIDEBOOKINGFEE", "category": "Travel"}
+{"item_name": "Baggage Fee Checked Bag", "category": "Travel"}
+{"item_name": "CRUISEEXCURSIONPKG", "category": "Travel"}
+{"item_name": "Travel Visa Service Fee", "category": "Travel"}
+{"item_name": "RESORTSPAPKGADDON", "category": "Travel"}
+{"item_name": "ATM Withdrawal Fee", "category": "Financial"}
+{"item_name": "FOREIGNTXNFEE", "category": "Financial"}
+{"item_name": "Loan Origination Fee", "category": "Financial"}
+{"item_name": "ANNUALCARDFEE", "category": "Financial"}
+{"item_name": "Life Insurance Premium", "category": "Financial"}
+{"item_name": "LINEITEM00321", "category": "Other"}
+{"item_name": "Receipt Void Entry", "category": "Other"}
+{"item_name": "MISCADJCODE", "category": "Other"}
+{"item_name": "Unidentified Charge", "category": "Other"}
+{"item_name": "SYSGENENTRY45", "category": "Other"}

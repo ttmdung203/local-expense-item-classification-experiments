@@ -1,0 +1,2623 @@
+item_name,true_category,predicted_category,correct
+-TICKET CP,Transportation,Transportation,YES
+J.STB PROMO,Other,Food and beverage,NO
+Y.B.BAT,Food and beverage,Food and beverage,YES
+Y.BASO PROM,Food and beverage,Food and beverage,YES
+JASMINE MT ( L ),Food and beverage,Food and beverage,YES
+DONAT GULA,Food and beverage,Food and beverage,YES
+ICE BLACKCOFFE,Food and beverage,Food and beverage,YES
+AVOCADO COFFEE,Food and beverage,Food and beverage,YES
+CHIKEN KATSU FF,Food and beverage,Food and beverage,YES
+TRAD KY TOAST CARTE,Food and beverage,Food and beverage,YES
+EGG TART,Food and beverage,Food and beverage,YES
+CHOCO CUS ARD PASTRY,Food and beverage,Food and beverage,YES
+REDBEAN BREAD,Food and beverage,Food and beverage,YES
+Kupon 15,Other,Other,YES
+[REG] BLACK SAKURA,Food and beverage,Food and beverage,YES
+Bumbu Kaldu Ayam 1,Food and beverage,Food and beverage,YES
+CINNAMON SUGAR,Groceries,Groceries,YES
+BANABERRY FRESH CREAM CAK,Food and beverage,Food and beverage,YES
+BLUS WANITA,Shopping,Food and beverage,NO
+SHOPPING BAG,Shopping,Shopping,YES
+BASO KUAH,Food and beverage,Food and beverage,YES
+A.MINERAL GELAS,Groceries,Groceries,YES
+RedVelvet Cheese Slc,Food and beverage,Food and beverage,YES
+Chicken Baked Rice,Food and beverage,Food and beverage,YES
+Fish n Chips,Food and beverage,Food and beverage,YES
+Mushroom Soup,Food and beverage,Food and beverage,YES
+Chamomile,Food and beverage,Food and beverage,YES
+Iced Tea,Food and beverage,Food and beverage,YES
+Lemon Tea (L),Food and beverage,Food and beverage,YES
+Caramel Small,Food and beverage,Food and beverage,YES
+[LG] BLACK SAKURA,Food and beverage,Food and beverage,YES
+IVINERAL WATER (bundling) 5k,Food and beverage,Food and beverage,YES
+Goblin's Mace,Food and beverage,Food and beverage,YES
+Mozarella Hot Dog,Food and beverage,Food and beverage,YES
+Chili Pepper Croquette,Food and beverage,Food and beverage,YES
+Cheese Croquette,Food and beverage,Food and beverage,YES
+Plastik Amook,Shopping,Shopping,YES
+Plastik Putih Take Away,Shopping,Shopping,YES
+Propolis Cair,"Health, Wellness and Personal Care",Groceries,NO
+AMBUSH DBL CHS,Food and beverage,Food and beverage,YES
+AMBUSH CHS BUR,Food and beverage,Food and beverage,YES
+cashew nuts chkn,Food and beverage,Food and beverage,YES
+garlic pepper beef,Food and beverage,Food and beverage,YES
+red curry beef,Food and beverage,Food and beverage,YES
+phad thai,Food and beverage,Food and beverage,YES
+steamed rice,Food and beverage,Food and beverage,YES
+NASI GOR SFD TLR,Food and beverage,Food and beverage,YES
+ES TEH TAWAR,Food and beverage,Food and beverage,YES
+[MD] SOFT STEAMED CHEESEC,Food and beverage,Food and beverage,YES
+[MD] SOFT STEAMED CHOCOCA,Food and beverage,Food and beverage,YES
+TWIST DONUT,Food and beverage,Food and beverage,YES
+REDBEAN BREAD,Food and beverage,Food and beverage,YES
+5001-Corn Flakes Cookies,Food and beverage,Food and beverage,YES
+5003-Chokoreto Cookies,Food and beverage,Food and beverage,YES
+6002-Plastic Bag Medium,Shopping,Shopping,YES
+TWIST STRAWBERRY DONUT,Food and beverage,Food and beverage,YES
+TLJ CROQUETTE,Food and beverage,Food and beverage,YES
+POTATO PEPPER BAGEL,Groceries,Groceries,YES
+Nasi Cap Cay Porsi B esar,Food and beverage,Food and beverage,YES
+Teh Tawar,Food and beverage,Food and beverage,YES
+Fu Yung Hai,Food and beverage,Food and beverage,YES
+PKT AYAM,Food and beverage,Food and beverage,YES
+GULAI OTAK,Food and beverage,Food and beverage,YES
+SAMGYOPSAL,Food and beverage,Food and beverage,YES
+SUL LUNG TANG,Food and beverage,Food and beverage,YES
+MAKOLI,Food and beverage,Food and beverage,YES
+COLD OCHA,Food and beverage,Food and beverage,YES
+BCA PROMO,Other,Shopping,NO
+SKEWERED SHUMAI,Food and beverage,Food and beverage,YES
+SKEWERED TOFU ROLL,Food and beverage,Food and beverage,YES
+EBI TEMPURA,Food and beverage,Food and beverage,YES
+KITSUNE UDON (KIDS),Food and beverage,Food and beverage,YES
+Kupon 3,Other,Other,YES
+SALMON PESTO,Food and beverage,Food and beverage,YES
+SALMON PESTO,Food and beverage,Food and beverage,YES
+THAI ICED GREEN TEA,Food and beverage,Food and beverage,YES
+GRILLED BABY POTATO (R,Food and beverage,Food and beverage,YES
+HOT TUNA,Food and beverage,Food and beverage,YES
+HOT TUNA,Food and beverage,Food and beverage,YES
+Ash Chick Sambal Matah,Food and beverage,Food and beverage,YES
+Jamur Goreng,Food and beverage,Food and beverage,YES
+TWIST DONUT,Food and beverage,Food and beverage,YES
+BANANA DONUT,Food and beverage,Food and beverage,YES
+CREAMCHEESE BREAD,Food and beverage,Food and beverage,YES
+FRANKFRUT SAUSAGE ROLL,Food and beverage,Food and beverage,YES
+XXL Crispy Chicken,Food and beverage,Food and beverage,YES
+Popcorn Salt (S),Food and beverage,Food and beverage,YES
+XLB Org Pork 10x,Food and beverage,Food and beverage,YES
+Sicito Babi,Food and beverage,Food and beverage,YES
+Hotplate Tahu,Food and beverage,Food and beverage,YES
+DF Fish Fillet Garlc,Food and beverage,Food and beverage,YES
+LM Pork Belly,Food and beverage,Food and beverage,YES
+Siew Mai,Food and beverage,Food and beverage,YES
+Kwan Yin Cup,Food and beverage,Food and beverage,YES
+Herbal Jelly,Food and beverage,Food and beverage,YES
+Onde-Onde,Food and beverage,Food and beverage,YES
+LUNCH BOX 3P SET W/RED BAG & SP00 N.,Food and beverage,Food and beverage,YES
+RICE CASE 7L W/CUP,Food and beverage,Food and beverage,YES
+LUNCH BOX 3P SET W/BLACK BAG & SP OON,Food and beverage,Food and beverage,YES
+Snack Lestari All,Food and beverage,Food and beverage,YES
+"Bakery Aneka Sisir Banana,Pizza,yoko,Mar mer,Daging,abon,keju,cokelat,dll",Food and beverage,Food and beverage,YES
+Chicken Maryland,Food and beverage,Food and beverage,YES
+Cappucino (Hot/Iced),Food and beverage,Food and beverage,YES
+Naga Lychee Juice,Food and beverage,Food and beverage,YES
+Cafe Latte,Food and beverage,Food and beverage,YES
+Hot Chocolate Marshmallo,Food and beverage,Food and beverage,YES
+Chicken Cesar Salad,Food and beverage,Food and beverage,YES
+Mineral Water,Groceries,Groceries,YES
+Mineral Water,Groceries,Groceries,YES
+Lychee/Peach/Lemon/Mango,Food and beverage,Food and beverage,YES
+Chicken Maryland,Food and beverage,Food and beverage,YES
+Chicken HCC. 1Pcs,Food and beverage,Food and beverage,YES
+Cheese Tart,Food and beverage,Food and beverage,YES
+Combo 1,Food and beverage,Food and beverage,YES
+Lemon Tea (L).,Food and beverage,Food and beverage,YES
+Mike & Ike Original,Food and beverage,Food and beverage,YES
+Mike & Berry,Food and beverage,Food and beverage,YES
+Roti Keju Manis.,Food and beverage,Food and beverage,YES
+S-Bubble Milk Tea,Food and beverage,Food and beverage,YES
+S-Caramel Milk Tea,Food and beverage,Food and beverage,YES
+COPIA 1 /GB,Utilities,Food and beverage,NO
+PLASTIC BAG RED CENTRAL SI,Shopping,Shopping,YES
+COPIA 1 /GB,Utilities,Food and beverage,NO
+S-Hazelnut KOI Cafe,Food and beverage,Food and beverage,YES
+Ptgs Eggtart,Food and beverage,Food and beverage,YES
+Choco Melt,Food and beverage,Food and beverage,YES
+Superice Cauburry,Food and beverage,Food and beverage,YES
+(TA) NASI GRG TERI MEDAN,Food and beverage,Food and beverage,YES
+(TA) BIHUN GORENG SEAFOOD,Food and beverage,Food and beverage,YES
+(TA) KWETIAW SEAFOOD SIRAM,Food and beverage,Food and beverage,YES
+(TA) NASI GORENG,Food and beverage,Food and beverage,YES
+THAI ICED TEA,Food and beverage,Food and beverage,YES
+THAI ICED TEA,Food and beverage,Food and beverage,YES
+Pecel Komplit + Nasi,Food and beverage,Food and beverage,YES
+SOTO KUDUS,Food and beverage,Food and beverage,YES
+Mineral Water,Groceries,Groceries,YES
+KACANG MERAH,Food and beverage,Food and beverage,YES
+APPLE CINNAMON PASTRY,Food and beverage,Food and beverage,YES
+ROYAL CHEESE TART,Food and beverage,Food and beverage,YES
+AIR MINERAL,Food and beverage,Food and beverage,YES
+ICED TT,Food and beverage,Food and beverage,YES
+ICED GT,Food and beverage,Food and beverage,YES
+PHO BO TAI,Food and beverage,Food and beverage,YES
+Tahu Isi,Food and beverage,Food and beverage,YES
+Tea,Food and beverage,Food and beverage,YES
+Kepiting 7-8.4ons - Chilly 0.7 1,Food and beverage,Food and beverage,YES
+Udang Telur Asin - Regular,Food and beverage,Food and beverage,YES
+Kailan 2 Rasa,Food and beverage,Food and beverage,YES
+Mantau - 2 pcs,Food and beverage,Food and beverage,YES
+Sweet Tea,Food and beverage,Food and beverage,YES
+Nasi Putih,Food and beverage,Food and beverage,YES
+Mantau - 3 pcs,Food and beverage,Food and beverage,YES
+Topping Milo Sparkle (untuk 1 Po rsi),Food and beverage,Food and beverage,YES
+Bola Ubi Mini Original (14 Pcs ),Food and beverage,Food and beverage,YES
+TALAM UNGU,Food and beverage,Food and beverage,YES
+AREM - AREM,Food and beverage,Food and beverage,YES
+LEMPER,Food and beverage,Other,NO
+MIKA SEDANG,Shopping,Shopping,YES
+PLASTIK KECIL,Shopping,Shopping,YES
+TEH KOTAK,Food and beverage,Food and beverage,YES
+XXI Java Tea (M),Food and beverage,Food and beverage,YES
+Combo 2,Food and beverage,Food and beverage,YES
+Kopi Susu Kampung.,Food and beverage,Food and beverage,YES
+Kopi Susu Kampung.,Food and beverage,Food and beverage,YES
+SINGLE SCOOP,Food and beverage,Food and beverage,YES
+Bubur Polos + Telur,Food and beverage,Food and beverage,YES
+PILLOW DURIA,Groceries,Food and beverage,NO
+PLASTIK 25,Shopping,Shopping,YES
+CHEESE JOHN,Food and beverage,Food and beverage,YES
+ICED TT,Food and beverage,Food and beverage,YES
+[MD] SOFT MORNING ROLL,Food and beverage,Food and beverage,YES
+REAL HONEY PANCAKE BREAD,Food and beverage,Food and beverage,YES
+CUSTARD BRIOCHE,Food and beverage,Food and beverage,YES
+UDANG RE,Food and beverage,Food and beverage,YES
+=*LARGE*=,Food and beverage,Food and beverage,YES
+AYM GR JUN NJAN,Food and beverage,Food and beverage,YES
+SAPO TH SEAFOOD,Food and beverage,Food and beverage,YES
+POCAI 3,Food and beverage,Food and beverage,YES
+=*MEDIUM*=,Food and beverage,Food and beverage,YES
+GURAME FILLET M,Food and beverage,Food and beverage,YES
+BIHUN GORENG JJ,Food and beverage,Food and beverage,YES
+ICED TEA,Food and beverage,Food and beverage,YES
+NASI PUTIH,Food and beverage,Food and beverage,YES
+Cuka Apel Tetes,"Health, Wellness and Personal Care",Groceries,NO
+Choco Devil,Food and beverage,Food and beverage,YES
+1001-Choco Bun,Food and beverage,Food and beverage,YES
+6001-Plastic Bag Small,Shopping,Shopping,YES
+BLACKCURRANT,Food and beverage,Food and beverage,YES
+SPRITE,Food and beverage,Food and beverage,YES
+GRILLED CALAMARI,Food and beverage,Food and beverage,YES
+DINE FOR 2,Food and beverage,Food and beverage,YES
+CHOCO PUFF,Food and beverage,Food and beverage,YES
+CREAMY BEEF CLS FTC,Food and beverage,Food and beverage,YES
+NEW ORIENTAL CHK RICE,Food and beverage,Food and beverage,YES
+LIPTON PITCHER,Food and beverage,Food and beverage,YES
+SC/P SUPER SUPREME,Food and beverage,Food and beverage,YES
+CB/P BLACK PEPP BEEF,Food and beverage,Food and beverage,YES
+BASO TAHU,Food and beverage,Food and beverage,YES
+NASI PUTIH,Food and beverage,Food and beverage,YES
+BASO TAHU,Food and beverage,Food and beverage,YES
+NASI PUTIH,Food and beverage,Food and beverage,YES
+TRIPPLE CHEESE,Food and beverage,Food and beverage,YES
+Lemon Tea (L),Food and beverage,Food and beverage,YES
+1001-Choco Bun,Food and beverage,Food and beverage,YES
+6001-Plastic Bag Small,Shopping,Shopping,YES
+Viet Milk Coffee,Food and beverage,Food and beverage,YES
+3002-Kyoto Choco Mochi,Food and beverage,Food and beverage,YES
+1001-Choco Bun,Food and beverage,Food and beverage,YES
+6001-Plastic Bag Small,Shopping,Shopping,YES
+Chocolate Log Cake,Food and beverage,Food and beverage,YES
+Snowman Cake Chocolate,Food and beverage,Food and beverage,YES
+Strawberry Log Cake,Food and beverage,Food and beverage,YES
+COOKIES AND CREAM,Food and beverage,Food and beverage,YES
+Kroket,Food and beverage,Food and beverage,YES
+Arem Arem,Food and beverage,Food and beverage,YES
+Nasi Putih,Food and beverage,Food and beverage,YES
+Nasi Tambah,Food and beverage,Food and beverage,YES
+Ayam Pop,Food and beverage,Food and beverage,YES
+Samabal SP,Food and beverage,Food and beverage,YES
+Sambal Gabus Asin Cb,Food and beverage,Food and beverage,YES
+Kerupuk Kuah,Food and beverage,Food and beverage,YES
+Ikan Bawal Besa,Food and beverage,Food and beverage,YES
+Telur Dadar,Food and beverage,Food and beverage,YES
+Teh Es,Food and beverage,Food and beverage,YES
+Teh Manis,Food and beverage,Food and beverage,YES
+Es Batu,Food and beverage,Food and beverage,YES
+Cheezemania,Food and beverage,Food and beverage,YES
+Mamamia,Food and beverage,Food and beverage,YES
+PHOTAI CHIN,Food and beverage,Food and beverage,YES
+STIX ECLAIRS,Food and beverage,Food and beverage,YES
+ALMOND CREAM CHEESE,Food and beverage,Food and beverage,YES
+XXL Crispy Chicken,Food and beverage,Food and beverage,YES
+CIRENG PANDAWA,Food and beverage,Food and beverage,YES
+BAKSO BNGKS,Food and beverage,Food and beverage,YES
+GORENGAN,Food and beverage,Food and beverage,YES
+- TICKET CP,Transportation,Transportation,YES
+THAI ICED TEA (L),Food and beverage,Food and beverage,YES
+TAHU GORENG,Food and beverage,Food and beverage,YES
+CAKWE,Food and beverage,Food and beverage,YES
+PHO TAI CHIN(R),Food and beverage,Food and beverage,YES
+TEA,Food and beverage,Food and beverage,YES
+BASO TAHU,Food and beverage,Food and beverage,YES
+ES JERUK,Food and beverage,Food and beverage,YES
+BBQ Chicken,Food and beverage,Food and beverage,YES
+BUBUR GO,Food and beverage,Food and beverage,YES
+PUYUH GO,Food and beverage,Food and beverage,YES
+SATE ATI GO,Food and beverage,Food and beverage,YES
+BLACK PAPPER MEATBALL PAS,Food and beverage,Food and beverage,YES
+TRUFFLE CREAM,Food and beverage,Food and beverage,YES
+EARL GREY MILK TEA,Food and beverage,Food and beverage,YES
+FL-Xmas 30 Off,Other,Other,YES
+BIBIM.OCTOPUT1,Food and beverage,Food and beverage,YES
+S-FOODP.CAKT1,Food and beverage,Groceries,NO
+PORKDUMPLINT1,Food and beverage,Food and beverage,YES
+LABEEFRIBT1,Food and beverage,Food and beverage,YES
+Tee,Food and beverage,Shopping,NO
+Stifado,Food and beverage,Food and beverage,YES
+SchweinefiletMeta,Food and beverage,Food and beverage,YES
+BiftekiMetaxa,Food and beverage,Shopping,NO
+GyrosFolie,Food and beverage,Food and beverage,YES
+BabyKalamariGefu,Food and beverage,Food and beverage,YES
+Gyros,Food and beverage,Food and beverage,YES
+VegetarischeVaria,Food and beverage,Food and beverage,YES
+GrossesWasser,Food and beverage,Food and beverage,YES
+"Saft0,25",Food and beverage,Shopping,NO
+Hefe-Weissbier,Food and beverage,Food and beverage,YES
+Weissbierdunkel,Food and beverage,Food and beverage,YES
+LowenbrauOriginal,Food and beverage,Food and beverage,YES
+REGULARCA,Transportation,Food and beverage,NO
+ICETEA10OZ,Groceries,Food and beverage,NO
+CAFESTEAMER,Shopping,Food and beverage,NO
+AAA'24PK,Groceries,Groceries,YES
+PUDDING36CT,Groceries,Groceries,YES
+HOMMILK1GL,Groceries,Food and beverage,NO
+SWIRLPOPS,Groceries,Food and beverage,NO
+LACTAIDFF,Groceries,Food and beverage,NO
+LIPTICETEA,Groceries,Food and beverage,NO
+134991ORGANICPAST,Groceries,Groceries,YES
+172246PELEDCAROTS,Groceries,Groceries,YES
+27664IQFSTRWBRYS,Groceries,Groceries,YES
+5623BROCCOLI,Groceries,Food and beverage,NO
+4032WATERMELON,Groceries,Food and beverage,NO
+15994CANTALOUPE,Groceries,Shopping,NO
+88426CUCUMBERS,Groceries,Groceries,YES
+30669BANANAS,Groceries,Groceries,YES
+91698REDPEPPERS,Groceries,Groceries,YES
+38480ORGNCBSTHG,Groceries,Groceries,YES
+39036ROMAINE,Groceries,Groceries,YES
+517729MAG-DIGITAL,Groceries,Shopping,NO
+427381KSORGEGGS,Groceries,Groceries,YES
+538241TAMPAXPEARL,Groceries,Shopping,NO
+545345PISTACHIO3#,Groceries,Groceries,YES
+203444PECANS2LB,Groceries,Groceries,YES
+106173AIDCHKNSSG,Groceries,Food and beverage,NO
+284601ALMOND3LB,Groceries,Groceries,YES
+668250SLCEDHHAM,Groceries,Shopping,NO
+647465AVOCADOS6CT,Groceries,Groceries,YES
+40565SCALLOPS,Groceries,Shopping,NO
+11357STARBUCKS,Groceries,Groceries,YES
+585578KSTISSUE**,"Health, Wellness and Personal Care","Health, Wellness and Personal Care",YES
+50787KS13GDRWST,Other,Groceries,NO
+990600000000CAOILFEE,Transportation,Shopping,NO
+55317CHEVRON5W30,Transportation,Shopping,NO
+ORGANICPAST,Groceries,Groceries,YES
+PELEDCAROTS,Groceries,Groceries,YES
+IQFSTRWBRYS,Groceries,Shopping,NO
+BROCCOLI,Groceries,Food and beverage,NO
+WATERMELON,Groceries,Groceries,YES
+CANTALOUPE,Groceries,Groceries,YES
+CUCUMBERS,Groceries,Groceries,YES
+BANANAS,Groceries,Groceries,YES
+REDPEPPERS,Groceries,Groceries,YES
+ORGNCBSTHG,Groceries,Groceries,YES
+ROMAINE,Groceries,Groceries,YES
+SAM128GMSDEVO+,Shopping,Food and beverage,NO
+SAM128GMSDEVO+,Shopping,Food and beverage,NO
+BHUJAORIGMIX950G,Groceries,Food and beverage,NO
+PORKSPARERIBS,Groceries,Food and beverage,NO
+PORKSPARERIBS,Groceries,Food and beverage,NO
+SUPRQUALPANCAKE,Groceries,Food and beverage,NO
+CajunChixWRAP,Food and beverage,Food and beverage,YES
+DakSmokedSalmon,Food and beverage,Food and beverage,YES
+ChipsSM,Food and beverage,Food and beverage,YES
+FriesSM,Food and beverage,Food and beverage,YES
+Coke,Food and beverage,Food and beverage,YES
+Coke,Food and beverage,Food and beverage,YES
+HALFDietCoke,Food and beverage,Food and beverage,YES
+ChickAvocadoFoc,Food and beverage,Food and beverage,YES
+VeggieBurger,Food and beverage,Food and beverage,YES
+ChickenSupreme,Food and beverage,Food and beverage,YES
+Chips+Salad,Food and beverage,Food and beverage,YES
+LunchSpecial2,Food and beverage,Food and beverage,YES
+Chips+Salad,Food and beverage,Food and beverage,YES
+Vanilla&B.berry,Food and beverage,Food and beverage,YES
+Mojito,Food and beverage,Food and beverage,YES
+mixedolives,Food and beverage,Food and beverage,YES
+PernilLunch,Food and beverage,Food and beverage,YES
+Trifongo,Food and beverage,Food and beverage,YES
+ChuletaLunch,Food and beverage,Food and beverage,YES
+Arrozyhab,Food and beverage,Groceries,NO
+Parcha,Food and beverage,Food and beverage,YES
+Guanabana,Food and beverage,Food and beverage,YES
+Parcha,Food and beverage,Food and beverage,YES
+PASTADINNERS,Food and beverage,Food and beverage,YES
+REGCOLDSANDWIC,Food and beverage,Food and beverage,YES
+dallahmorocantea,Food and beverage,Food and beverage,YES
+2kunafa,Food and beverage,Food and beverage,YES
+KungPaoChicken,Food and beverage,Food and beverage,YES
+OrangeChicken,Food and beverage,Food and beverage,YES
+CombofriedRice,Food and beverage,Food and beverage,YES
+ShinteyTemple,Food and beverage,Food and beverage,YES
+HILDON,Food and beverage,Groceries,NO
+ARTISOUP,Food and beverage,Food and beverage,YES
+TIGERPRAWNS,Food and beverage,Food and beverage,YES
+BREASTOFDUCK,Food and beverage,Food and beverage,YES
+WELSHLAMB,Food and beverage,Food and beverage,YES
+DAUPHINOISE,Food and beverage,Food and beverage,YES
+ROASTPARSNIPS,Food and beverage,Food and beverage,YES
+HONOREDEBERTIC,Food and beverage,Food and beverage,YES
+PUDDINGTROLLEY,Food and beverage,Food and beverage,YES
+MainAway,Food and beverage,Food and beverage,YES
+CAPPUCCINO,Food and beverage,Food and beverage,YES
+GLSTWISTRAPPLE,Food and beverage,Groceries,NO
+HOTCOFFEE,Food and beverage,Food and beverage,YES
+AOAPPLECRUMBLE,Food and beverage,Food and beverage,YES
+AOSOUPE,Food and beverage,Food and beverage,YES
+AO2DELIWING,Food and beverage,Food and beverage,YES
+AO2DELIWING,Food and beverage,Food and beverage,YES
+PRWNOLIOSPG,Food and beverage,Groceries,NO
+SESAMEPRWNSPG,Food and beverage,Food and beverage,YES
+MDPPBFPEPP,Food and beverage,Food and beverage,YES
+STARNIEVOU-PPP,Food and beverage,Groceries,NO
+2CAFEGRAIN20CZ,Food and beverage,Food and beverage,YES
+CHOLEBHATURE,Food and beverage,Food and beverage,YES
+COCACOLA,Food and beverage,Food and beverage,YES
+CappuccinoSmall,Food and beverage,Food and beverage,YES
+CappuccinoSmall,Food and beverage,Food and beverage,YES
+PainAuRaisin,Food and beverage,Food and beverage,YES
+#2Diesel,Transportation,Groceries,NO
+HAM&EGGBURRITO,Food and beverage,Food and beverage,YES
+SSPANCAKES,Food and beverage,Food and beverage,YES
+ADDSTRWBER,Food and beverage,Food and beverage,YES
+HOTTEA,Food and beverage,Food and beverage,YES
+CASHM.BATH.TISS,"Health, Wellness and Personal Care","Health, Wellness and Personal Care",YES
+CASHM.BATH.TISS.,"Health, Wellness and Personal Care","Health, Wellness and Personal Care",YES
+COPARIOJA,Food and beverage,Food and beverage,YES
+CAFESCONLECHE,Food and beverage,Food and beverage,YES
+TAPAMOJAMADEBARBATE,Food and beverage,Food and beverage,YES
+TAPABEREJENASCONSALM,Food and beverage,Food and beverage,YES
+TAPAPATATASALIOLI,Food and beverage,Food and beverage,YES
+PANYPICOSXPERSONA,Food and beverage,Food and beverage,YES
+TAPACARRILLERAIBERICA,Food and beverage,Food and beverage,YES
+SALMOREJO,Food and beverage,Food and beverage,YES
+Sunomono,Food and beverage,Groceries,NO
+Tomato,Groceries,Groceries,YES
+R.Toro,Food and beverage,Food and beverage,YES
+Hotate,Food and beverage,Food and beverage,YES
+Uni,Food and beverage,Food and beverage,YES
+Rusty,Food and beverage,Other,NO
+Pain,Food and beverage,"Health, Wellness and Personal Care",NO
+Dave,Food and beverage,Groceries,NO
+Organic,Food and beverage,Food and beverage,YES
+Sparkling,Food and beverage,Food and beverage,YES
+CONTAINERTEND,Groceries,Shopping,NO
+CONTAINERTEND,Groceries,Shopping,NO
+GREATVALUE,Groceries,Shopping,NO
+GREATVALUE,Groceries,Shopping,NO
+31/40CKSHRM,Groceries,Food and beverage,NO
+SCCAPEACH,Groceries,Food and beverage,NO
+DEPOSITFEE,Other,Financial,NO
+PMGRBLUE1L,Groceries,Groceries,YES
+IADEPOSIT,Groceries,Food and beverage,NO
+SCCASTRBRY,Groceries,Food and beverage,NO
+DEPOSITFEE,Other,Financial,NO
+SCCAKWSTBY,Groceries,Shopping,NO
+DEPOSITFEE,Other,Financial,NO
+SCCAKWSTBY,Groceries,Shopping,NO
+DEPOSITFEE,Other,Financial,NO
+CRANGRAPE1L,Groceries,Food and beverage,NO
+IADEPOSIT,Groceries,Food and beverage,NO
+NESTLEWATER,Groceries,Groceries,YES
+TOTAL03,Other,Other,YES
+HONEYCOMB,Groceries,Food and beverage,NO
+DEODORANT,"Health, Wellness and Personal Care",Shopping,NO
+SCCASTRBRY,Groceries,Food and beverage,NO
+DEPOSITFEE,Other,Financial,NO
+STACKEDUSTOP,Shopping,Shopping,YES
+DESSERTS,Food and beverage,Food and beverage,YES
+REGULARAMERICANO,Food and beverage,Food and beverage,YES
+SMALLTUB,Food and beverage,Shopping,NO
+LEFTYO'DOUL'SMARGARITAMIX,Food and beverage,Food and beverage,YES
+LANGERSORANGE32OZ,Food and beverage,Food and beverage,YES
+CAZADORESREPOSADO750ML,Food and beverage,Food and beverage,YES
+LIME,Food and beverage,Food and beverage,YES
+Ocha,Food and beverage,Food and beverage,YES
+Mugi-Cha,Food and beverage,Food and beverage,YES
+Pax(L),Food and beverage,Food and beverage,YES
+ShoukadouBset(Udon),Food and beverage,Food and beverage,YES
+ShoukadouBset,Food and beverage,Food and beverage,YES
+TemDonsobaset,Food and beverage,Food and beverage,YES
+Valueset,Food and beverage,Shopping,NO
+BenSPECIAL,Food and beverage,Food and beverage,YES
+Caprese,Food and beverage,Food and beverage,YES
+AddChicken,Food and beverage,Food and beverage,YES
+PineappleBellin,Food and beverage,Food and beverage,YES
+BenSPECIAL,Food and beverage,Food and beverage,YES
+Caprese,Food and beverage,Food and beverage,YES
+AddChicken,Food and beverage,Food and beverage,YES
+PineappleBellin,Food and beverage,Food and beverage,YES
+CrispyGyoza#,Food and beverage,Food and beverage,YES
+GongBaoRice,Food and beverage,Food and beverage,YES
+GyokaiRamen$10.90,Food and beverage,Food and beverage,YES
+Houji-cha(Hot),Food and beverage,Food and beverage,YES
+SeafoodKimuchiRice,Food and beverage,Food and beverage,YES
+SodaStrawberry,Food and beverage,Food and beverage,YES
+Yuzu(Hot),Food and beverage,Food and beverage,YES
+1Owners’Wash,Transportation,Shopping,NO
+ClamChowder,Food and beverage,Food and beverage,YES
+DietCoke,Food and beverage,Food and beverage,YES
+ColonySalad,Food and beverage,Food and beverage,YES
+ClamChowder,Food and beverage,Food and beverage,YES
+IcedTea,Food and beverage,Food and beverage,YES
+SalmonClubSand,Food and beverage,Food and beverage,YES
+CrispyChickenRS,Food and beverage,Food and beverage,YES
+NasgorKampoengRS,Food and beverage,Food and beverage,YES
+FruitssaladRS,Food and beverage,Food and beverage,YES
+Mojito,Food and beverage,Food and beverage,YES
+Fireball,Food and beverage,Other,NO
+Nachos,Food and beverage,Food and beverage,YES
+Wolverine,Food and beverage,Food and beverage,YES
+Maker'sMark,Food and beverage,Groceries,NO
+TwoHearted,Food and beverage,Food and beverage,YES
+NVCASHEWROASTED,Groceries,Groceries,YES
+SPRAYNWASHLIQ,Shopping,Shopping,YES
+PereladaCava,Food and beverage,Food and beverage,YES
+Menestra,Food and beverage,Food and beverage,YES
+Datiles,Food and beverage,Groceries,NO
+GambasAjillo,Food and beverage,Food and beverage,YES
+Mushrooms,Groceries,Food and beverage,NO
+SmalPaella,Food and beverage,Food and beverage,YES
+CaesarSal,Food and beverage,Food and beverage,YES
+COPARIOJACUNE,Other,Food and beverage,NO
+CA〒A,Other,Other,YES
+Pre-paidMaipieceAcceptance,Utilities,Transportation,NO
+SEASONALFRUITS,Food and beverage,Groceries,NO
+GHAZLIYEH2P,Food and beverage,Food and beverage,YES
+JAM,Other,Other,YES
+"SULTANIBRAHIMY,0.17",Food and beverage,Food and beverage,YES
+"FARIDEHOV,0.22",Food and beverage,Shopping,NO
+CORONA,Food and beverage,Food and beverage,YES
+ST.PELLEGRINO,Food and beverage,Food and beverage,YES
+MINERALWATER,Groceries,Groceries,YES
+ENAB,Food and beverage,Food and beverage,YES
+SteakTartare,Food and beverage,Food and beverage,YES
+Tomato&MozzSalad,Food and beverage,Food and beverage,YES
+1/2LBKingCrab,Food and beverage,Food and beverage,YES
+Hot,Food and beverage,Food and beverage,YES
+CraneBrulee,Food and beverage,Food and beverage,YES
+PorciniBone-InRibeye,Food and beverage,Food and beverage,YES
+SameMashedPotaatoes,Food and beverage,Food and beverage,YES
+COPERTO,Food and beverage,Food and beverage,YES
+ACQUA,Food and beverage,Food and beverage,YES
+ANTIPASTO,Food and beverage,Food and beverage,YES
+ANTIPASTO,Food and beverage,Food and beverage,YES
+PRIMO,Food and beverage,Food and beverage,YES
+SECONDO,Food and beverage,Food and beverage,YES
+VINO,Food and beverage,Food and beverage,YES
+DOLCE,Food and beverage,Groceries,NO
+MartinRayPNGlass,Food and beverage,Food and beverage,YES
+woodford,Food and beverage,Groceries,NO
+MandoisBrut,Food and beverage,Food and beverage,YES
+BREUDERHOLIDAY,Food and beverage,Food and beverage,YES
+P.Montrachet,Food and beverage,Food and beverage,YES
+NuitsSt.GPN,Food and beverage,Food and beverage,YES
+ChateauBranaireDucru,Food and beverage,Food and beverage,YES
+PacificRim,Food and beverage,Food and beverage,YES
+Coffee,Food and beverage,Food and beverage,YES
+HotTea,Food and beverage,Food and beverage,YES
+SMKDSALMON,Food and beverage,Food and beverage,YES
+PATE,Food and beverage,Food and beverage,YES
+HONEYBOURBON,Food and beverage,Food and beverage,YES
+GrillSand,Food and beverage,Food and beverage,YES
+GrlSpcyDlx+CJ,Food and beverage,Food and beverage,YES
+FriesMD,Food and beverage,Food and beverage,YES
+FOOD,Food and beverage,Food and beverage,YES
+SYKOTIVODINO,Food and beverage,Food and beverage,YES
+SOUVLAKIKOTOPOULO,Food and beverage,Food and beverage,YES
+SOUVLAKIXOIRINO,Food and beverage,Food and beverage,YES
+PATATES,Food and beverage,Food and beverage,YES
+NELITZANAKAIKOLOKI,Food and beverage,Food and beverage,YES
+LocalMineralNater,Food and beverage,Groceries,NO
+BTRUTTAPPA,Food and beverage,Food and beverage,YES
+SWEETLASSI,Food and beverage,Food and beverage,YES
+BUFFET+BEV,Food and beverage,Food and beverage,YES
+*33CLZERO*,Food and beverage,Food and beverage,YES
+BUFFET+BEV,Food and beverage,Food and beverage,YES
+*33CLZERO*,Food and beverage,Food and beverage,YES
+MiscCharges,Food and beverage,Transportation,NO
+NonyaRoll,Food and beverage,Food and beverage,YES
+KuehPieTee,Food and beverage,Groceries,NO
+HoegaardenBeer,Food and beverage,Food and beverage,YES
+FishHead,Food and beverage,Food and beverage,YES
+Evian,Food and beverage,Food and beverage,YES
+BeefRendang,Food and beverage,Food and beverage,YES
+AyamPanggang,Food and beverage,Food and beverage,YES
+REGULAR,Food and beverage,Food and beverage,YES
+401CLDRAWER1,Other,Food and beverage,NO
+ChocPotDeCrem,Food and beverage,Food and beverage,YES
+Pepsi,Groceries,Groceries,YES
+Peppercorn,Food and beverage,Food and beverage,YES
+GrlldAsparagus,Food and beverage,Groceries,NO
+PotatoPuree,Food and beverage,Groceries,NO
+LobsterTail,Food and beverage,Food and beverage,YES
+AmerKobeFilet,Food and beverage,Food and beverage,YES
+NewYork,Food and beverage,Food and beverage,YES
+KobeBeefSlider,Food and beverage,Food and beverage,YES
+TheDrifter,Food and beverage,Food and beverage,YES
+Pimm'sCup,Food and beverage,Food and beverage,YES
+Prepay:Bronze,Other,Other,YES
+AIRMILES,Other,Other,YES
+COKEINC,Food and beverage,Food and beverage,YES
+INTER,Other,Food and beverage,NO
+POUTINE,Food and beverage,Food and beverage,YES
+SupremeBurger,Food and beverage,Food and beverage,YES
+Medium,Food and beverage,Food and beverage,YES
+PastramiBurger,Food and beverage,Food and beverage,YES
+Medium,Food and beverage,Food and beverage,YES
+fountainsoda,Food and beverage,Food and beverage,YES
+Clubsoda,Food and beverage,Food and beverage,YES
+CoffeeSMALL,Food and beverage,Food and beverage,YES
+SAMADAMS,Food and beverage,Food and beverage,YES
+Salad:,Food and beverage,Food and beverage,YES
+MakeitGrain,Food and beverage,Food and beverage,YES
+arugula,Food and beverage,Food and beverage,YES
+wheatberries,Food and beverage,Groceries,NO
+quinoa,Food and beverage,Groceries,NO
+grapes,Groceries,Groceries,YES
+roastedcarrots,Food and beverage,Food and beverage,YES
+fetacheese,Food and beverage,Groceries,NO
+roastedcashews,Food and beverage,Food and beverage,YES
+orangesherryvin,Food and beverage,Food and beverage,YES
+side:,Food and beverage,Food and beverage,YES
+FocacciaBread,Food and beverage,Food and beverage,YES
+focacciabread,Food and beverage,Food and beverage,YES
+ENCHILADOSTYLE,Food and beverage,Food and beverage,YES
+GOOD2GROWJUICYWA,Food and beverage,Food and beverage,YES
+G00D2GROWJUICYWA,Food and beverage,Food and beverage,YES
+G00D2GROWJUICYWA,Food and beverage,Food and beverage,YES
+FRAPPUCCINOCARAMEL,Food and beverage,Food and beverage,YES
+PERFETTINOWMINTS,Groceries,Food and beverage,NO
+STARBURSTORIGINAL,Groceries,Groceries,YES
+STARBURSTORIGINAL,Groceries,Groceries,YES
+SKITTLESBITESIZE,Groceries,Groceries,YES
+SKITTLESSWEET&SO,Groceries,Food and beverage,NO
+GOLDPEAKSWEETTEA,Food and beverage,Food and beverage,YES
+FLRUFFLESCHDR&S,Groceries,Food and beverage,NO
+FLRUFFLESCHDR&S,Groceries,Food and beverage,NO
+FLFUNYUNS2.375Z,Groceries,Food and beverage,NO
+FLSMARTFOODCHEDDA,Groceries,Food and beverage,NO
+LavaCake,Food and beverage,Food and beverage,YES
+ApplePie,Food and beverage,Food and beverage,YES
+ChocolateChipCooki,Food and beverage,Food and beverage,YES
+GuinnessPie,Food and beverage,Food and beverage,YES
+BlueChBurger,Food and beverage,Food and beverage,YES
+Cappuccino,Food and beverage,Food and beverage,YES
+PTCarlsberg@4.70,Food and beverage,Food and beverage,YES
+Smirnoff,Food and beverage,Food and beverage,YES
+&Dtcoke,Food and beverage,Food and beverage,YES
+10.70OZ.,Transportation,Groceries,NO
+MailInt’lParcel,Utilities,Shopping,NO
+Canada-First-Class,Utilities,Shopping,NO
+CheesebrgrAnimal,Food and beverage,Food and beverage,YES
+Db1-Db1Animal,Food and beverage,Food and beverage,YES
+Fry,Food and beverage,Food and beverage,YES
+SMLCOFFEE,Food and beverage,Food and beverage,YES
+SAUEGGMCMUFFINML,Food and beverage,Food and beverage,YES
+SU/SACombo,Food and beverage,Food and beverage,YES
+MisoSoup,Food and beverage,Food and beverage,YES
+GardenSalad,Food and beverage,Food and beverage,YES
+KJCabernet--Bottle,Food and beverage,Shopping,NO
+A6Gyoza,Food and beverage,Food and beverage,YES
+A15GrilledSalmon,Food and beverage,Food and beverage,YES
+MEDIUMRARE,Food and beverage,Food and beverage,YES
+CoconutMacaroon,Food and beverage,Food and beverage,YES
+Wa.Stein.PizzaSal.320g,Groceries,Groceries,YES
+BioBioPizzaMK340g,Groceries,Groceries,YES
+Gurken,Groceries,Groceries,YES
+SBS-Medaill.natur300gQS,Groceries,Groceries,YES
+RABATT,Groceries,Shopping,NO
+SBSchinkenspeck300gQS,Groceries,Groceries,YES
+SBMGProsciuttoPar.70g,Groceries,Groceries,YES
+OPENPRICE,Food and beverage,Food and beverage,YES
+DINNERSPECIAL,Food and beverage,Food and beverage,YES
+HOTSOUP--BOWL,Food and beverage,Food and beverage,YES
+CHEESESTART,Food and beverage,Food and beverage,YES
+SCALLOPS,Food and beverage,Food and beverage,YES
+BELLYPORK,Food and beverage,Food and beverage,YES
+LAMB,Food and beverage,Food and beverage,YES
+SIDE1.95,Food and beverage,Food and beverage,YES
+COCKTAIL,Food and beverage,Food and beverage,YES
+STDDRAUGHT,Food and beverage,Food and beverage,YES
+HOUSERED,Food and beverage,Food and beverage,YES
+LYSAPCLEMONT,Groceries,Food and beverage,NO
+AIMTOOTHPASTE,"Health, Wellness and Personal Care",Shopping,NO
+WINCOSOURCRM,Groceries,Groceries,YES
+IMPERIALSPREAD,Groceries,Food and beverage,NO
+GROCERYNONFOOD,Groceries,Groceries,YES
+BAKINGSODA,Groceries,Groceries,YES
+BAKINGPOWDER,Groceries,Groceries,YES
+"FLR,UNBLCHD",Groceries,Food and beverage,NO
+OAKDELLEGGS,Groceries,Groceries,YES
+BARSBACON,Groceries,Food and beverage,NO
+OAKDELLEGGS,Groceries,Groceries,YES
+BreakfastBuffet,Food and beverage,Food and beverage,YES
+BELLY,Food and beverage,Food and beverage,YES
+CATFISHSANDWICH,Food and beverage,Food and beverage,YES
+N/AN/ACANADIANCLUB1,Food and beverage,Food and beverage,YES
+NESTLEFAVORITES20SNACK,Groceries,Groceries,YES
+INTERIORDETAIL-CAR,Transportation,Transportation,YES
+ENZYME/BACTERIAREMOVAL,Transportation,Groceries,NO
+NAPPIES,"Health, Wellness and Personal Care","Health, Wellness and Personal Care",YES
+NAPPIES,"Health, Wellness and Personal Care","Health, Wellness and Personal Care",YES
+NAPPIES,"Health, Wellness and Personal Care","Health, Wellness and Personal Care",YES
+DOUGHNUTS,Food and beverage,Food and beverage,YES
+REDWINE,Food and beverage,Food and beverage,YES
+EURO95,Transportation,Transportation,YES
+Cigar,Groceries,Food and beverage,NO
+12MTH$25-$49.99REPL,Shopping,Shopping,YES
+3X4HEAVYDUTYMAT.31125064,Shopping,Shopping,YES
+PULSER71BLACKTACTICAL,Shopping,Food and beverage,NO
+BB'SW/FEEDERWHITE12G2000CT,Shopping,Shopping,YES
+MGR52FE/%iPhone6LthrCase-,Shopping,Shopping,YES
+MillParkVIC,Other,Shopping,NO
+TapasTellerveget,Food and beverage,Food and beverage,YES
+Span.Fischpfanne,Food and beverage,Food and beverage,YES
+blancdeblancs,Food and beverage,Food and beverage,YES
+0.75Fachingernatur,Food and beverage,Food and beverage,YES
+Taouk Sandwich,Food and beverage,Food and beverage,YES
+RoastBeefSandwich,Food and beverage,Food and beverage,YES
+FrenchFriesAppetizer,Food and beverage,Food and beverage,YES
+CUSTOMERNAME,Other,Food and beverage,NO
+WOWPERFFBRSRM5,Other,Food and beverage,NO
+MDPPA_OHACK,Other,Food and beverage,NO
+MEATFT2,Groceries,Shopping,NO
+MEATFT2,Groceries,Shopping,NO
+PRODUCEFT2,Groceries,Groceries,YES
+PRODUCEFT2,Groceries,Groceries,YES
+MEATFT2,Groceries,Shopping,NO
+MEATFT2,Groceries,Shopping,NO
+MEATFT2,Groceries,Shopping,NO
+MEATFT2,Groceries,Shopping,NO
+GROCERYFT2,Groceries,Shopping,NO
+MEATFT2,Groceries,Shopping,NO
+MEATFT2,Groceries,Shopping,NO
+MEATFT2,Groceries,Shopping,NO
+MEATFT2,Groceries,Shopping,NO
+MEATFT2,Groceries,Shopping,NO
+OEPSENSTORTILAS,Groceries,Groceries,YES
+OEPTORTILLASFARGR,Groceries,Groceries,YES
+NATBOISSSOYAORIG,Groceries,Food and beverage,NO
+NATSOYACHOCSGLUT,Groceries,Food and beverage,NO
+NATBOISSSOYAORIG,Groceries,Food and beverage,NO
+NATSOYACHOCSGLUT,Groceries,Food and beverage,NO
+NATBOISSSOYAORIG,Groceries,Food and beverage,NO
+NATBOISSSOYAORIG,Groceries,Food and beverage,NO
+NATUBOISSOYABIO,Groceries,Food and beverage,NO
+NATUBOISSOYABIO,Groceries,Food and beverage,NO
+Fattoush,Food and beverage,Food and beverage,YES
+Stuffedvineleaves,Food and beverage,Food and beverage,YES
+Whitecheesewithwildth,Food and beverage,Groceries,NO
+Spicypotatoes,Food and beverage,Food and beverage,YES
+Sojok,Food and beverage,Food and beverage,YES
+Grilled1/2Chicken,Food and beverage,Food and beverage,YES
+LargeLeb.Water,Food and beverage,Food and beverage,YES
+Pepsi,Groceries,Groceries,YES
+DoubleEspresso,Food and beverage,Food and beverage,YES
+Orange,Food and beverage,Food and beverage,YES
+SPICYMISOSUPPE,Food and beverage,Food and beverage,YES
+PESTOROLL,Food and beverage,Food and beverage,YES
+JAPANSKTHE,Food and beverage,Food and beverage,YES
+NEWBALANCE1500TRE20576899,Shopping,Shopping,YES
+DELIVERY/DELIVERYPR14551914,Other,Transportation,NO
+ASSEMBLY/TREADMILLS5239892,Shopping,Shopping,YES
+BIRKIN35RASPCROCNILPA,Shopping,Groceries,NO
+DeluxeHamburger,Food and beverage,Food and beverage,YES
+$AddCheddarCheese,Food and beverage,Food and beverage,YES
+$AddMushrooms,Food and beverage,Food and beverage,YES
+$AddBacon,Food and beverage,Food and beverage,YES
+OPI,"Health, Wellness and Personal Care",Food and beverage,NO
+Ea,Shopping,Food and beverage,NO
+NAILARTPolish$2,"Health, Wellness and Personal Care","Health, Wellness and Personal Care",YES
+Sacker,Shopping,Shopping,YES
+LargeDietCoke,Food and beverage,Food and beverage,YES
+Tenderloin,Food and beverage,Food and beverage,YES
+MYLT,Other,Shopping,NO
+OnionRings,Food and beverage,Food and beverage,YES
+CARDTHANKSCLASSICCOUNTER,Shopping,Shopping,YES
+CARDTHANKSCROWN,Shopping,Shopping,YES
+CARDMDAYGRANDMOTHER,Shopping,Shopping,YES
+CARDMDAYWIFE,Shopping,Shopping,YES
+CARDMDAYMOTHER,Shopping,Shopping,YES
+BCFRUITROLLUPS,Groceries,Groceries,YES
+BCFRUITRULLUPS,Groceries,Groceries,YES
+BBQPropane-2*,Food and beverage,Food and beverage,YES
+SALMONFILET,Food and beverage,Food and beverage,YES
+BLUEBURGER,Food and beverage,Food and beverage,YES
+CRABCAKEAPPTZER,Food and beverage,Food and beverage,YES
+=>HOUSESALSM,Food and beverage,Groceries,NO
+13ozSUMMERWIT,Food and beverage,Food and beverage,YES
+16ozNUTBROWN,Food and beverage,Food and beverage,YES
+CAPPUCCINDOPPIO,Food and beverage,Food and beverage,YES
+DESSERT,Food and beverage,Food and beverage,YES
+CONTORNO,Food and beverage,Groceries,NO
+ACQUAPANNAO5L,Food and beverage,Food and beverage,YES
+Coffee,Food and beverage,Food and beverage,YES
+EASTERBUFFET,Food and beverage,Food and beverage,YES
+MASALACHEESET,Food and beverage,Food and beverage,YES
+DAHIPAPADI,Food and beverage,Food and beverage,YES
+TANDDOORIPANEE,Food and beverage,Food and beverage,YES
+MCokeLight,Food and beverage,Food and beverage,YES
+VLMBeef&Egg,Food and beverage,Food and beverage,YES
+R'berryDazzleFlury,Food and beverage,Food and beverage,YES
+FR4ChefSpecial,Food and beverage,Food and beverage,YES
+A3Satay,Food and beverage,Shopping,NO
+FR2KowPadKaprow,Food and beverage,Food and beverage,YES
+N1PadThai,Food and beverage,Food and beverage,YES
+IcedTea,Food and beverage,Food and beverage,YES
+CocaCola,Food and beverage,Food and beverage,YES
+1/8PinotGrigio,Food and beverage,Food and beverage,YES
+CapreseClassica,Food and beverage,Food and beverage,YES
+PenneCremaFomaragg,Food and beverage,Food and beverage,YES
+TortGratinati,Food and beverage,Food and beverage,YES
+YELLOWONIONS,Groceries,Groceries,YES
+PEPPER(GREEN),Groceries,Food and beverage,NO
+CALABAZA(TROPICAL),Groceries,Food and beverage,NO
+ORANGES(FLORIDA),Groceries,Food and beverage,NO
+GRAPEFRUIT(LARGE),Groceries,Food and beverage,NO
+TANGERINES,Groceries,Groceries,YES
+CADBURYCHOC-F&N50G,Groceries,Groceries,YES
+CANONPHOTOMATTEPAPER8.5X1,Shopping,Shopping,YES
+50PK16XCDRSPINDLE,Shopping,Shopping,YES
+Water,Food and beverage,Food and beverage,YES
+LSSalmon,Food and beverage,Food and beverage,YES
+LSRibeyeMedall,Food and beverage,Food and beverage,YES
+FrdWontons,Food and beverage,Groceries,NO
+Crb/AvoEggrll,Food and beverage,Food and beverage,YES
+CHOCCAKE,Food and beverage,Food and beverage,YES
+WINE-GLASS-FIXE,Food and beverage,Food and beverage,YES
+SURFANDTURF-1PERS,Food and beverage,Food and beverage,YES
+HOUSESALAD,Food and beverage,Food and beverage,YES
+GINGERCARROTSOUP,Food and beverage,Food and beverage,YES
+CocaconTomate,Food and beverage,Groceries,NO
+CocadelMossen...,Food and beverage,Food and beverage,YES
+Alcachofasala...,Food and beverage,Food and beverage,YES
+BerenjenasconMiel,Food and beverage,Shopping,NO
+CroquetasdePulpo,Food and beverage,Food and beverage,YES
+Espinacasala...,Food and beverage,Food and beverage,YES
+FideuaMixta,Food and beverage,Food and beverage,YES
+Chocolatecon...,Food and beverage,Food and beverage,YES
+CoulantdeCocolate,Food and beverage,Food and beverage,YES
+TartadeSantiago,Food and beverage,Food and beverage,YES
+175mlCastillo...,Food and beverage,Food and beverage,YES
+RiverWildWh....,Food and beverage,Shopping,NO
+330mlCoke,Food and beverage,Food and beverage,YES
+330mlSprite,Food and beverage,Food and beverage,YES
+EstrellaGalicia0.0...,Food and beverage,Food and beverage,YES
+HalfPintEstrella...,Food and beverage,Food and beverage,YES
+MaelocFresa,Food and beverage,Food and beverage,YES
+PintEstrellaGalicia,Food and beverage,Food and beverage,YES
+Americano,Food and beverage,Food and beverage,YES
+2Tapasfor£7.50...,Food and beverage,Groceries,NO
+2Tapasfor£7.50...,Food and beverage,Groceries,NO
+Americano,Food and beverage,Food and beverage,YES
+PintEstrellaGalicia,Food and beverage,Food and beverage,YES
+MaelocFresa,Food and beverage,Food and beverage,YES
+HalfPintEstrella...,Food and beverage,Food and beverage,YES
+EstrellaGalicia0.0...,Food and beverage,Food and beverage,YES
+330mlSprite,Food and beverage,Food and beverage,YES
+330mlCoke,Food and beverage,Food and beverage,YES
+RiverWildWh....,Food and beverage,Shopping,NO
+175mlCastillo...,Food and beverage,Food and beverage,YES
+TartadeSantiago,Food and beverage,Food and beverage,YES
+CoulantdeCocolate,Food and beverage,Food and beverage,YES
+Chocolatecon...,Food and beverage,Food and beverage,YES
+FideuaMixta,Food and beverage,Food and beverage,YES
+Espinacasala...,Food and beverage,Food and beverage,YES
+CroquetasdePulpo,Food and beverage,Food and beverage,YES
+BerenjenasconMiel,Food and beverage,Shopping,NO
+Alcachofasala...,Food and beverage,Food and beverage,YES
+CocadelMossen...,Food and beverage,Food and beverage,YES
+CocaconTomate,Food and beverage,Groceries,NO
+Brooze,Food and beverage,Food and beverage,YES
+Oyster&Eggs,Food and beverage,Food and beverage,YES
+OpenHotFood,Food and beverage,Food and beverage,YES
+CHIPOLLINIONIONS,Food and beverage,Groceries,NO
+Trout,Food and beverage,Groceries,NO
+DOZEN,Food and beverage,Other,NO
+DCBRAUPUBLIC,Food and beverage,Food and beverage,YES
+Black&Blue,Food and beverage,Food and beverage,YES
+VEGGIENACHOS,Food and beverage,Food and beverage,YES
+GARDENSALAD,Food and beverage,Food and beverage,YES
+CATCHPANINI,Food and beverage,Food and beverage,YES
+DIETCOKE,Food and beverage,Food and beverage,YES
+MANSTRMRITA,Food and beverage,Food and beverage,YES
+VANILA,Food and beverage,Groceries,NO
+CHAPATI,Food and beverage,Food and beverage,YES
+VENOODLESSOUP,Food and beverage,Food and beverage,YES
+G.FISH,Food and beverage,Food and beverage,YES
+SoftDrink,Food and beverage,Food and beverage,YES
+IceTea,Food and beverage,Food and beverage,YES
+Sapporo,Food and beverage,Food and beverage,YES
+THL)HibachiChicken,Food and beverage,Food and beverage,YES
+Chicken&Shrimp,Food and beverage,Food and beverage,YES
+APP)Shrimp&Veg,Food and beverage,Food and beverage,YES
+Tempura,Food and beverage,Food and beverage,YES
+PitaBread,Food and beverage,Food and beverage,YES
+SpicyCilantroHummus,Food and beverage,Food and beverage,YES
++Chicken,Food and beverage,Food and beverage,YES
+PitaBread,Food and beverage,Food and beverage,YES
+HouseDressing,Food and beverage,Shopping,NO
+GreekSalad,Food and beverage,Food and beverage,YES
+MENUDIAGV,Food and beverage,Food and beverage,YES
+CafeCortado,Food and beverage,Food and beverage,YES
+RECIPECRDS4X6F,Shopping,Groceries,NO
+NOTECARDSWITHSF,Shopping,Shopping,YES
+NOTECARDSREDQ3,Shopping,Shopping,YES
+NOTECARDSREDQ3,Shopping,Shopping,YES
+CDWISINYYANDEL,Entertainment,Food and beverage,NO
+CDPELIGROREIKS,Entertainment,Food and beverage,NO
+CDGLORIATREVI/,Entertainment,Groceries,NO
+C0DOSFANNYLUU,Shopping,Food and beverage,NO
+BLUE3619.95,Shopping,Shopping,YES
+COBEKSKINNYJEAN,Shopping,Food and beverage,NO
+MixSaladsmall,Food and beverage,Food and beverage,YES
+ProsciuttoHamPizza,Food and beverage,Food and beverage,YES
+WellVodka-Tini,Food and beverage,Food and beverage,YES
+Margarita,Food and beverage,Food and beverage,YES
+WellJuarez,Food and beverage,Food and beverage,YES
+CHILLISAUCE,Groceries,Food and beverage,NO
+SERVIETIES,Shopping,Groceries,NO
+BRINGCHANGEFORAM50,Other,Food and beverage,NO
+WYTHEVILLEVA24382-5358,Other,Shopping,NO
+SOFTDRINKS,Food and beverage,Food and beverage,YES
+DAYSOUP,Food and beverage,Food and beverage,YES
+PROSCIUTTOMELONE,Food and beverage,Food and beverage,YES
+SPANISHOCTOPUS,Food and beverage,Food and beverage,YES
+RAVIOLI,Food and beverage,Food and beverage,YES
+SOFTDRINKS,Food and beverage,Food and beverage,YES
+"BackupCode,PokemonDarkrai",Entertainment,Food and beverage,NO
+FUELSAVED,Transportation,Transportation,YES
+Edamame,Groceries,Groceries,YES
+WasabiShumai,Food and beverage,Food and beverage,YES
+SpTuna+AvoSalad,Food and beverage,Food and beverage,YES
+"FreshScallopSA,2PC",Food and beverage,Food and beverage,YES
+DoubleDaiker,Food and beverage,Food and beverage,YES
+Spider,Food and beverage,Shopping,NO
+BANANASINGLE,Food and beverage,Groceries,NO
+CHICKENJALFREZI,Food and beverage,Food and beverage,YES
+PANEERMAKHNI,Food and beverage,Food and beverage,YES
+CHEESE&ONIONNAN,Food and beverage,Food and beverage,YES
+PILAURICE,Food and beverage,Food and beverage,YES
+KirinTap(Snall),Food and beverage,Food and beverage,YES
+RekorderligStrawoerryLime,Food and beverage,Food and beverage,YES
+(Bottle),Food and beverage,Food and beverage,YES
+Capisok(750nl),Food and beverage,Food and beverage,YES
+Garlic:Bread(Large),Food and beverage,Food and beverage,YES
+CarbonaraSP(Serve),Food and beverage,Food and beverage,YES
+CarbonaraWine(GTass),Food and beverage,Food and beverage,YES
+RisottoLaCanera(Serve),Food and beverage,Food and beverage,YES
+PizzaCapriccosa(Serve),Food and beverage,Food and beverage,YES
+SCUBADIVER(FULLDETAIL),Transportation,Shopping,NO
+21.Dry-FriedEggplant,Food and beverage,Food and beverage,YES
+5.CilantroFishRolls,Food and beverage,Food and beverage,YES
+11.Grandma'sNoodle,Food and beverage,Food and beverage,YES
+24.SzechuanBangBangShrimp,Food and beverage,Food and beverage,YES
+PinotBlanc(g),Food and beverage,Food and beverage,YES
+TsingTao,Food and beverage,Food and beverage,YES
+TsingTao,Food and beverage,Food and beverage,YES
+40c.BasilChicken,Food and beverage,Food and beverage,YES
+39c.ThreePeppersChicken,Food and beverage,Food and beverage,YES
+35f.FishinHotChiliOil,Food and beverage,Food and beverage,YES
+CustomerDesign,Food and beverage,Food and beverage,YES
+CustomerDesign,Food and beverage,Food and beverage,YES
+21.Dry-FriedEggplant,Food and beverage,Food and beverage,YES
+5.CilantroFishRolls,Food and beverage,Food and beverage,YES
+11.Grandma'sNoodle,Food and beverage,Food and beverage,YES
+24.SzechuanBangBangShrimp,Food and beverage,Food and beverage,YES
+PinotBlanc(g),Food and beverage,Food and beverage,YES
+TsingTao,Food and beverage,Food and beverage,YES
+TsingTao,Food and beverage,Food and beverage,YES
+40c.BasilChicken,Food and beverage,Food and beverage,YES
+39c.ThreePeppersChicken,Food and beverage,Food and beverage,YES
+35f.FishinHotChiliOil,Food and beverage,Food and beverage,YES
+CustomerDesign,Food and beverage,Food and beverage,YES
+>imaplada,Food and beverage,Food and beverage,YES
+CustomerDesign,Food and beverage,Food and beverage,YES
+>ihaveasmallp,Food and beverage,Food and beverage,YES
+ASTROGLIDE,"Health, Wellness and Personal Care",Food and beverage,NO
+CANDLELIGHTER,Shopping,Shopping,YES
+CANDLES,Shopping,Shopping,YES
+ROSEBOUQUET,Shopping,Shopping,YES
+TROJANMINI,"Health, Wellness and Personal Care",Groceries,NO
+TROJANCONDOMS,"Health, Wellness and Personal Care",Groceries,NO
+HANDTIEDROSES,Shopping,Shopping,YES
+FRUITBOWL,Food and beverage,Food and beverage,YES
+WINE,Food and beverage,Food and beverage,YES
+CHECKLANECANDY,Groceries,Shopping,NO
+CHECKLANEANDY,Groceries,Other,NO
+FRUITSNACKS,Groceries,Food and beverage,NO
+FRUITSNACKS,Groceries,Food and beverage,NO
+FROZENONIONS,Groceries,Groceries,YES
+MEIJERKETCHUP,Groceries,Food and beverage,NO
+ICECREAM,Food and beverage,Food and beverage,YES
+TORTILLACHP,Food and beverage,Food and beverage,YES
+DEPOSIT,Other,Other,YES
+COCACOLA,Food and beverage,Food and beverage,YES
+COCACOLA,Food and beverage,Food and beverage,YES
+PadSe-ew,Food and beverage,Food and beverage,YES
+BrownRice,Food and beverage,Food and beverage,YES
+JasmineRice,Food and beverage,Food and beverage,YES
+PakRadKang,Food and beverage,Food and beverage,YES
+12Waters,Food and beverage,Food and beverage,YES
+2LARGESODA,Food and beverage,Food and beverage,YES
+S&SCKNBRST,Food and beverage,Food and beverage,YES
+ORANGECKN,Food and beverage,Food and beverage,YES
+ORANGECKN,Food and beverage,Food and beverage,YES
+FRIEDWHITERICE,Food and beverage,Food and beverage,YES
+13-ENTREEPLATE,Food and beverage,Food and beverage,YES
+ORANGECKN,Food and beverage,Food and beverage,YES
+ORANGECKN,Food and beverage,Food and beverage,YES
+WHITERICE,Food and beverage,Food and beverage,YES
+12-ENTREEPLATE,Food and beverage,Food and beverage,YES
+CHEESERANGOONS,Food and beverage,Food and beverage,YES
+ORANGECKN,Food and beverage,Food and beverage,YES
+ORANGECKN,Food and beverage,Food and beverage,YES
+CHOWMEIN,Food and beverage,Food and beverage,YES
+13-ENTREEPLATE,Food and beverage,Food and beverage,YES
+PARTYPK18-22,Food and beverage,Transportation,NO
+CHOWMEIN,Food and beverage,Food and beverage,YES
+FRIEDRICE,Food and beverage,Food and beverage,YES
+FRIED/CMEIN,Food and beverage,Food and beverage,YES
+ORANGECKN,Food and beverage,Food and beverage,YES
+GRILLTERIYAKICKN,Food and beverage,Food and beverage,YES
+PEPPERCORNSHRIMP,Food and beverage,Food and beverage,YES
+NORLANDERBREAD,Groceries,Food and beverage,NO
+YOPLAITF/FYOGHURTS,Groceries,Groceries,YES
+BANANAPHILIPPINESD,Groceries,Food and beverage,NO
+ALRAWABILOWFATMI,Groceries,Food and beverage,NO
+ALMARAIUHTLOWFATM,Groceries,Food and beverage,NO
+ALALALIWHITEMEATT,Groceries,Food and beverage,NO
+FIGAROSTUFDGREENO,Groceries,Food and beverage,NO
+PATAKSTANDOORIPAST,Groceries,Food and beverage,NO
+FRICOEDAMCHEESE15,Groceries,Food and beverage,NO
+SMOKEDSALMONNORWAY,Food and beverage,Food and beverage,YES
+KELLOGGSCORNFLAKES,Groceries,Groceries,YES
+NATUREVALLEYS/FV/,Groceries,Groceries,YES
+NATUREVALLEYS/FOAT,Groceries,Groceries,YES
+AUSLAMBRACK,Groceries,Groceries,YES
+AUSCUBEROLLSTEAK,Groceries,Groceries,YES
+ALAINMINERALWATER,Groceries,Groceries,YES
+CUCUMBERPREPACKED,Groceries,Groceries,YES
+KIWIFRUITITALY,Groceries,Groceries,YES
+POTATOSAUDI,Groceries,Food and beverage,NO
+ONIONBROWNSPAIN,Groceries,Groceries,YES
+GINGERCHINA,Groceries,Food and beverage,NO
+MUSHROOM-FINE/SMALL,Groceries,Food and beverage,NO
+LYCHEE,Groceries,Food and beverage,NO
+LETTUCE-ICEBERG,Groceries,Groceries,YES
+CARROTLOOSEAUST,Groceries,Groceries,YES
+BROCCOLISPAIN,Groceries,Food and beverage,NO
+COURGETTESGREENESP,Groceries,Groceries,YES
+COURGETTESGREENESP,Groceries,Groceries,YES
+MUSHROOM-FINE/SMALL,Groceries,Food and beverage,NO
+GINGERCHINA,Groceries,Food and beverage,NO
+LYCHEE,Groceries,Food and beverage,NO
+LETTUCE-ICEBERG-,Groceries,Shopping,NO
+BROCCOLISPAIN,Groceries,Food and beverage,NO
+CARROTLOOSEAUST,Groceries,Groceries,YES
+ONIONBROWNSPAIN,Groceries,Groceries,YES
+POTATOSAUDI,Groceries,Food and beverage,NO
+KIWIFRUITITALY,Groceries,Groceries,YES
+NORLANDERBREAD,Groceries,Food and beverage,NO
+YOPLAITF/FYOGHURTS,Groceries,Groceries,YES
+BANANAPHILIPPINESD,Groceries,Food and beverage,NO
+ALRAWABILOWFATMI,Groceries,Food and beverage,NO
+ALMARAIUHTLOWFATM,Groceries,Food and beverage,NO
+ALALALIWHITEMEATT,Groceries,Food and beverage,NO
+FIGAROSTUFDGREENO,Groceries,Food and beverage,NO
+PATAKSTANDOORIPAST,Groceries,Food and beverage,NO
+FRICOEDAMCHEESE15,Groceries,Food and beverage,NO
+SMOKEDSALMONNORWAY,Food and beverage,Food and beverage,YES
+KELLOGGSCORNFLAKES,Groceries,Groceries,YES
+NATUREVALLEYS/FV/,Groceries,Groceries,YES
+NATUREVALLEYS/FOAT,Groceries,Groceries,YES
+AUSLAMBRACK,Groceries,Groceries,YES
+AUSCUBEROLLSTEAK,Groceries,Groceries,YES
+ALAINMINERALWATER,Groceries,Groceries,YES
+CUCUMBERPREPACKED,Groceries,Groceries,YES
+TandeerlKingPrawn,Food and beverage,Food and beverage,YES
+Chapati,Food and beverage,Food and beverage,YES
+Nan,Food and beverage,Food and beverage,YES
+LambPasanda,Food and beverage,Food and beverage,YES
+Hot,Food and beverage,Food and beverage,YES
+LambBlryanl,Food and beverage,Food and beverage,YES
+VegetableRke,Food and beverage,Food and beverage,YES
+PlntorCobraLager,Food and beverage,Food and beverage,YES
+PlntorHeinekon,Food and beverage,Food and beverage,YES
+FANTANARANJALATA,Food and beverage,Food and beverage,YES
+PANS/CORTEZA450G,Food and beverage,Groceries,NO
+ZUMONARANJA,Food and beverage,Food and beverage,YES
+ZUMONARANJA,Food and beverage,Food and beverage,YES
+FILETESATONSALSA,Food and beverage,Groceries,NO
+ALBONDIGASATON,Food and beverage,Food and beverage,YES
+PECHUGAPOLLOFILE,Food and beverage,Food and beverage,YES
+BOLSACARREFOUR,Shopping,Food and beverage,NO
+ACEITESINTETICO2T,Transportation,Food and beverage,NO
+PECHUGAPAVOS/GRA,Food and beverage,Food and beverage,YES
+RENUEVAPARACHOQUES,Transportation,Food and beverage,NO
+116ozCoffee,Food and beverage,Food and beverage,YES
+EauRoyalelL.,Food and beverage,Groceries,NO
+CalamariSteak,Food and beverage,Food and beverage,YES
+Sashiml,Food and beverage,Food and beverage,YES
+BroadbillSword,Food and beverage,Food and beverage,YES
+wahoo,Food and beverage,Food and beverage,YES
+Marlin,Food and beverage,Groceries,NO
+MahiMahiSpl,Food and beverage,Food and beverage,YES
+LagoonFish,Food and beverage,Food and beverage,YES
+ECUNLDCA#05,Transportation,Transportation,YES
+TomatoJuice,Food and beverage,Food and beverage,YES
+Guinness,Food and beverage,Food and beverage,YES
+Stella,Food and beverage,Food and beverage,YES
+BavarianApple,Food and beverage,Food and beverage,YES
+ChickenTendersandHerbFr,Food and beverage,Food and beverage,YES
+AddCheddar,Food and beverage,Food and beverage,YES
+Turkey,Food and beverage,Food and beverage,YES
+Turkey,Food and beverage,Food and beverage,YES
+AddCheddar,Food and beverage,Food and beverage,YES
+NicestPerson,Other,Shopping,NO
+BestLooking,Other,Food and beverage,NO
+BestButt,Other,Groceries,NO
+GreatSmile,Other,Shopping,NO
+REUTILIZABLE,Shopping,Food and beverage,NO
+REUTILIZABLE,Shopping,Food and beverage,NO
+REUTILIZABLE,Shopping,Food and beverage,NO
+ACE.OLIVACARBONELL,Groceries,Food and beverage,NO
+YOGURGRIEGOC/FRUT,Groceries,Food and beverage,NO
+LECHESEMIDBOTEDI,Groceries,Food and beverage,NO
+BARRAPAN6CEREALE,Groceries,Food and beverage,NO
+JAMONSERRANDIA24,Groceries,Food and beverage,NO
+SALCHICHONEXELPOZ,Groceries,Groceries,YES
+FILETEPECHUGAPOLL,Groceries,Food and beverage,NO
+PRECIOKILO,Groceries,Food and beverage,NO
+CHAMPINONBANDEJA,Groceries,Food and beverage,NO
+SALSABARBACOADIA,Groceries,Food and beverage,NO
+MANZ-ROYALGALAPES,Groceries,Shopping,NO
+PRECIOKILO,Groceries,Food and beverage,NO
+TOMATEENRAMAPESO,Groceries,Food and beverage,NO
+PRECIOKILO,Groceries,Food and beverage,NO
+AGUACATE,Groceries,Food and beverage,NO
+PRECIOKILO,Groceries,Food and beverage,NO
+TOMATEFRITOFRASCO,Groceries,Food and beverage,NO
+PLUMASGALLO500GRS,Groceries,Food and beverage,NO
+VLNEOHOOPSLOII,Shopping,Food and beverage,NO
+Battery18V3.0Ahx2,Shopping,Shopping,YES
+HardEVATravelCasex1,Shopping,Shopping,YES
+70in1MagneticDriverKitx1,Shopping,Shopping,YES
+ESPRESSOSINGLEML,Food and beverage,Food and beverage,YES
+MineralWater/L25,Groceries,Groceries,YES
+TandooriRotl55,Food and beverage,Food and beverage,YES
+ButterNaan75,Food and beverage,Food and beverage,YES
+Phulke40,Food and beverage,Food and beverage,YES
+AlooKethi210,Food and beverage,Groceries,NO
+PaneerButterM285,Food and beverage,Food and beverage,YES
+DaalTadka235,Food and beverage,Food and beverage,YES
+TOMATOBASILSOUP,Food and beverage,Food and beverage,YES
+BIOSEVPURITACOS,Food and beverage,Food and beverage,YES
+CRISPYALOOCUP,Food and beverage,Food and beverage,YES
+D4STUFFEDPANEER,Food and beverage,Food and beverage,YES
+CHILLA,Food and beverage,Food and beverage,YES
+D7HANDWAPIZZA,Food and beverage,Food and beverage,YES
+A6DALPAKWAAN,Food and beverage,Food and beverage,YES
+A8DABELIBRUSCHETTA,Food and beverage,Food and beverage,YES
+VOITURE,Transportation,Food and beverage,NO
+CARTEGRISEPRIMATA,Transportation,Groceries,NO
+BUYHONKONGDOLLAR,Financial,Food and beverage,NO
+AGUA,Food and beverage,Food and beverage,YES
+TABLAVARIADA2,Food and beverage,Food and beverage,YES
+CESTAPANYPIQUITOS,Food and beverage,Food and beverage,YES
+VIRUTASSOLOMILLO,Food and beverage,Food and beverage,YES
+HAMBURGUESALnEXPERI,Food and beverage,Food and beverage,YES
+***POCOHECHO,Food and beverage,Food and beverage,YES
+TuskerLager,Food and beverage,Food and beverage,YES
+CellarCask,Food and beverage,Food and beverage,YES
+HalfChicken,Food and beverage,Food and beverage,YES
+Blowjob,Food and beverage,Food and beverage,YES
+Cocacolalight,Food and beverage,Food and beverage,YES
+Filetdepoitrinedepou,Food and beverage,Food and beverage,YES
+Brochetted'agneau,Food and beverage,Groceries,NO
+PEPSIDIET,Groceries,Groceries,YES
+KHCFOUNDATION,"Health, Wellness and Personal Care",Shopping,NO
+AlabamaBBQChicken,Food and beverage,Food and beverage,YES
+DraftRainierLager,Food and beverage,Food and beverage,YES
+PorkChop,Food and beverage,Food and beverage,YES
+Medge,Food and beverage,Food and beverage,YES
+Pre-urderMicrosoftBackorderXbox,Entertainment,Shopping,NO
+NEWSPAPER,Entertainment,Shopping,NO
+CANNELLONI,Food and beverage,Food and beverage,YES
+DLEJUICE,Food and beverage,Food and beverage,YES
+SWT/SOURSCE,Groceries,Groceries,YES
+BISCUITS,Groceries,Food and beverage,NO
+CHOCOLATE,Groceries,Food and beverage,NO
+CHOCOLATE,Groceries,Food and beverage,NO
+ICECRE'AM,Food and beverage,Food and beverage,YES
+ORANGESAUST,Groceries,Food and beverage,NO
+BANANAS,Groceries,Groceries,YES
+POTATOCHIPS,Groceries,Groceries,YES
+SUGAR,Groceries,Groceries,YES
+HuzarenSla,Food and beverage,Food and beverage,YES
+SopBuntut,Food and beverage,Food and beverage,YES
+ZuppaSoup,Food and beverage,Food and beverage,YES
+AppleJuice,Food and beverage,Food and beverage,YES
+HotFreshOrange,Food and beverage,Food and beverage,YES
+HotTea,Food and beverage,Food and beverage,YES
+MineralWater,Groceries,Groceries,YES
+WMNSNIKEFLEX2017,Shopping,Shopping,YES
+NIKEROSHEONE,Shopping,Shopping,YES
+SamsungG935S7Edge32GHandsetPkg-gold,Shopping,Groceries,NO
+Hardware&othercharges(NetAmount),Shopping,Shopping,YES
+1DeluxeMashPKg,Food and beverage,Food and beverage,YES
+Shave,"Health, Wellness and Personal Care","Health, Wellness and Personal Care",YES
+SMOOTHINGUPTOSH,"Health, Wellness and Personal Care",Shopping,NO
+GentsStyling,"Health, Wellness and Personal Care",Groceries,NO
+RED-TOMATOGASPACHO,Food and beverage,Food and beverage,YES
+CRVENI-SLADOLEDODūUMSKOGVOÃA,Food and beverage,Groceries,NO
+RED-FORESTFRUITICECREAN,Food and beverage,Groceries,NO
+PLAVI-TERINAODHOBOTNICE,Food and beverage,Food and beverage,YES
+BLUEOCTOPUSTERRINE,Food and beverage,Food and beverage,YES
+BLUE-SEABREAMORSEABASS,Food and beverage,Food and beverage,YES
+PLAVI-MOJITOSORBET,Food and beverage,Food and beverage,YES
+BLUE-MOJITOSORBET,Food and beverage,Food and beverage,YES
+CRVENI-OBRAZI,Food and beverage,Food and beverage,YES
+RED-BEEFCHEEKS,Food and beverage,Food and beverage,YES
+Cappuccino,Food and beverage,Food and beverage,YES
+Cola,Food and beverage,Food and beverage,YES
+SourcBlauw,Food and beverage,Food and beverage,YES
+Norwegian,Food and beverage,Food and beverage,YES
+English,Food and beverage,Food and beverage,YES
+CelebrityBurger,Food and beverage,Food and beverage,YES
+CelebrityBurger,Food and beverage,Food and beverage,YES
+CelebrityBurger,Food and beverage,Food and beverage,YES
+Americanburger,Food and beverage,Food and beverage,YES
+OPENMISC.,Food and beverage,Food and beverage,YES
+VANILLATWIST,Food and beverage,Food and beverage,YES
+FLAVORSCROISANT,Food and beverage,Food and beverage,YES
+SOFTDRINKS,Food and beverage,Food and beverage,YES
+ItalianSodas,Food and beverage,Food and beverage,YES
+SECONDICHEFSELECTION#*,Food and beverage,Food and beverage,YES
+GNOCCHIDIPATATE*,Food and beverage,Food and beverage,YES
+DRB/SPEEDPASS,Transportation,Transportation,YES
+"76490MandarinsH/M,700g",Groceries,Shopping,NO
+3769MayonnaiseSqueeZe,Groceries,Food and beverage,NO
+43333DipSalsa300g,Groceries,Groceries,YES
+9477NutsRawOSNVar,Groceries,Food and beverage,NO
+76365GrapesThompson1Kg,Groceries,Groceries,YES
+"76113Bananas,Caven,750g",Groceries,Groceries,YES
+76016PinkLadyApplesperkg,Groceries,Groceries,YES
+41207RiceCrackers200g,Groceries,Groceries,YES
+1390FrozSteamVeg450g,Groceries,Groceries,YES
+36884Ham4x100g,Groceries,Groceries,YES
+5336FznMixedBerries500g,Groceries,Groceries,YES
+4376PremBakedBeansTom425g,Groceries,Groceries,YES
+42335BeetrootSliced450g,Groceries,Groceries,YES
+37427TortillaWrapsWholemeal,Groceries,Shopping,NO
+35250CkrBrownRice100g,Groceries,Groceries,YES
+46199BabySoinach120g,Groceries,Groceries,YES
+Kingfisher,Food and beverage,Food and beverage,YES
+PullaoRice,Food and beverage,Food and beverage,YES
+GarlicNaan,Food and beverage,Food and beverage,YES
+YellowDal,Food and beverage,Groceries,NO
+ChickenTikka,Food and beverage,Food and beverage,YES
+Chickentikka,Food and beverage,Food and beverage,YES
+YellowDal,Food and beverage,Groceries,NO
+GarlicNaan,Food and beverage,Food and beverage,YES
+PullaoRice,Food and beverage,Food and beverage,YES
+kingfisher,Food and beverage,Food and beverage,YES
+Bowofchili,Food and beverage,Food and beverage,YES
+TheBuffaloChoiceofSize:(313.00,Food and beverage,Food and beverage,YES
+StickyIckyChoiceofSize:(313.00,Food and beverage,Food and beverage,YES
+Salad:(Coleslaw)Add-Ons:,Food and beverage,Food and beverage,YES
+SmokedBurgerChoiceofSide26.00,Food and beverage,Food and beverage,YES
+ENSALADAESPECIALLA,Food and beverage,Food and beverage,YES
+SOLANA,Food and beverage,Food and beverage,YES
+CROQUETASDEMARISCO,Food and beverage,Food and beverage,YES
+PARRILLADADEPESCADO,Food and beverage,Food and beverage,YES
+RACIONDEPAN,Food and beverage,Food and beverage,YES
+AGUALITRO,Food and beverage,Food and beverage,YES
+PAZODOMARBOTELLA,Food and beverage,Food and beverage,YES
+Candy$.10[21113],Groceries,Groceries,YES
+ZAPPSCAJUNC2Z,Groceries,Food and beverage,NO
+ZAPPSREGULAR2Z,Groceries,Groceries,YES
+CVSALOESANITIZER2Z,"Health, Wellness and Personal Care",Food and beverage,NO
+CVSTRVLTBCRSTTP1CT,Other,Food and beverage,NO
+JJBBYPWDTS1.5Z,"Health, Wellness and Personal Care",Other,NO
+LISTTOTALCARE3.2Z,"Health, Wellness and Personal Care",Groceries,NO
+OPTI-FREEPM2Z2Z,"Health, Wellness and Personal Care",Transportation,NO
+PMPRSNSTVPOUCH18CT,Shopping,Groceries,NO
+SECOUTLASTISCLN.5Z,"Health, Wellness and Personal Care",Food and beverage,NO
+CONAIRLFT&TSECMBEACH,Shopping,Groceries,NO
+M&MPRETZEL,Groceries,Groceries,YES
+M&MPRETZEL,Groceries,Groceries,YES
+HNDELNGGRN280Z,Food and beverage,Groceries,NO
+CELSIUSGRNP48Z,Food and beverage,Groceries,NO
+BIOTRUEMPSL2Z,Shopping,Groceries,NO
+CRYSTALBUTTE16Z,Groceries,Groceries,YES
+MAMACPFUSIL16Z,Groceries,Groceries,YES
+TRDNTLYERST14CT,Groceries,Groceries,YES
+FGSPIDERMANSG,Shopping,Groceries,NO
+PAELLADEMARISCOYPESCA,Food and beverage,Food and beverage,YES
+ANCHDASENACEITECONPIM,Food and beverage,Food and beverage,YES
+ALMEJASMARINERA,Food and beverage,Food and beverage,YES
+RACIONDEPAN,Food and beverage,Food and beverage,YES
+AGUALITRO,Food and beverage,Food and beverage,YES
+CACERES,Food and beverage,Food and beverage,YES
+CESTINOPAME,Food and beverage,Food and beverage,YES
+OSTRICHE,Food and beverage,Groceries,NO
+SAUTECOZZEVONG,Food and beverage,Food and beverage,YES
+PESCEDELGIORNO,Food and beverage,Food and beverage,YES
+MISTOVERDURE,Food and beverage,Food and beverage,YES
++DESSERT,Food and beverage,Food and beverage,YES
+ACQUANAT,Food and beverage,Food and beverage,YES
+1/2BRUNELLOMAR,Food and beverage,Food and beverage,YES
+COCALIGHT,Food and beverage,Food and beverage,YES
+KRIK,Food and beverage,Groceries,NO
+LEFFEBLONDE,Food and beverage,Food and beverage,YES
+QUATRESTAGIONI,Food and beverage,Food and beverage,YES
+CAPRICCIOSA,Food and beverage,Food and beverage,YES
+(110)F.ToastPeanutButter,Food and beverage,Food and beverage,YES
+(545)ChickenFlosFriedRi,Food and beverage,Food and beverage,YES
+(043)PorkChopBkRice,Food and beverage,Food and beverage,YES
+"(503)SpyP,DicesSoupNdl",Food and beverage,Groceries,NO
+(074)WantonSoupNoodle,Food and beverage,Food and beverage,YES
+(705)Kopi,Food and beverage,Food and beverage,YES
+*OPTUSALCATELPIXI34.5INCH4G,Shopping,Shopping,YES
+VegMed,Food and beverage,Groceries,NO
+DietCoke,Food and beverage,Food and beverage,YES
+ColaXLXXLeine,Food and beverage,Food and beverage,YES
+BigMacXLE,Food and beverage,Food and beverage,YES
+Ketsup,Food and beverage,Food and beverage,YES
+SpicyTunaRock,Food and beverage,Food and beverage,YES
+Rainbowroll,Food and beverage,Food and beverage,YES
+SpiderRoll,Food and beverage,Food and beverage,YES
+PadThai..,Food and beverage,Food and beverage,YES
+beef,Food and beverage,Food and beverage,YES
+RegularSoda,Food and beverage,Food and beverage,YES
+Mustard,Groceries,Groceries,YES
+Bacon,Food and beverage,Food and beverage,YES
+BaconCheeseburger,Food and beverage,Food and beverage,YES
+STEAMEDYELLOWCHICKEN-HALF_H,Food and beverage,Food and beverage,YES
+COPERTO,Food and beverage,Food and beverage,YES
+BIRRAP,Food and beverage,Food and beverage,YES
+COTTODIMONTAG,Food and beverage,Food and beverage,YES
+SENZAFORMAGGI,Food and beverage,Food and beverage,YES
+OLIVE,Food and beverage,Groceries,NO
+MILANESECONPA,Food and beverage,Food and beverage,YES
+CRESPELLESPINA,Food and beverage,Food and beverage,YES
+CAFFELUNGO,Food and beverage,Food and beverage,YES
+SmCoke,Food and beverage,Food and beverage,YES
+FF,Food and beverage,Food and beverage,YES
+Db[Db],Food and beverage,Other,NO
+ChickenAlfredo,Food and beverage,Food and beverage,YES
+EXHAM,Food and beverage,Transportation,NO
+AlfredoDeluxe,Food and beverage,Food and beverage,YES
+ALFornoOption,Food and beverage,Food and beverage,YES
+CocktailJuice,Food and beverage,Food and beverage,YES
+KOLA+LEMONADE,Food and beverage,Food and beverage,YES
+IcedTea,Food and beverage,Food and beverage,YES
+DietCoke,Food and beverage,Food and beverage,YES
+McCoysBLTSalad,Food and beverage,Food and beverage,YES
+Cuban,Food and beverage,Food and beverage,YES
+PllvrHdSXLWH,Shopping,Shopping,YES
+MoyenFrite,Food and beverage,Food and beverage,YES
+ScePommeFrite.,Food and beverage,Food and beverage,YES
+ExecutiveWash,Transportation,Transportation,YES
+CarsandSmallTrucks,Transportation,Food and beverage,NO
+BasicDress,Transportation,Food and beverage,NO
+HandWash&Wax,Transportation,"Health, Wellness and Personal Care",NO
+OrangeChicken,Food and beverage,Food and beverage,YES
+MalaysianNoodle,Food and beverage,Food and beverage,YES
+$GarlicShrimpP,Food and beverage,Food and beverage,YES
+FriedRice,Food and beverage,Food and beverage,YES
+CantRoastedDuck,Food and beverage,Shopping,NO
+Corona,Food and beverage,Food and beverage,YES
+S&PCalamari,Food and beverage,Food and beverage,YES
+Porkp,Food and beverage,Food and beverage,YES
+PotstkrPanFrd,Food and beverage,Food and beverage,YES
+RainbowRoll,Food and beverage,Food and beverage,YES
+NevadaRoll,Food and beverage,Food and beverage,YES
+EUKANUBASMBREEDADULT16LB,Groceries,Groceries,YES
+BCEHFHOMEA/V,Shopping,Food and beverage,NO
+NESTCAM,Shopping,Groceries,NO
+CHB,Other,Food and beverage,NO
+>Animal,Food and beverage,Food and beverage,YES
+FF,Food and beverage,Food and beverage,YES
+CocaColaReg,Food and beverage,Food and beverage,YES
+ThaiChicken,Food and beverage,Food and beverage,YES
+FilterCoffee,Food and beverage,Food and beverage,YES
+WestBBQDbl/FF,Food and beverage,Food and beverage,YES
+MENUTOUTCOMPRIS,Food and beverage,Food and beverage,YES
+MENUSPECIAL,Food and beverage,Food and beverage,YES
+DIVERS20%,Food and beverage,Shopping,NO
+ScottishAle20oz,Food and beverage,Food and beverage,YES
+ScottishAle16oz,Food and beverage,Food and beverage,YES
+FriedOkrasn,Food and beverage,Food and beverage,YES
+Fishtacos,Food and beverage,Food and beverage,YES
+Calabcitassn,Food and beverage,Food and beverage,YES
+TwoPcCknandNattles,Food and beverage,Food and beverage,YES
+SubBreast,Food and beverage,Food and beverage,YES
+MISC.,Other,Food and beverage,NO
+STUFF,Other,Food and beverage,NO
+704SEAFOOD,Food and beverage,Food and beverage,YES
+AGLIO-OLIO,Food and beverage,Food and beverage,YES
+704SEAFOOD,Food and beverage,Food and beverage,YES
+AGLIO-OLIO,Food and beverage,Food and beverage,YES
+1005FLATWHITE-R,Food and beverage,Shopping,NO
+HOT,Food and beverage,Food and beverage,YES
+1009F/LATTE,Food and beverage,Food and beverage,YES
+VANILLA-R,Food and beverage,Food and beverage,YES
+HOT,Food and beverage,Food and beverage,YES
+B07BANGERSN,Food and beverage,Shopping,NO
+MASH,Food and beverage,Food and beverage,YES
+701PORK,Food and beverage,Food and beverage,YES
+MEATBALLPASTA,Food and beverage,Food and beverage,YES
+804BOWWOW,Food and beverage,Food and beverage,YES
+ULTIMATEPORK,Food and beverage,Food and beverage,YES
+BURGER,Food and beverage,Food and beverage,YES
+8OZCHIC,Food and beverage,Food and beverage,YES
+PARMIGIANAA-LA,Food and beverage,Food and beverage,YES
+BOWWOW,Food and beverage,Shopping,NO
+FFCBSAMPCOH,Food and beverage,Food and beverage,YES
+COFFEE,Food and beverage,Food and beverage,YES
+WATER,Food and beverage,Food and beverage,YES
+RBEEFSANDPLT,Food and beverage,Food and beverage,YES
+FRIES,Food and beverage,Food and beverage,YES
+COFFEE,Food and beverage,Food and beverage,YES
+WATER,Food and beverage,Food and beverage,YES
+20OZGATORFRIPNCH,Food and beverage,Food and beverage,YES
+SPLASH-30YEARNDWN,Food and beverage,Food and beverage,YES
+20OZPOWERORMG,Food and beverage,Food and beverage,YES
+CFMLKQT,Other,Other,YES
+PFSOFTSANTACRUZ8.,Food and beverage,Food and beverage,YES
+"GyrosPita,Fries",Food and beverage,Food and beverage,YES
+LargeSoftDrink,Food and beverage,Food and beverage,YES
+GreekCookies3pcs,Food and beverage,Food and beverage,YES
+VORTEX98,Transportation,Shopping,NO
+OntbijtNewYork,Food and beverage,Food and beverage,YES
+1Koffie03Ltr,Food and beverage,Food and beverage,YES
+OntbijtNewYork,Food and beverage,Food and beverage,YES
+1Vittel0.5,Food and beverage,Food and beverage,YES
+Koffie03Ltr,Food and beverage,Groceries,NO
+SFTDRNK,Food and beverage,Other,NO
+CHICKEN&2VEG,Food and beverage,Food and beverage,YES
+CHICKEN&2VEG,Food and beverage,Food and beverage,YES
+BTLDRNK,Food and beverage,Food and beverage,YES
+BTLDRNK,Food and beverage,Food and beverage,YES
+DESSERT,Food and beverage,Food and beverage,YES
+THIGH,Food and beverage,Shopping,NO
+SFTDRNK,Food and beverage,Other,NO
+WATER,Food and beverage,Food and beverage,YES
+PINTHarp,Food and beverage,Food and beverage,YES
+GLASSJTRiesling,Food and beverage,Food and beverage,YES
+ChickenLouie,Food and beverage,Food and beverage,YES
+L.BatteredFish,Food and beverage,Food and beverage,YES
+&CHICKENOFTHESEA,Groceries,Food and beverage,NO
+&STARKISTCHUNKWATW,Groceries,Shopping,NO
+&STARKISTCHUNKWATW,Groceries,Shopping,NO
+&STARKISTCHUNKWATW,Groceries,Shopping,NO
+&REUSABLEPLASTICB,Shopping,Shopping,YES
+&AVOCADOHASSMEDIU,Groceries,Groceries,YES
+SUPERWASH,Transportation,Transportation,YES
+SPMODERN:WCLASSICSHORT,Shopping,Shopping,YES
+CALAMARIW/MOJO,Food and beverage,Food and beverage,YES
+ARTICHOKES,Food and beverage,Food and beverage,YES
+PORKCHOP@18.00,Food and beverage,Food and beverage,YES
+VFGIESAND,Food and beverage,Groceries,NO
+NEWYORKSTRIP,Food and beverage,Food and beverage,YES
+CannoloVenere,Food and beverage,Shopping,NO
+HamburgerBlue-cheddar,Food and beverage,Food and beverage,YES
+Coperti,Food and beverage,Food and beverage,YES
+20-MANGOCHICKEN,Food and beverage,Food and beverage,YES
+25-PALAKCHICKEN,Food and beverage,Food and beverage,YES
+61-GARLICNAN,Food and beverage,Food and beverage,YES
+66-PUNJABIRAITA,Food and beverage,Food and beverage,YES
+0.51AASSBEER,Food and beverage,Food and beverage,YES
+249,Other,Other,YES
+219,Other,Other,YES
+55,Other,Other,YES
+39,Other,Other,YES
+99,Other,Other,YES
+SENSODYNEREPA+PROW,"Health, Wellness and Personal Care",Shopping,NO
+COCACOLAZERO33CL,Food and beverage,Food and beverage,YES
+COCACOLALIGHT33CL,Food and beverage,Food and beverage,YES
+SUNNY,Food and beverage,Food and beverage,YES
+PENNEGAMBASTOMATEBASILI,Food and beverage,Food and beverage,YES
+PIZZETTALEGUMESGRILLES,Food and beverage,Food and beverage,YES
+COCAPRESSION,Food and beverage,Food and beverage,YES
+Coke,Food and beverage,Food and beverage,YES
+DryGinger,Food and beverage,"Health, Wellness and Personal Care",NO
+MargPrimaR,Food and beverage,Food and beverage,YES
+BeetsGorgonzola,Food and beverage,Groceries,NO
+RosemaryFBread,Food and beverage,Food and beverage,YES
+BruscItalia,Food and beverage,Food and beverage,YES
+Dinnerfor2NT,Food and beverage,Food and beverage,YES
+CANDY,Groceries,Groceries,YES
+SDDA,Other,Groceries,NO
+Cinnamon&Sugar,Food and beverage,Groceries,NO
+CocoVanil,Food and beverage,Food and beverage,YES
+Avalanche,Food and beverage,Shopping,NO
+"Scallops,Lunch",Food and beverage,Food and beverage,YES
+EntranceFee-Normalx2,Other,Transportation,NO
+LowenbrauOriginal,Food and beverage,Food and beverage,YES
+Weissbierdunkel,Food and beverage,Food and beverage,YES
+Hefe-Welssbier,Food and beverage,Groceries,NO
+"Saft0,25",Food and beverage,Shopping,NO
+GrossesWasser,Food and beverage,Food and beverage,YES
+VegetarischeVaria,Food and beverage,Food and beverage,YES
+Gyros,Food and beverage,Food and beverage,YES
+BabyKalamariGefu,Food and beverage,Food and beverage,YES
+GyrosFolie,Food and beverage,Food and beverage,YES
+SchafskaseOfen,Food and beverage,Food and beverage,YES
+BiftekiMetaxa,Food and beverage,Shopping,NO
+SchweinefiletMeta,Food and beverage,Food and beverage,YES
+Stifado,Food and beverage,Food and beverage,YES
+Tee,Food and beverage,Shopping,NO
+MAINCOURSE,Food and beverage,Food and beverage,YES
+TEA,Food and beverage,Food and beverage,YES
+BALLYGOWAN,Food and beverage,Food and beverage,YES
+Carbonara,Food and beverage,Food and beverage,YES
+WarmWater,Food and beverage,Food and beverage,YES
+BananaDosa,Food and beverage,Food and beverage,YES
+Buns,Food and beverage,Groceries,NO
+ChapatiThali,Food and beverage,Food and beverage,YES
+MineralWater1Ltr,Groceries,Groceries,YES
+Sheera,Food and beverage,Food and beverage,YES
+BlackTea12OzCF,Food and beverage,Food and beverage,YES
+SMSPF,Food and beverage,Food and beverage,YES
+SLAW,Food and beverage,Food and beverage,YES
+BLACKBEAN,Food and beverage,Groceries,NO
+PintPale,Food and beverage,Food and beverage,YES
+PintTwoHearts,Food and beverage,Food and beverage,YES
+YawkTofu,Food and beverage,Food and beverage,YES
+C1CI,Food and beverage,Other,NO
+LPNB-SMSASQUATCH,Shopping,Groceries,NO
+STM-SMBENTOBALL,Shopping,Shopping,YES
+PDA-DEERGIANTANT,Shopping,Food and beverage,NO
+WLN-DOG2#COREAD,Shopping,Groceries,NO
+MER-CAT7#HLTHYW,Groceries,Shopping,NO
+DONATION-THANKYOU,Other,Shopping,NO
++WhiteCheddarCheese,Food and beverage,Groceries,NO
+NoSwissCheese,Food and beverage,Food and beverage,YES
+NoRedOnion,Food and beverage,Food and beverage,YES
+NoTomato,Food and beverage,Food and beverage,YES
++Mayo,Food and beverage,Food and beverage,YES
+WholeGrainMiche,Groceries,Groceries,YES
+NoRyeMiche,Food and beverage,Food and beverage,YES
+SmkHam&SwissSdw,Food and beverage,Food and beverage,YES
+FrenchBaguette,Food and beverage,Food and beverage,YES
+BwlCrmTomatoSoup,Food and beverage,Shopping,NO
+Chips,Food and beverage,Food and beverage,YES
+MdWater,Food and beverage,Food and beverage,YES
++CheddarCheese,Food and beverage,Groceries,NO
+HeatOnPaniniPress,Food and beverage,Food and beverage,YES
+TunaSaladSandwich,Food and beverage,Food and beverage,YES
+Chips,Food and beverage,Food and beverage,YES
+MdWater,Food and beverage,Food and beverage,YES
++Avocado,Food and beverage,Groceries,NO
+BaconTkyBravoSdw,Food and beverage,Food and beverage,YES
+TAVERNDOUBLEBURGER,Food and beverage,Food and beverage,YES
+APPLEHARVESTCHXSAL,Food and beverage,Groceries,NO
+ALLERGYALERT,"Health, Wellness and Personal Care",Groceries,NO
+GLUTENFREEBUN,Food and beverage,Groceries,NO
+SUBMODS,Food and beverage,Food and beverage,YES
++AVO,Food and beverage,Food and beverage,YES
+BACONCHZBG,Food and beverage,Food and beverage,YES
+ROYALBG,Food and beverage,Food and beverage,YES
+ICEDTEA,Food and beverage,Food and beverage,YES
+LEMONADE,Food and beverage,Food and beverage,YES
+AlaRoll,Food and beverage,Food and beverage,YES
+SalSashimi1/2,Food and beverage,Food and beverage,YES
+ChknTeriRoll,Food and beverage,Food and beverage,YES
+ChopRoll,Food and beverage,Food and beverage,YES
+TunaRoll,Food and beverage,Food and beverage,YES
+CaliRoll,Food and beverage,Food and beverage,YES
+AlaRoll,Food and beverage,Food and beverage,YES
+ATHENO'SHUMMUSTHRE,Groceries,Food and beverage,NO
+SCOTTISHSALMONFIL,Food and beverage,Shopping,NO
+DELSEASMOKEDSALM,Food and beverage,Food and beverage,YES
+AUSTWAGYUBEEFROAS,Food and beverage,Groceries,NO
+PASSIONP.ROASTEDB,Food and beverage,Food and beverage,YES
+ENERGYBREAD,Groceries,Groceries,YES
+FRUTIABANANAPHILIP,Groceries,Shopping,NO
+ALARZARABICBREAD,Groceries,Food and beverage,NO
+BLUEBERRYUSA170GM,Groceries,Food and beverage,NO
+HOLLANDPLUMTOMATO,Groceries,Groceries,YES
+LAYSCHIPSSALT&VINE,Groceries,Food and beverage,NO
+LAYSCHIPSSALT&VINE,Groceries,Food and beverage,NO
+FRESHHERBSPARSLEY,Groceries,Groceries,YES
+ALMARAIMILK1%5,Groceries,Groceries,YES
+Aperol,Food and beverage,Groceries,NO
+BombaySapphire,Food and beverage,Food and beverage,YES
+ClassicNachos,Food and beverage,Food and beverage,YES
+AllAnericanCheeseburger,Food and beverage,Food and beverage,YES
+GreenBeans,Food and beverage,Groceries,NO
+glutfreebun,Food and beverage,Groceries,NO
+AllAmericanCheeseburger,Food and beverage,Food and beverage,YES
+FrenchFries,Food and beverage,Food and beverage,YES
+BACON,Food and beverage,Food and beverage,YES
+FRIES,Food and beverage,Food and beverage,YES
+HotTea,Food and beverage,Food and beverage,YES
+(Set)AglioPrwn,Food and beverage,Food and beverage,YES
+(Set)Cappuccino,Food and beverage,Food and beverage,YES
+(Set)IcedTea,Food and beverage,Food and beverage,YES
+LAMBSHANK,Food and beverage,Food and beverage,YES
+oreocheesecake,Food and beverage,Food and beverage,YES
+PannaCota,Food and beverage,Food and beverage,YES
+SALMON,Food and beverage,Food and beverage,YES
+GoldWash,Transportation,Transportation,YES
+SlipStreamWax,Transportation,"Health, Wellness and Personal Care",NO
+OversizeCharge,Transportation,Food and beverage,NO
+NewHats,Shopping,Food and beverage,NO
+LotsofCoffee,Food and beverage,Food and beverage,YES
+BTLsWater,Food and beverage,Food and beverage,YES
+LargePillow,Shopping,Food and beverage,NO
+VideoGames/DVDs,Entertainment,Entertainment,YES
+SOUP,Food and beverage,Food and beverage,YES
+Lasagne(V),Food and beverage,Food and beverage,YES
+MISCFOOD,Food and beverage,Food and beverage,YES
+CHIPS/ONIONRINGS1.75,Food and beverage,Food and beverage,YES
+SeafoodStew,Food and beverage,Food and beverage,YES
+GrillBabyCalamari,Food and beverage,Food and beverage,YES
+Prawnsticks,Food and beverage,Food and beverage,YES
+5RosesTea,Food and beverage,Food and beverage,YES
+OpenDrink,Food and beverage,Food and beverage,YES
+PanyAperitivo,Food and beverage,Food and beverage,YES
+Espacialbotella,Food and beverage,Food and beverage,YES
+EnsaladillaRusaC1,Food and beverage,Food and beverage,YES
+SolomilloParrilla,Food and beverage,Food and beverage,YES
+c.AlPunto,Food and beverage,Food and beverage,YES
+ChiptronParrilaLu,Food and beverage,Groceries,NO
+TorrijaalAnls,Food and beverage,Food and beverage,YES
+DescafeinadoCortad,Food and beverage,Food and beverage,YES
+SolanMineral1000M,Food and beverage,Groceries,NO
+ALLINSONFLOUR,Groceries,Groceries,YES
+KRAFTPHILADELPHIA,Groceries,Groceries,YES
+M'HADDOCKPORTIONS,Groceries,Groceries,YES
+ORGANICCHOCOLATE,Groceries,Food and beverage,NO
+WHITEKIDNEYBEANS,Groceries,Groceries,YES
+PICKLEDEGGS,Groceries,Groceries,YES
+NIVEASHOWER,"Health, Wellness and Personal Care","Health, Wellness and Personal Care",YES
+CAULDRONTOFU,Groceries,Food and beverage,NO
+PURAVEGETABLEOIL,Groceries,Shopping,NO
+CAREX,Shopping,Other,NO
+BOILINTHEBAGRICE,Groceries,Food and beverage,NO
+DENTEKFLOSSERS,"Health, Wellness and Personal Care",Food and beverage,NO
+KORBONDWHITETHREAD,Shopping,Food and beverage,NO
+NIVEAHANDCREAM,"Health, Wellness and Personal Care",Food and beverage,NO
+M'F/HCUTLERYSET,Shopping,Shopping,YES
+M'ORGANICMILK,Groceries,Groceries,YES
+ALKASELTZER,"Health, Wellness and Personal Care",Groceries,NO
+M'TISSUES,"Health, Wellness and Personal Care",Groceries,NO
+JOHNSONSBABYPOWDER,"Health, Wellness and Personal Care",Groceries,NO
+NIVEAFORMEN,"Health, Wellness and Personal Care",Food and beverage,NO
+SIMPLESOAP,"Health, Wellness and Personal Care",Food and beverage,NO
+LONGLEYFARMYOGURT,Food and beverage,Shopping,NO
+LILLETSCOMPACT,"Health, Wellness and Personal Care",Food and beverage,NO
+GALBANIMOZZARELLA,Shopping,Food and beverage,NO
+M'VALUECLOTHS,Shopping,Shopping,YES
+M'CREMEFRAICHE,Food and beverage,Food and beverage,YES
+M'30PAPERDOYLEYS,Food and beverage,Shopping,NO
+*TablewareOffer,Food and beverage,Shopping,NO
+M'SWINGBINLINERS,Shopping,Shopping,YES
+SENSODYNEPASTE,"Health, Wellness and Personal Care",Food and beverage,NO
+SEASALT,Groceries,Food and beverage,NO
+M'POCKETTISSUES,"Health, Wellness and Personal Care",Shopping,NO
+M'MOZZARELLABLOCK,Groceries,Food and beverage,NO
+AUSSIESHAMOO,"Health, Wellness and Personal Care",Food and beverage,NO
+M'GRANULATEDSUGAR,Groceries,Groceries,YES
+GLOWHITE,"Health, Wellness and Personal Care",Shopping,NO
+M'VALUET/BRUSHES,"Health, Wellness and Personal Care",Shopping,NO
+WRIGLEYSGUM,Groceries,Groceries,YES
+COMFORTNATURALS,Shopping,"Health, Wellness and Personal Care",NO
+M'COTTONWOOLPADS,"Health, Wellness and Personal Care","Health, Wellness and Personal Care",YES
+M'PLASTICPLATES,Shopping,Shopping,YES
+MINTIMPERIALS,Groceries,Groceries,YES
+POLYESTERELASTIC,Shopping,"Health, Wellness and Personal Care",NO
+M'SILVERSKINONIONS,Groceries,Groceries,YES
+NIVEASHOWER,"Health, Wellness and Personal Care","Health, Wellness and Personal Care",YES
+M'FACECLOTHS,Shopping,Shopping,YES
+KORBONDHOOK&LOOP,Shopping,Food and beverage,NO
+M'COTTONWOOLBUDS,"Health, Wellness and Personal Care","Health, Wellness and Personal Care",YES
+SAVLONCREAM,"Health, Wellness and Personal Care",Shopping,NO
+ANDREX,"Health, Wellness and Personal Care",Transportation,NO
+SHREDDIES,Groceries,Groceries,YES
+L3SPICYChickLM,Food and beverage,Food and beverage,YES
+mantisprawnGoreng[1pc],Food and beverage,Food and beverage,YES
+KetamMasakCurryPowder,Food and beverage,Food and beverage,YES
+Ketambutter,Food and beverage,Groceries,NO
+SotongTelurMasin(small),Food and beverage,Food and beverage,YES
+NasiPutih,Food and beverage,Food and beverage,YES
+NUTWALNUTPIECESPOINDEXTER,Groceries,Food and beverage,NO
+OLIVESPITTEDKALINXVDO,Groceries,Food and beverage,NO
+A-APPLEEACHPINKLADY.,Groceries,Groceries,YES
+BALLASTPOINTBREWINGGRAPEFRU,Food and beverage,Shopping,NO
+BALLASTPOINTBREWINGSCULPIN,Food and beverage,Shopping,NO
+CHOCDARKCOVEREDGRAHAMWSEA,Food and beverage,Groceries,NO
+A-PEACHESYELLOW2LBEASTERN,Groceries,Groceries,YES
+BANANAS,Groceries,Groceries,YES
+PIZZAPARLANNOW/SAUSAGE,Food and beverage,Food and beverage,YES
+FREEZEDRIEDMANGO,Groceries,Food and beverage,NO
+DRIEDBABYSWEETPINEAPPLE,Groceries,Food and beverage,NO
+WHOLEWHEATFUSILLIORGA,Groceries,Groceries,YES
+VOCADOSEACHHASS40CT.,Groceries,Groceries,YES
+OOPEEPIESCHOCOLATE,Groceries,Food and beverage,NO
+HOTSMOKEDWILDKING.,Groceries,Food and beverage,NO
+DUMPLINGCHICKENSOUP,Food and beverage,Groceries,NO
+APTZRSHUMAIPORK,Food and beverage,Food and beverage,YES
+SVHYDRANGEA3STEMS,Shopping,Shopping,YES
+ORGANICRNDYELLOWTORT.CHIPS,Groceries,Food and beverage,NO
+R-SALADSPINACHBABY6OZ,Groceries,Food and beverage,NO
+ORGANICSUGAR,Groceries,Groceries,YES
+BEANSORGANICGARBANZO,Groceries,Groceries,YES
+CHOCCHUNKSSEMISWEET10OZ,Groceries,Groceries,YES
+SPAGHETTITOMATOSAUCEORGANIC,Groceries,Groceries,YES
+MEATPANCETTACUBEDCITTERIO.,Groceries,Food and beverage,NO
+BANANAS,Groceries,Groceries,YES
+A-POTATOEACHRUSSET,Groceries,Groceries,YES
+R-CARROTSWHOLEORG1LB,Groceries,Groceries,YES
+A-AVOCADOSEACHHASS40CT.,Groceries,Groceries,YES
+A-CUCUMBERSPERSIAN14OZ,Groceries,Groceries,YES
+TRADITIONALREFRIEDBEANS,Groceries,Food and beverage,NO
+ORGANICRNDYELLOWTORT.CHIPS,Groceries,Food and beverage,NO
+R-SALADSPINACHBABY6OZ,Groceries,Food and beverage,NO
+ORGANICSUGAR,Groceries,Groceries,YES
+BEANSORGANICGARBANZO,Groceries,Groceries,YES
+CHOCCHUNKSSEMISWEET10OZ,Groceries,Groceries,YES
+SPAGHETTITOMATOSAUCEORGANIC,Groceries,Groceries,YES
+MEATPANCETTACUBEDCITTERIO.,Groceries,Food and beverage,NO
+BANANAS,Groceries,Groceries,YES
+A-POTATOEACHRUSSET,Groceries,Groceries,YES
+R-CARROTSWHOLEORG1LB,Groceries,Groceries,YES
+A-AVOCADOSEACHHASS40CT.,Groceries,Groceries,YES
+A-CUCUMBERSPERSIAN14OZ,Groceries,Groceries,YES
+TRADITIONALREFRIEDBEANS,Groceries,Food and beverage,NO
+CONINSTHTCRLIRN3/4IN,Shopping,Shopping,YES
+SKINTIMATESHVSTRAWTG7Z,"Health, Wellness and Personal Care","Health, Wellness and Personal Care",YES
+TOTALADVNCDWHTPST5.8Z,"Health, Wellness and Personal Care",Groceries,NO
+SKINTIMATESHVSTRAWTG7Z,"Health, Wellness and Personal Care","Health, Wellness and Personal Care",YES
+$5OFF$25NONRXPURCHAS,Other,Shopping,NO
+$10OFFANYPURCHASE,Other,Transportation,NO
+HERCHANDISE,Shopping,Food and beverage,NO
+MERCHANDISE,Shopping,Shopping,YES
+BLINKTEARS10MLGEL,"Health, Wellness and Personal Care",Shopping,NO
+3.EGGROLL,Food and beverage,Food and beverage,YES
+5.TEMPURA,Food and beverage,Food and beverage,YES
+37.BEEFEGGPLANT,Food and beverage,Food and beverage,YES
+6.SA-TAY,Food and beverage,Food and beverage,YES
+SLICEDCHIX,Food and beverage,Food and beverage,YES
+40.THAISALAD,Food and beverage,Food and beverage,YES
+102.PADTHAI,Food and beverage,Food and beverage,YES
+SLICEDPORK,Food and beverage,Food and beverage,YES
+SPECIAL,Other,Other,YES
+129.YELLOWCURRY,Food and beverage,Food and beverage,YES
+SLICEDCHIX,Food and beverage,Food and beverage,YES
+SOFTSHELLCRAB,Food and beverage,Food and beverage,YES
+DRUNKENNOODLE,Food and beverage,Food and beverage,YES
+SPECIAL,Other,Other,YES
+JOKIGENREDLABLE,Food and beverage,Food and beverage,YES
+SPECIALPREP,Food and beverage,Other,NO
+MANGO,Food and beverage,Food and beverage,YES
+CNUTICRM,Food and beverage,Groceries,NO
+Edamame,Groceries,Groceries,YES
+Kimo,Food and beverage,Food and beverage,YES
+AlaCarteSushi,Food and beverage,Food and beverage,YES
+Edamame,Groceries,Groceries,YES
+Kimo,Food and beverage,Food and beverage,YES
+AlaCarteSushi,Food and beverage,Food and beverage,YES
+Edamame,Groceries,Groceries,YES
+Kimo,Food and beverage,Food and beverage,YES
+AlaCarteSushi,Food and beverage,Food and beverage,YES
+HEINEKEN,Food and beverage,Food and beverage,YES
+SOURS,Food and beverage,Groceries,NO
+SEABREEZE,Food and beverage,Food and beverage,YES
+PEACHSCHNAPS,Food and beverage,Food and beverage,YES
+F.ORANGEJUICE,Food and beverage,Food and beverage,YES
+NOTHING,Food and beverage,Food and beverage,YES
+Meal-SpcySand,Food and beverage,Food and beverage,YES
+SpcySand,Food and beverage,Food and beverage,YES
+FriesMD,Food and beverage,Food and beverage,YES
+SwtTeaMD,Food and beverage,Food and beverage,YES
+SwtTeaLG,Food and beverage,Food and beverage,YES
+FriesMD,Food and beverage,Food and beverage,YES
+SpcySand,Food and beverage,Food and beverage,YES
+Meal-SpcySand,Food and beverage,Food and beverage,YES
+Meal-CGSand,Food and beverage,Food and beverage,YES
+DtLmndeMD,Food and beverage,Food and beverage,YES
+CrabSpecial,Food and beverage,Food and beverage,YES
+$2.5PBR,Food and beverage,Groceries,NO
+$4Stella,Food and beverage,Food and beverage,YES
+Stella,Food and beverage,Food and beverage,YES
+CrabSpecial,Food and beverage,Food and beverage,YES
+$2.5PBR,Food and beverage,Groceries,NO
+TODDGRLSAPPAR,Shopping,Food and beverage,NO
+TODDLERAPPAREL,Shopping,Shopping,YES
+INFANTAPPAREL,Shopping,Groceries,NO
+INFANTAPPAREL,Shopping,Groceries,NO
+TODDGRLSAPPAR,Shopping,Food and beverage,NO
+BOYS8-20LNGBT,Shopping,Shopping,YES
+B8-20TOP,Shopping,Food and beverage,NO
+B8-20TOP,Shopping,Food and beverage,NO
+BOYS8-20LNGBT,Shopping,Shopping,YES
+B8-20BOTTOMS,Shopping,Shopping,YES
+B8-20TOP,Shopping,Food and beverage,NO
+B8-20TOP,Shopping,Food and beverage,NO
+GIRLS7-16DRESS,Shopping,Shopping,YES
+GIRLS7-16DRESS,Shopping,Shopping,YES
+GIRLS7-16DRESS,Shopping,Shopping,YES
+PIZMARGHTA,Food and beverage,Food and beverage,YES
+WTRARTCSOLM,Food and beverage,Shopping,NO
+OolongTea,Food and beverage,Food and beverage,YES
+BeefChowMein,Food and beverage,Food and beverage,YES
+VegetableChowMein,Food and beverage,Food and beverage,YES
+CrispyBeef,Food and beverage,Food and beverage,YES
+OolongTee,Food and beverage,Shopping,NO
+HouseSpecialSalad,Food and beverage,Food and beverage,YES
+ChickenXiaoLongBao,Food and beverage,Food and beverage,YES
+SautéedKangKung,Food and beverage,Food and beverage,YES
+Tomato&TofuEgg,Food and beverage,Groceries,NO
+FlowerSoup,Food and beverage,Groceries,NO
+JaJiangNoodles,Food and beverage,Food and beverage,YES
+withChicken&,Food and beverage,Food and beverage,YES
+beans,Food and beverage,Food and beverage,YES
+OolongTea,Food and beverage,Food and beverage,YES
+MCokeLight,Food and beverage,Food and beverage,YES
+VLMBeef&Egg,Food and beverage,Food and beverage,YES
+R'berryDazzleFlury,Food and beverage,Food and beverage,YES
+R6BulgogiDeopbap,Food and beverage,Food and beverage,YES
+R7JeyukDeopbap,Food and beverage,Food and beverage,YES
+DomPerignon,Food and beverage,Food and beverage,YES
+CristalBrut,Food and beverage,Food and beverage,YES
+Mojito,Food and beverage,Food and beverage,YES
+Peroni,Food and beverage,Food and beverage,YES
+RedBull,Groceries,Groceries,YES
+Aceofspades',Food and beverage,Food and beverage,YES
+DomPerignonRose,Food and beverage,Food and beverage,YES
+Bellini,Food and beverage,Food and beverage,YES
+BottleWater,Food and beverage,Food and beverage,YES
+Chivas18YrBtl,Food and beverage,Food and beverage,YES
+KrugGrandeCurvee,Food and beverage,Food and beverage,YES
+BelleEpoqueRose,Food and beverage,Food and beverage,YES
+1099426DEPENDMENS,"Health, Wellness and Personal Care",Groceries,NO
+1103942WINDOWCURT,Shopping,Other,NO
+FullService,Transportation,Transportation,YES
+MWHOLEMEALOAF,Groceries,Groceries,YES
+MDOUSLECREAM,Groceries,Food and beverage,NO
+MCARROTS1KG,Groceries,Groceries,YES
+MBROCCOLI,Groceries,Food and beverage,NO
+CreateOwnBreakfast,Food and beverage,Food and beverage,YES
+-->BACON,Food and beverage,Food and beverage,YES
+-->MUSHROOMS,Food and beverage,Food and beverage,YES
+-->FRIEOEGG,Food and beverage,Food and beverage,YES
+BhtToast2Slices,Food and beverage,Groceries,NO
+LorgeFizzy,Food and beverage,Food and beverage,YES
+DOUBLECOMBO,Food and beverage,Food and beverage,YES
+ROOTBEER,Food and beverage,Food and beverage,YES
+NOICE,Food and beverage,Food and beverage,YES
+*LARGECOMBO*,Food and beverage,Food and beverage,YES
+BACDLXSGL-CMB,Food and beverage,Shopping,NO
+ORANGE,Food and beverage,Food and beverage,YES
+*MEDIUMCOMBO*,Food and beverage,Food and beverage,YES
+FinalTouch,Transportation,Food and beverage,NO
+Dissolve-All,Transportation,Transportation,YES
+LubeWashCoupon*,Other,Transportation,NO
+Coke,Food and beverage,Food and beverage,YES
+ChocolateShake,Food and beverage,Food and beverage,YES
+Fries,Food and beverage,Food and beverage,YES
+BaconCheddar,Food and beverage,Food and beverage,YES
+Fries,Food and beverage,Food and beverage,YES
+SmokeHouse,Food and beverage,Food and beverage,YES
+"SIDEYOGURT,donotburn",Food and beverage,Food and beverage,YES
+"SIDEBREAD,engmuff",Food and beverage,Food and beverage,YES
+"SANTAFESKILLET,up,MEMO",Food and beverage,Shopping,NO
+CREMACACAHUET,Groceries,Food and beverage,NO
+SALMONAHUMADO,Groceries,Food and beverage,NO
+AZUCAR,Groceries,Shopping,NO
+NARANJAPALOT,Groceries,Food and beverage,NO
+GARBANZOS,Groceries,Groceries,YES
+AGUACATE,Groceries,Food and beverage,NO
+PAPELVEGETAL,Shopping,Food and beverage,NO
+PIMIENTOROJO,Groceries,Food and beverage,NO
+CACAOTAZA,Groceries,Food and beverage,NO
+PARKING,Transportation,Transportation,YES
+Ramen/Seaweed,Food and beverage,Food and beverage,YES
+BTLHeartlandCabSauv,Food and beverage,Food and beverage,YES
+PTStrongbom,Food and beverage,Groceries,NO
+EspressoMacchiato,Food and beverage,Food and beverage,YES
+EspressoMacchiato,Food and beverage,Food and beverage,YES
+TiramisuMaison,Food and beverage,Food and beverage,YES
+TiramisuMaison,Food and beverage,Food and beverage,YES
+Jupiler25cl,Food and beverage,Food and beverage,YES
+Duvel,Food and beverage,Food and beverage,YES
+Supp.Pain,Food and beverage,"Health, Wellness and Personal Care",NO
+Supp.Parniggiano,Food and beverage,Food and beverage,YES
+Supp.Pain,Food and beverage,"Health, Wellness and Personal Care",NO
+Duvel,Food and beverage,Food and beverage,YES
+Coca,Food and beverage,Food and beverage,YES
+HoegaardenRosee25cl,Food and beverage,Food and beverage,YES
+Aipiena,Food and beverage,Food and beverage,YES
+Tagliatelleverdi,Food and beverage,Food and beverage,YES
+Lunga,Food and beverage,Food and beverage,YES
+Caprese,Food and beverage,Food and beverage,YES
+§CREPE,Food and beverage,Food and beverage,YES
+§CREPE,Food and beverage,Food and beverage,YES
+#CAFE,Food and beverage,Food and beverage,YES
+§SODA,Food and beverage,Food and beverage,YES
+MCAMEMBERTCRUJ,Food and beverage,Food and beverage,YES
+HUEUOSCABREAOS,Food and beverage,Food and beverage,YES
+CREMACATALANA,Food and beverage,Food and beverage,YES
+PLT.CHORIZOIBERICO,Food and beverage,Food and beverage,YES
+AGUA,Food and beverage,Food and beverage,YES
+PLATOPANTOMATE,Food and beverage,Food and beverage,YES
+MBRCHTLANGSTINOS,Food and beverage,Groceries,NO
+MBRCHTBACALAO,Food and beverage,Food and beverage,YES
+CHIPIRONANDALUZA,Food and beverage,Food and beverage,YES
+PANQUESOPEQ.,Food and beverage,Food and beverage,YES
+EMPANADA,Food and beverage,Food and beverage,YES
+CAFEREGULAR,Food and beverage,Food and beverage,YES
+CALDODECOSTILLA,Food and beverage,Food and beverage,YES
+MARACUYA,Food and beverage,Food and beverage,YES
+HAMBURGUESJAMONQUESO,Food and beverage,Food and beverage,YES
+PANDEUVA,Food and beverage,Food and beverage,YES
+PANDEBONO,Food and beverage,Food and beverage,YES
+BUNUELOS,Food and beverage,Food and beverage,YES
+PANCACHOGDE.,Food and beverage,Food and beverage,YES
+PANCACHOGDE.,Food and beverage,Food and beverage,YES
+BUNUELOS,Food and beverage,Food and beverage,YES
+PANDEBONO,Food and beverage,Food and beverage,YES
+PANDEUVA,Food and beverage,Food and beverage,YES
+HAMBURGUESJAMONQUESO,Food and beverage,Food and beverage,YES
+++WELLDONE,Food and beverage,Food and beverage,YES
+MARACUYA,Food and beverage,Food and beverage,YES
+++LECHE,Food and beverage,Food and beverage,YES
+CALDODECOSTILLA,Food and beverage,Food and beverage,YES
+ENSALADDIA,Food and beverage,Food and beverage,YES
+ESPERE....,Other,Food and beverage,NO
+CAFEREGULAR,Food and beverage,Food and beverage,YES
+EMPANADA,Food and beverage,Food and beverage,YES
+PANQUESOPEQ.,Food and beverage,Food and beverage,YES
+iced-CoffeeCandengedmilk,Food and beverage,Food and beverage,YES
+LimeJuice,Food and beverage,Food and beverage,YES
+COLD,Food and beverage,Food and beverage,YES
+FOCH20,Food and beverage,Food and beverage,YES
+ICEDLEMONTEA,Food and beverage,Food and beverage,YES
+FRENCHFRIES,Food and beverage,Food and beverage,YES
+BBQBEANS,Food and beverage,Food and beverage,YES
+MEDIUMRARE,Food and beverage,Food and beverage,YES
+PORTERHOUSE,Food and beverage,Groceries,NO
+GARDENVEGGIE,Food and beverage,Food and beverage,YES
+FRENCHFRIES,Food and beverage,Food and beverage,YES
+RARE,Food and beverage,Other,NO
+PRIMETENDERLOIN,Food and beverage,Food and beverage,YES
+NewCITYMUG16oz,Shopping,Food and beverage,NO
+Demiset3ozCITY,Shopping,Groceries,NO
+GROCERY,Groceries,Groceries,YES
+GROCERY,Groceries,Groceries,YES
+GROCERY,Groceries,Groceries,YES
+GROCERY,Groceries,Groceries,YES
+GROCERY,Groceries,Groceries,YES
+GROCERY,Groceries,Groceries,YES
+GROCERY,Groceries,Groceries,YES
+GROCERY,Groceries,Groceries,YES
+GROCERY,Groceries,Groceries,YES
+GROCERY,Groceries,Groceries,YES
+GROCERY,Groceries,Groceries,YES
+HerbalJelly,Food and beverage,Food and beverage,YES
+Half5,Food and beverage,Other,NO
+L-CaramelM.Slush,Food and beverage,Food and beverage,YES
+NataJelly,Food and beverage,Food and beverage,YES
+Bubble/Littles,Food and beverage,Groceries,NO
+M-MatchaRedBeanSlush,Food and beverage,Food and beverage,YES
+KettleOne(2@11.00),Food and beverage,Food and beverage,YES
+DietCoke,Food and beverage,Food and beverage,YES
+Gls-Cab-Leatherwood,Food and beverage,Shopping,NO
+Back&DuckWontons,Food and beverage,Food and beverage,YES
+Bone-inRibeye16oz(2@25.00),Food and beverage,Food and beverage,YES
+BrocRabe(2@7.00),Food and beverage,Food and beverage,YES
+PORT(2@8.00),Food and beverage,Food and beverage,YES
+1Comp.Detail,Transportation,Food and beverage,NO
+SOPACASERA,Food and beverage,Food and beverage,YES
+PANYMANTEQJILLA,Food and beverage,Food and beverage,YES
+PANDEAJG,Food and beverage,Food and beverage,YES
+Juice,Food and beverage,Food and beverage,YES
+PepsiLarge,Groceries,Groceries,YES
+PrineFillet,Food and beverage,Food and beverage,YES
+NakedDog,Food and beverage,Shopping,NO
+LobsterRavioll,Food and beverage,Food and beverage,YES
+ASAHIBEER(LARGE),Food and beverage,Food and beverage,YES
+SAKEOZEKI180ml,Food and beverage,Food and beverage,YES
+BACONENOKIROLL,Food and beverage,Food and beverage,YES
+YAKIGYOZA(6pcs),Food and beverage,Food and beverage,YES
+GESOKARAAGE,Food and beverage,Groceries,NO
+IKAMARUYAKISET,Food and beverage,Food and beverage,YES
+SUSHISET,Food and beverage,Food and beverage,YES
+RollSet(ROLLSET),Food and beverage,Food and beverage,YES
+ToriSoboroDon(SOBORO),Food and beverage,Food and beverage,YES
+ZaruSoba(ZA-SOBA),Food and beverage,Food and beverage,YES
+Tsukemono,Food and beverage,Food and beverage,YES
+Umezuke(UMEZUKE),Food and beverage,Food and beverage,YES
+PorkGingerTei(P-G-T),Food and beverage,Food and beverage,YES
+SaladUdon(S-UDON),Food and beverage,Food and beverage,YES
+CurryUdon(CURYUDON),Food and beverage,Food and beverage,YES
+Gomaae(GOMA),Food and beverage,Food and beverage,YES
+"LunchPop,Tea(L-POP)",Food and beverage,Food and beverage,YES
+TakoWasa(TAKOWASA),Food and beverage,Food and beverage,YES
+TabakhMaaz(OnlyMe),Food and beverage,Food and beverage,YES
+Haakh(Hungry),Food and beverage,Food and beverage,YES
+Al-Yakhni(OnlyMe),Food and beverage,Food and beverage,YES
+Batta(Hungry),Food and beverage,Food and beverage,YES
+SaffronKehwa,Food and beverage,Food and beverage,YES
+LahabdaarKebab(Only,Food and beverage,Food and beverage,YES
+MineralWater,Groceries,Groceries,YES
+RoganJoshMutton(On,Food and beverage,Food and beverage,YES
+DoonChutey,Food and beverage,Food and beverage,YES
+Fireen(OnlyMe),Food and beverage,Food and beverage,YES
+FullPlatter-E,Food and beverage,Food and beverage,YES
+FullPlatter(R)Side,Food and beverage,Food and beverage,YES
+1/2-LH,Food and beverage,Food and beverage,YES
+1/2-LH,Food and beverage,Food and beverage,YES
+MedRice(R)-EC,Food and beverage,Food and beverage,YES
+Corn(R)KV-EC,Food and beverage,Food and beverage,YES
+Corn(R)KV-EC,Food and beverage,Food and beverage,YES
+Coleslaw(R)-EC,Food and beverage,Food and beverage,YES
+1/2StrwbpoppyChxSa,Food and beverage,Food and beverage,YES
+1/2StkWhteChedPan,Food and beverage,Food and beverage,YES
++SpicyMustard,Food and beverage,Food and beverage,YES
+Soda,Food and beverage,Food and beverage,YES
+ChocChipperCookie,Food and beverage,Food and beverage,YES
+FrenchBaguette,Food and beverage,Food and beverage,YES
+"CelebrationCake6""",Food and beverage,Food and beverage,YES
+InscriptionSpecialtyCake,Food and beverage,Food and beverage,YES
+HealthyCA(2%),Food and beverage,Food and beverage,YES
+GL-SCRPT\nCAB/S,Food and beverage,Food and beverage,YES
+Galliano,Food and beverage,Food and beverage,YES
+LIDUEURCOFFEE,Food and beverage,Food and beverage,YES
+CAMOMILE,Food and beverage,Food and beverage,YES
+SHDRTBLACK,Food and beverage,Food and beverage,YES
+FLATWHITE,Food and beverage,Food and beverage,YES
+INSALATAPOMODORI,Food and beverage,Food and beverage,YES
+INSALATARUGIIETTA,Food and beverage,Food and beverage,YES
+SPATCHCOCK,Food and beverage,Food and beverage,YES
+BABYGOAT,Food and beverage,Groceries,NO
+FREYIN,Food and beverage,Food and beverage,YES
+OLIVE,Food and beverage,Groceries,NO
+CALAMARIPACIFICO,Food and beverage,Food and beverage,YES
+L’ANTIPASTOMISTO,Food and beverage,"Health, Wellness and Personal Care",NO
+L-STILLWATER,Food and beverage,Food and beverage,YES
+GASVALV<A>,Shopping,Shopping,YES
+"1/2""GASBALL.VALVEFPTLEVERHDL",Shopping,Shopping,YES
+PTFETAPE<A>,Shopping,Shopping,YES
+PTFETHRDSEALTAPEGAS,Shopping,Groceries,NO
+1/2X3BLKNIPL<A>,Shopping,Shopping,YES
+BLKNIPPLE,Shopping,Groceries,NO
+PIPENIPPLE<A>,Shopping,Shopping,YES
+BLKNIPPLE,Shopping,Groceries,NO
+3/8BRBXMIPAD<A>,Shopping,Shopping,YES
+1/2CAPBLAC<A>,Shopping,Shopping,YES
+"1/2""BLKCAP",Shopping,Food and beverage,NO
+PIPEBUSHING<A>,Shopping,Shopping,YES
+PB1101/2X3/8BRASSPIPEBUSHING,Shopping,Shopping,YES
+1/2TEEBLAC<A>,Shopping,Shopping,YES
+"1/2""BLKTEE",Shopping,Food and beverage,NO
+FRESHORANGEJUICE,Food and beverage,Food and beverage,YES
+freak\11,Other,Food and beverage,NO
+smallegg&tomomletteforweird,Food and beverage,Food and beverage,YES
+OMELETTE,Food and beverage,Food and beverage,YES
+BUTCHERSROSTI,Food and beverage,Food and beverage,YES
+Onion&GreenChilie,Food and beverage,Food and beverage,YES
+JRice,Food and beverage,Food and beverage,YES
+DalPanjrat,Food and beverage,Food and beverage,YES
+LPPlain,Food and beverage,Groceries,NO
+TRoti,Food and beverage,Other,NO
+RRoti,Food and beverage,Food and beverage,YES
+VegetarianJalfrezi,Food and beverage,Food and beverage,YES
+KadhaiPaneer,Food and beverage,Food and beverage,YES
+VSKebab,Food and beverage,Food and beverage,YES
+SSMToroSalmon,Food and beverage,Food and beverage,YES
+TempuraUdonS,Food and beverage,Food and beverage,YES
+MENUCARTE,Food and beverage,Food and beverage,YES
+1/2GDPEYLESC,Food and beverage,Food and beverage,YES
+1/2VITTEL,Food and beverage,Food and beverage,YES
+DinnerBuffet,Food and beverage,Food and beverage,YES
+VanillaShake,Food and beverage,Food and beverage,YES
+WithRegSmashFry,Food and beverage,Food and beverage,YES
+Spinach&GoatSmash,Food and beverage,Food and beverage,YES
+DIETCOKE,Food and beverage,Food and beverage,YES
+*6,Other,Other,YES
+CHARCUTERIEJAMBON1ERCHOIX,Food and beverage,Food and beverage,YES
+PATECOMPAGNE,Food and beverage,Food and beverage,YES
+LABAUMECHARDONNAYMDOR20,Food and beverage,Food and beverage,YES
+HINANOPACK,Food and beverage,Food and beverage,YES
+12X33CL,Groceries,Food and beverage,NO
+FRITOLAYROLDGOLDPRETZEL,Food and beverage,Groceries,NO
+ASSIETTEPLASTIQUE,Food and beverage,Food and beverage,YES
+X3,Food and beverage,Shopping,NO
+FACIAL,"Health, Wellness and Personal Care","Health, Wellness and Personal Care",YES
+GaffelKIsch.4,Food and beverage,Food and beverage,YES
+CoppertailNano,Food and beverage,Food and beverage,YES
+Sliders,Food and beverage,Food and beverage,YES
+Reuben,Food and beverage,Food and beverage,YES
+Fries,Food and beverage,Food and beverage,YES
+LostAngelMsctoG,Food and beverage,Groceries,NO
+Blondie,Food and beverage,Food and beverage,YES
+PANTHERE,Shopping,Food and beverage,NO
+CLEANER,Shopping,Shopping,YES
+RAYBAN,Shopping,Groceries,NO
+FARE:,Transportation,Transportation,YES
+362366-08-#sspopshirt.D,Shopping,Groceries,NO
+SIZE-XL,Shopping,Shopping,YES
+XoChicken,Food and beverage,Food and beverage,YES
+TomYumSoup,Food and beverage,Food and beverage,YES
+Prawns,Food and beverage,Food and beverage,YES
+SaltandPepper,Food and beverage,Groceries,NO
+ChickenWings,Food and beverage,Food and beverage,YES
+ChickenSpringRoll,Food and beverage,Food and beverage,YES
+AppleJuiceReg,Food and beverage,Food and beverage,YES
+SodaWater,Food and beverage,Food and beverage,YES
+Coca-Cola,Food and beverage,Food and beverage,YES
+ALBPASTA,Groceries,Groceries,YES
+ALBCHEESE,Groceries,Food and beverage,NO
+ALBSOURCREAM,Groceries,Groceries,YES
+ALBCOTTAGECHEESE,Groceries,Food and beverage,NO
+ALBCHOPBROCCOLI,Groceries,Food and beverage,NO
+RED/BLKBUFF,Shopping,Food and beverage,NO
+LSRLCRCRB,Other,Food and beverage,NO
+GiftCard,Shopping,Shopping,YES
+400111378515PECHARCOALSMALL,Shopping,Groceries,NO
+400110228446XCKOPPGREYSOLI,Shopping,Groceries,NO
+400102111190DKBL508TWILL-,Shopping,Shopping,YES
+400108003222USARMYONEKNOTR,Shopping,Shopping,YES
+400108116809BTSCOTTONFLOOR2,Shopping,Shopping,YES
+red/whiteflowerp,Shopping,Groceries,NO
+RINSE19BKFLAP,Shopping,Groceries,NO
+10WHISK,Shopping,Food and beverage,NO
+#JORDANSUPER.FLY,Shopping,Groceries,NO
+#ROCKLINCANVASDE,Shopping,Food and beverage,NO
+#UACLUTCHFITDRIV,Shopping,Food and beverage,NO
+8.5ozDarkBag,Shopping,Food and beverage,NO
+PECHARCOALSMALL,Shopping,Food and beverage,NO
+XCKOPPGREYSOLI,Shopping,Food and beverage,NO
+DKBL508TWILL-,Shopping,Shopping,YES
+Lg1Pc3Drawer/S,Shopping,Food and beverage,NO
+GUESSGIRL1.7SPR,Shopping,Shopping,YES
+FLUTESATINPEDEST,Shopping,Food and beverage,NO
+RedLadyRoll,Food and beverage,Food and beverage,YES
+CaterpillarR,Food and beverage,Groceries,NO
+28Chicken/Te,Food and beverage,Food and beverage,YES
+SpicyChoco,Food and beverage,Food and beverage,YES
+PisangSalehIce,Food and beverage,Food and beverage,YES
+NasiKuning@3.00,Food and beverage,Food and beverage,YES
+AngusRendang,Food and beverage,Food and beverage,YES
+AyamBakarKecap,Food and beverage,Food and beverage,YES
+AspargsSmblGrg,Food and beverage,Groceries,NO
+SateAyamMadura,Food and beverage,Food and beverage,YES
+SateUdangJawa,Food and beverage,Food and beverage,YES
+EquilStill760ml,Food and beverage,Food and beverage,YES
+NautilusPNoir,Food and beverage,Food and beverage,YES
+PapBief.,Food and beverage,Groceries,NO
+PapZoutVlees,Food and beverage,Groceries,NO
+Geb.OlieStok,Food and beverage,Food and beverage,YES
+Ges.OesterGemberUitj,Food and beverage,Food and beverage,YES
+COFFEE,Food and beverage,Food and beverage,YES
+BULKCANDY,Groceries,Groceries,YES
+SUBMcGriddles,Food and beverage,Food and beverage,YES
+EggCheeseBiscuit,Food and beverage,Food and beverage,YES
+1LSprite,Food and beverage,Food and beverage,YES
+BacEggChBisHl-Hb,Food and beverage,Food and beverage,YES
+CajunAlbacoresashi,Food and beverage,Food and beverage,YES
+HydroBibbBlkCod,Food and beverage,Food and beverage,YES
+SalmonAvocadoRoll,Food and beverage,Food and beverage,YES
+IkaGeso,Food and beverage,Food and beverage,YES
+Tada-Salmon,Food and beverage,Food and beverage,YES
+UniDou-W/Catalina,Food and beverage,Food and beverage,YES
+BakedMussels,Food and beverage,Food and beverage,YES
+CajunA1bacoresashi,Food and beverage,Food and beverage,YES
+HydroBibbBlk Cod,Food and beverage,Food and beverage,YES
+SalmonAvocadoRoll,Food and beverage,Food and beverage,YES
+IkaGeso,Food and beverage,Food and beverage,YES
+Tada-Salmon,Food and beverage,Food and beverage,YES
+UniDou-W/Catalina,Food and beverage,Food and beverage,YES
+BakedMussels,Food and beverage,Food and beverage,YES
+AmokChicken,Food and beverage,Food and beverage,YES
+YOGURT,Food and beverage,Food and beverage,YES
+MYSMILEAGE,Food and beverage,Groceries,NO
+Platter,Food and beverage,Food and beverage,YES
+AssortedPastrias,Food and beverage,Groceries,NO
+Nos-Kingoffruits,Food and beverage,Food and beverage,YES
+Nos-ChocolateOreo,Food and beverage,Food and beverage,YES
+Nos-AppleMojitos,Food and beverage,Food and beverage,YES
+JungleeHandtKukkad,Food and beverage,Food and beverage,YES
+JalpartFishTikka,Food and beverage,Food and beverage,YES
+Adult-Breakfast,Food and beverage,Food and beverage,YES
+KM-Breakfast,Food and beverage,Food and beverage,YES
+PADDU,Food and beverage,Food and beverage,YES
+RAVAIDLI,Food and beverage,Food and beverage,YES
+RICEOFTHEDAY,Food and beverage,Food and beverage,YES
+RASAMW.PAPAD,Food and beverage,Food and beverage,YES
+BUTTERMILK,Food and beverage,Food and beverage,YES
+MALLESHWARAM18,Food and beverage,Food and beverage,YES
+KESARIBATH,Food and beverage,Food and beverage,YES
+FILTERCOFFEE,Food and beverage,Food and beverage,YES
+FIJIMMATER.1000ML,Food and beverage,Food and beverage,YES
+HARMDNYRIBEYE,Food and beverage,Food and beverage,YES
+**ROSEMARYSAUCE,Food and beverage,Food and beverage,YES
+JOSPERSEABASS,Food and beverage,Groceries,NO
+GRILLEDASPARAGUS,Food and beverage,Food and beverage,YES
+TWICEBAKEDPOTATOES,Food and beverage,Food and beverage,YES
+CAESARSALAD,Food and beverage,Food and beverage,YES
+JAMONIBERICO,Food and beverage,Groceries,NO
+RN040BAROLOGDV'07,Food and beverage,Shopping,NO
+INARI2PCS,Food and beverage,Food and beverage,YES
+INARI2PCS,Food and beverage,Food and beverage,YES
+TODAY'SSPECIALKITCHEN,Food and beverage,Groceries,NO
+SALMONHEAD&BONE,Food and beverage,Food and beverage,YES
+Fantagroot,Food and beverage,Food and beverage,YES
+Hamburger,Food and beverage,Food and beverage,YES
+Bitterballen,Food and beverage,Food and beverage,YES
+Quarterpounder,Food and beverage,Food and beverage,YES
+ChicagoWorks,Food and beverage,Shopping,NO
+TsGuac,Food and beverage,Food and beverage,YES
+GrandeChicken,Food and beverage,Food and beverage,YES
+Buritto,Food and beverage,Food and beverage,YES
+DeliveryCharge,Food and beverage,Food and beverage,YES
+GingerMangMan,Food and beverage,Food and beverage,YES
+regthalilamb,Food and beverage,Food and beverage,YES
+lassiMOD,Food and beverage,Food and beverage,YES
+AvionSilver,Food and beverage,Groceries,NO
+12ozBudLight,Food and beverage,Food and beverage,YES
+FriedPickles,Food and beverage,Food and beverage,YES
+DonionRings,Food and beverage,Groceries,NO
+DChickenWings,Food and beverage,Food and beverage,YES
+BudLightAluminum16oz,Food and beverage,Food and beverage,YES
+BudLightAluminum16oz,Food and beverage,Food and beverage,YES
+CRUNCHIE,Groceries,Food and beverage,NO
+PORTION,Food and beverage,Other,NO
+SHRIMPCHELETTE,Food and beverage,Food and beverage,YES
+HENGCAISOUP,Food and beverage,Food and beverage,YES
+CarnitasBowl(2@6.95),Food and beverage,Food and beverage,YES
+CarnitasBowl,Food and beverage,Food and beverage,YES
+SteakBoorito,Food and beverage,Food and beverage,YES
+Guacamole,Food and beverage,Food and beverage,YES
+CarnitasBowl,Food and beverage,Food and beverage,YES
+ChickenBurrito,Food and beverage,Food and beverage,YES
+Guacamole,Food and beverage,Food and beverage,YES
+Chips&Guac,Food and beverage,Food and beverage,YES
+SpringWater,Food and beverage,Food and beverage,YES
+CornedBeefHash,Food and beverage,Food and beverage,YES
+EggsBenedict,Food and beverage,Groceries,NO
+SteakMedallion,Food and beverage,Food and beverage,YES
+<<OS>>FRIDGEFREEZERECLIPSE,Shopping,Shopping,YES
+38LENGEL,Shopping,Food and beverage,NO
+<<DISC>><<OS>>TRANSITBAGMR40F,Shopping,Shopping,YES
+ENGEL,Shopping,Food and beverage,NO
+*AmericanBurger,Food and beverage,Food and beverage,YES
+*SaltAndSichuanPepperChipsS,Food and beverage,Food and beverage,YES
+*Coke,Food and beverage,Food and beverage,YES
+CHEESEBURGERT1,Food and beverage,Food and beverage,YES
+FRENCHFRIEST1,Food and beverage,Food and beverage,YES
+PEPSIT1,Groceries,Groceries,YES
+DIETPEPSIT1,Food and beverage,Food and beverage,YES
+000000023115STRMTRPABLASTER,Shopping,Shopping,YES
+000000023003STORMTROCPERBEAR,Shopping,Shopping,YES
+000000016890UNVSTARMARSSNG,Shopping,Shopping,YES
+000000023547PALMTREESKRTST,Shopping,Shopping,YES
+000000021709HAPPYHUGSIII,Shopping,Shopping,YES
+BURGERSINGLE,Food and beverage,Food and beverage,YES
+BURGERDOUBLE,Food and beverage,Food and beverage,YES
+32ZFOUNTAINDRINK,Food and beverage,Food and beverage,YES
+LARGESHAKE,Food and beverage,Food and beverage,YES
+FRENCHFRIES,Food and beverage,Food and beverage,YES
+Crostini,Food and beverage,Food and beverage,YES
+TigerPrawn,Food and beverage,Food and beverage,YES
+CornFedChicken,Food and beverage,Groceries,NO
+UndyedSmokedHaddock,Food and beverage,Food and beverage,YES
+PintLager,Food and beverage,Food and beverage,YES
+Split,Food and beverage,Food and beverage,YES
+ConoSurSavBlanc,Food and beverage,Food and beverage,YES
+Cappuccino,Food and beverage,Food and beverage,YES
+AmericanCoffee,Food and beverage,Food and beverage,YES
+Zabayone,Food and beverage,Food and beverage,YES
+AVOCADOMOUSSE,Food and beverage,Groceries,NO
+Course2,Food and beverage,Food and beverage,YES
+GRILLEDVEALCHOP,Food and beverage,Food and beverage,YES
+CANNELLONISPINACH,Food and beverage,Groceries,NO
+StoneCrab,Food and beverage,Food and beverage,YES
+PinotGrigo,Food and beverage,Food and beverage,YES
+PinotGrigo,Food and beverage,Food and beverage,YES
+CHIVAS12YR,Food and beverage,Food and beverage,YES
+SGLESPRESSO,Food and beverage,Food and beverage,YES
+CHOCOLATECAKE,Food and beverage,Food and beverage,YES
+BREADPUDDING,Food and beverage,Food and beverage,YES
+CRABCAKE,Food and beverage,Food and beverage,YES
+DUCK,Food and beverage,Food and beverage,YES
+VEALCHOP,Food and beverage,Food and beverage,YES
+BVLaTOURD25,Food and beverage,Groceries,NO
+APANNA1L,Food and beverage,Food and beverage,YES
+GREYGOOSE,Food and beverage,Food and beverage,YES
+Hamburger,Food and beverage,Food and beverage,YES
++Onion,Food and beverage,Food and beverage,YES
+Cheesebrgr,Food and beverage,Food and beverage,YES
++Onion,Food and beverage,Food and beverage,YES
+Dbl-Dbl,Food and beverage,Food and beverage,YES
++Onion,Food and beverage,Food and beverage,YES
+Fry,Food and beverage,Food and beverage,YES
+MedSoftDrink,Food and beverage,Food and beverage,YES
+HotCocoa,Food and beverage,Food and beverage,YES
+L*CRABCAKESND/FF,Food and beverage,Food and beverage,YES
+HOTTURKSAND/MP,Food and beverage,Food and beverage,YES
+SOFTDRINK,Food and beverage,Food and beverage,YES
+SOFTDRINK,Food and beverage,Food and beverage,YES
+CAJUNFISHRICE,Food and beverage,Food and beverage,YES
+LEMONADE,Food and beverage,Food and beverage,YES
+3-CHEESEMAC,Food and beverage,Food and beverage,YES
+FARMHOUSEMELT,Food and beverage,Food and beverage,YES
+IRONHORSEBURGER,Food and beverage,Food and beverage,YES
+GELATO,Food and beverage,Food and beverage,YES
+SORBET,Food and beverage,Food and beverage,YES
+2Sunrisers,Food and beverage,Food and beverage,YES
+2Sunrsr,Food and beverage,Food and beverage,YES
+Krysoer,Food and beverage,Food and beverage,YES
+DGTHINPEPMUSHBCN,Food and beverage,Food and beverage,YES
+LOFHNYHAM16Z,Groceries,Groceries,YES
+DOLEHRTDLGHT8,Groceries,Food and beverage,NO
+SLCLWHEAT20,Groceries,Groceries,YES
+UBRDYRCSANTAFE,Food and beverage,Food and beverage,YES
+UBWHLGRNBRR,Groceries,Food and beverage,NO
+UBWHLGRNBRR,Groceries,Food and beverage,NO
+SANTITOSWHT16Z,Groceries,Groceries,YES
+HHELPLASAGNA7,Food and beverage,Food and beverage,YES
+HHELPCHILIMAC,Food and beverage,Food and beverage,YES
+GGBABYCARROTS,Groceries,Groceries,YES
+ABLONGSPAG24Z,Groceries,Food and beverage,NO
+HTSCHNKGARLIC,Groceries,Food and beverage,NO
+BC12MMLNGHN,Other,Shopping,NO
+TOSTMEDSALSA24,Groceries,Food and beverage,NO
+BaconTkyBravoSdw,Food and beverage,Food and beverage,YES
+Avocado,Groceries,Groceries,YES
+Chips,Food and beverage,Food and beverage,YES
+TunaSaladSandwich,Food and beverage,Food and beverage,YES
+HeatOnPaniniPress,Food and beverage,Food and beverage,YES
+CheddarCheese,Groceries,Groceries,YES
+MdWater,Food and beverage,Food and beverage,YES
+Chips,Food and beverage,Food and beverage,YES
+BwlCrmTomatoSoup,Food and beverage,Shopping,NO
+FrenchBaguette,Food and beverage,Food and beverage,YES
+SmkHam&SwissSdw,Food and beverage,Food and beverage,YES
+NoRyeMiche,Food and beverage,Food and beverage,YES
+WholeGrainMiche,Groceries,Groceries,YES
+MdWater,Food and beverage,Food and beverage,YES
+ADIYEEZYBOOST350,Shopping,Shopping,YES
+WHITERICE,Food and beverage,Food and beverage,YES
+ADDMUTTONCURRY(S),Food and beverage,Food and beverage,YES
+SEAFOOD(FISH/SQUID/PR,Food and beverage,Food and beverage,YES
+SIGPVCSLIMENVLPE;SV/L,Shopping,Shopping,YES
+VegetablePakora,Food and beverage,Food and beverage,YES
+LambKorma,Food and beverage,Food and beverage,YES
+Mild,Food and beverage,Food and beverage,YES
+VegMalaiKofta,Food and beverage,Food and beverage,YES
+Medium,Food and beverage,Food and beverage,YES
+RicePillau,Food and beverage,Food and beverage,YES
+KabuliNaan,Food and beverage,Food and beverage,YES
+SoftDrink,Food and beverage,Food and beverage,YES
+Raita,Food and beverage,Food and beverage,YES
+MangoChutney,Food and beverage,Food and beverage,YES
+UNLEADED,Transportation,Transportation,YES
+REGULAR,Food and beverage,Food and beverage,YES
+UNLEADED,Transportation,Transportation,YES
+REGULAR,Food and beverage,Food and beverage,YES
+PRODUCT:UNLD,Transportation,Transportation,YES
+Coke,Food and beverage,Food and beverage,YES
+DietCake,Food and beverage,Food and beverage,YES
+SaladJ.P.,Food and beverage,Food and beverage,YES
+TunaMayoJ.P.,Food and beverage,Food and beverage,YES
+JacketPotato&Butter,Food and beverage,Food and beverage,YES
+AddChips(Meal),Food and beverage,Food and beverage,YES
+FishBites7pc,Food and beverage,Food and beverage,YES
+KidsFish&Chips,Food and beverage,Food and beverage,YES
+PetitPapillonRose,Food and beverage,Food and beverage,YES
+FlatBread,Food and beverage,Groceries,NO
+SkewerChicken,Food and beverage,Food and beverage,YES
+SkewerLamb,Food and beverage,Food and beverage,YES
+GrilledAsparagus,Food and beverage,Food and beverage,YES
+HalloumiMelitzano,Food and beverage,Food and beverage,YES
+Kalamari,Food and beverage,Food and beverage,YES
+Rice,Food and beverage,Food and beverage,YES
+SpicyCreamyVolkanoRoll,Food and beverage,Food and beverage,YES
+ChickenteriyakiBento,Food and beverage,Food and beverage,YES
+BeefTeriyakiRice,Food and beverage,Food and beverage,YES
+Ocha,Food and beverage,Food and beverage,YES
+SALADEDECHOUTHAl,Food and beverage,Food and beverage,YES
+CEVICHETAHITIEKNE,Food and beverage,Food and beverage,YES
+VERRESALINE,Food and beverage,Food and beverage,YES
+SOOA,Food and beverage,Food and beverage,YES
+RegularSoda,Food and beverage,Food and beverage,YES
+Pickles,Groceries,Groceries,YES
+Lettuce,Groceries,Groceries,YES
+Mayo,Food and beverage,Food and beverage,YES
+Hamburgar,Food and beverage,Food and beverage,YES
+LTLFRY,Food and beverage,Groceries,NO
+Grocery,Groceries,Groceries,YES
+ChineseVegPlatter,Food and beverage,Food and beverage,YES
+TACOBARBACOT1,Food and beverage,Food and beverage,YES
+TACOBIRRIAT1,Food and beverage,Food and beverage,YES
+TACOCARNEAT1,Food and beverage,Food and beverage,YES
+TACOPESCADOT1,Food and beverage,Food and beverage,YES
+PLATO,Food and beverage,Food and beverage,YES
+Cabrales,Food and beverage,Shopping,NO
+TortillaEspanola,Food and beverage,Food and beverage,YES
+PortabellasenJerez,Food and beverage,Food and beverage,YES
+GambasalAjillo,Food and beverage,Food and beverage,YES
+Mejillones,Food and beverage,Food and beverage,YES
+JamonSerrano,Food and beverage,Shopping,NO
+Flan,Food and beverage,Food and beverage,YES
+HigosyDatiles,Food and beverage,Food and beverage,YES
+Platterfor2,Food and beverage,Food and beverage,YES
+BurrataFull,Food and beverage,Food and beverage,YES
+VitelloTonne,Food and beverage,Food and beverage,YES
+LinguinePescato,Food and beverage,Food and beverage,YES
+PappRaguTruff1,Food and beverage,Food and beverage,YES
+1ScoopLemon,Food and beverage,Food and beverage,YES
+ScaliniSpritz,Food and beverage,Food and beverage,YES
+Itallano,Food and beverage,Food and beverage,YES
+BrunelloFrescob,Food and beverage,Food and beverage,YES
+StillWater,Food and beverage,Food and beverage,YES
+CHONEYSOURPLUM,Food and beverage,Food and beverage,YES
+DIETCOKE,Food and beverage,Food and beverage,YES
+GRILLEDCHICCHOP,Food and beverage,Food and beverage,YES
+MUSHROOMBRUSCHETTA,Food and beverage,Food and beverage,YES
+SEAFOODFRDRICE,Food and beverage,Food and beverage,YES
+Pepsi,Groceries,Groceries,YES
+PenisButterSnickers,Food and beverage,Shopping,NO
+Utwisienim,Other,Food and beverage,NO
+Nibheuismod,Other,Food and beverage,NO
+Rdolmagna,Other,Food and beverage,NO
+Mnonuynibh,Other,Food and beverage,NO
+Kaoreetdolore,Other,Food and beverage,NO
+Taliquamerat,Other,Food and beverage,NO
+Aeuismod,Other,Groceries,NO
+Knonuynib,Other,Food and beverage,NO
+UTWISIENIM,Other,Food and beverage,NO
+NIBHEUISMOD,Other,Food and beverage,NO
+RDOLMAGNA,Other,Food and beverage,NO
+MNONUYNIBH,Other,Food and beverage,NO
+KAOREETDOLORE,Other,Food and beverage,NO
+TALIQUAMERAT,Other,Food and beverage,NO
+AEUISMOD,Other,Groceries,NO
+KNONUYNIB,Other,Food and beverage,NO
+1:UTWISIENIM,Other,Food and beverage,NO
+8:KNONUYNIB,Other,Food and beverage,NO
+7:AEUISMOD,Other,Food and beverage,NO
+6:TALIQUAMERAT,Other,Food and beverage,NO
+5:KAOREETDOLORE,Other,Food and beverage,NO
+4:MNONUYNIBH,Other,Food and beverage,NO
+3:ROOLMAGNA,Other,Food and beverage,NO
+2:NIBHEUISMOD,Other,Food and beverage,NO
+UTWISIENIM,Other,Food and beverage,NO
+NIBHEUISMOD,Other,Food and beverage,NO
+RDOLMAGNA,Other,Food and beverage,NO
+MNONUYNIBH,Other,Food and beverage,NO
+Sunburst,Food and beverage,Groceries,NO
+GarlicBread,Food and beverage,Food and beverage,YES
+BolognesePasta,Food and beverage,Groceries,NO
+ThePorkie,Food and beverage,Food and beverage,YES
+COKEZERO*,Food and beverage,Food and beverage,YES
+WHITERICE*,Food and beverage,Food and beverage,YES
+WHITERICE*,Food and beverage,Food and beverage,YES
+PADTHAIGOONG',Food and beverage,Food and beverage,YES
+MAMUANG*,Food and beverage,Food and beverage,YES
+GAIPADMED-,Food and beverage,Shopping,NO
+PHADKRATIEM,Food and beverage,Food and beverage,YES
+DRAFTBEER*,Food and beverage,Food and beverage,YES
+BreadPudding,Food and beverage,Food and beverage,YES
+StPetersPunch,Food and beverage,Groceries,NO
+MashedPotatoes,Food and beverage,Food and beverage,YES
+SideRedBeans,Food and beverage,Food and beverage,YES
+SeafoodGumboBowl,Food and beverage,Food and beverage,YES
+G/SchlVollrads(3@9.00),Food and beverage,Food and beverage,YES
+PORTCITYOPTIMALKIT,Food and beverage,Shopping,NO
+BLEUBG,Food and beverage,Food and beverage,YES
++MUSHRMS,Food and beverage,Food and beverage,YES
+GNTDOGFISHHEAD60IPA,Food and beverage,Groceries,NO
+MUSHBG,Food and beverage,Food and beverage,YES
+SmChzDip,Food and beverage,Food and beverage,YES
+Tea,Food and beverage,Food and beverage,YES
+Tea,Food and beverage,Food and beverage,YES
+SpicyFishLite,Food and beverage,Food and beverage,YES
+xcrema,Food and beverage,Food and beverage,YES
+PolloAsadoLite,Food and beverage,Food and beverage,YES
+xaguacate,Food and beverage,Food and beverage,YES
+2ApplePies,Food and beverage,Groceries,NO
+ALLUCANEATDINNER(2@26.99),Food and beverage,Food and beverage,YES
+RASPTEA,Food and beverage,Food and beverage,YES
+DOLLARBURGER,Food and beverage,Food and beverage,YES
+BNJALAPENOS,Food and beverage,Groceries,NO
+BNGRILLEDONION,Food and beverage,Groceries,NO
+BNPEPPERJACKCHEESE,Food and beverage,Groceries,NO
+BNMUSHROOMS,Food and beverage,Groceries,NO
+CoorsLightDraft,Food and beverage,Shopping,NO
+SINThursDraft,Food and beverage,Food and beverage,YES
+DOLLARBURGER,Food and beverage,Food and beverage,YES
+BNJALAPENOS,Food and beverage,Groceries,NO
+BNGRILLEDONION,Food and beverage,Groceries,NO
+BNPEPPERJACKCHEESE,Food and beverage,Groceries,NO
+BNMUSHROOMS,Food and beverage,Groceries,NO
+CoorsLightDraft,Food and beverage,Shopping,NO
+SINThursDraft,Food and beverage,Food and beverage,YES
+GROCERYF,Groceries,Groceries,YES
+GATORADELEMON,Food and beverage,Groceries,NO
+ORG-NAVELLARGE,Groceries,Groceries,YES
+PAPERBAG,Shopping,Shopping,YES
+ASSORTEDSWEETBREAD,Groceries,Food and beverage,NO
+ATLANTICSALMFILLT,Groceries,Groceries,YES
+RADISHES1LB,Groceries,Groceries,YES
+REDTOMATOESONVINE,Groceries,Groceries,YES
+BARTLETTPEARS,Groceries,Groceries,YES
+GRANNYSMITHAPPLES,Groceries,Groceries,YES
+SWEETPOTATOES,Groceries,Food and beverage,NO
+BUNCHSPINACH,Groceries,Groceries,YES
+GREENCUCUMBERS,Groceries,Groceries,YES
+BANANAS,Groceries,Groceries,YES
+DMEIQFCKNTENDER,Groceries,Groceries,YES
+DMECRNCHYPNTBUTTR,Groceries,Groceries,YES
+DMEQUICKOATS18Z,Groceries,Groceries,YES
+POLANERBLKCHRY,Groceries,Food and beverage,NO
+HRDLENTILSDRIED,Groceries,Food and beverage,NO
+HRD94%FFMICROPOP,Groceries,Food and beverage,NO
+FLGRSFRNCHCAN10.3,Groceries,Groceries,YES
+Stk/shrimp,Food and beverage,Food and beverage,YES
+Stk/shrimp,Food and beverage,Food and beverage,YES
+softdrink,Food and beverage,Food and beverage,YES
+softdrink,Food and beverage,Food and beverage,YES
+BANANAS,Groceries,Groceries,YES
+SPINACH,Groceries,Food and beverage,NO
+SeafoodSensationSub,Food and beverage,Food and beverage,YES
+-SeafoodSensationExtr6,Food and beverage,Food and beverage,YES
+-FreshValueMeal(21-1),Food and beverage,Food and beverage,YES
+--21ozFountainDrink,Food and beverage,Food and beverage,YES
+--Chips,Food and beverage,Food and beverage,YES
+SeafoodSensationSub,Food and beverage,Food and beverage,YES
+-SeafoodSensationExtrFT,Food and beverage,Food and beverage,YES
+-FreshValueMeal(21-1),Food and beverage,Food and beverage,YES
+--21ozFountainDrink,Food and beverage,Food and beverage,YES
+--Chips,Food and beverage,Food and beverage,YES
+SAMADAMSDRFT,Food and beverage,Shopping,NO
+CRANSPRGMIX,Food and beverage,Food and beverage,YES
+WATER,Food and beverage,Food and beverage,YES
+BLUEMOON,Food and beverage,Food and beverage,YES
+BIGSAMADAMSDR,Food and beverage,Food and beverage,YES
+CupSoupduJour,Food and beverage,Food and beverage,YES
+CupofBeefVegetable,Food and beverage,Food and beverage,YES
+CheddarCheese,Groceries,Groceries,YES
+Cheese&Crackers,Food and beverage,Food and beverage,YES
+HoneyBBQChickenWrap,Food and beverage,Food and beverage,YES
+Tomato-HoneyBBQWrap,Food and beverage,Food and beverage,YES
+Eggs-Wnite,Food and beverage,Food and beverage,YES
+ComedBeet,Food and beverage,Food and beverage,YES
+BeefOssoBucco,Food and beverage,Food and beverage,YES
+BeefSoupBones,Food and beverage,Food and beverage,YES
+BeefSoupBones,Food and beverage,Food and beverage,YES
+UNLD,Transportation,Transportation,YES
+VegShingara2Pieces,Food and beverage,Shopping,NO
+ChickenVindaloo,Food and beverage,Food and beverage,YES
+QuailKorma,Food and beverage,Food and beverage,YES
+ShrimpTikkaMasala,Food and beverage,Food and beverage,YES
+GarlicNaan,Food and beverage,Food and beverage,YES
+CoconutSoup,Food and beverage,Food and beverage,YES
+CajunRibeye,Food and beverage,Food and beverage,YES
+MontereyChicken,Food and beverage,Food and beverage,YES
+AQUAFINALARGE,Food and beverage,Food and beverage,YES
+Cheesecake,Food and beverage,Food and beverage,YES
+AppleCobbler,Food and beverage,Food and beverage,YES
+FRESHLYORANGEJUICE,Food and beverage,Food and beverage,YES
+--Chips,Food and beverage,Food and beverage,YES
+--BottledCarbonatedDrink,Food and beverage,Food and beverage,YES
+-FreshValueMeal(21-1),Food and beverage,Food and beverage,YES
+--Hot,Food and beverage,Food and beverage,YES
+"6""-TunaSub",Food and beverage,Food and beverage,YES
+10%OffAnyItem,Other,Food and beverage,NO
+x3Tacos,Food and beverage,Food and beverage,YES
+xaitKase,Food and beverage,Food and beverage,YES
+xTacoFajita.,Food and beverage,Food and beverage,YES
+×TacoDelCampo.,Food and beverage,Food and beverage,YES
+x.mitGualillo-Cac,Food and beverage,Food and beverage,YES
+x.mitGuacamole,Food and beverage,Food and beverage,YES
+xmitKoriander,Food and beverage,Food and beverage,YES
+TWISTDMAC&CHZ,Food and beverage,Food and beverage,YES
+ADDMUSH,Food and beverage,Food and beverage,YES
+APPIECOBBLER,Food and beverage,Food and beverage,YES
+SODA,Food and beverage,Food and beverage,YES
+J.YORK/QUESO,Food and beverage,Food and beverage,YES
+ATUN,Food and beverage,Food and beverage,YES
+1L.SANGRIA,Food and beverage,Food and beverage,YES
+Wednesday$5BurgerDay,Food and beverage,Food and beverage,YES
+Provolone,Food and beverage,Food and beverage,YES
+RegOnionRings,Food and beverage,Food and beverage,YES
+BCTurkey,Food and beverage,Groceries,NO
+FountainDrink,Food and beverage,Food and beverage,YES
+FountainDrink,Food and beverage,Food and beverage,YES
+C-B,Food and beverage,Food and beverage,YES
+**VShk,Food and beverage,Food and beverage,YES
+TypedepastaPenne,Food and beverage,Shopping,NO
+PastaChickenAlfredo,Food and beverage,Food and beverage,YES
+CopaVino,Food and beverage,Food and beverage,YES
+CocaCola,Food and beverage,Food and beverage,YES
+CalamarAndaluza,Food and beverage,Food and beverage,YES
+PatatasBravas,Food and beverage,Food and beverage,YES
+PanAlioliAceitunas,Food and beverage,Food and beverage,YES
+CO-OPWHOLEMERLLORF,Groceries,Groceries,YES
+CO-OPSOFTCHSE,Groceries,Shopping,NO
+COTICUBEDBEEF,Groceries,Food and beverage,NO
+CPRASPEERRIESPUNN,Groceries,Groceries,YES
+GOAHEADCRISPYFRUI,Groceries,Food and beverage,NO
+CPBBY.JERSEYROYALS,Groceries,Food and beverage,NO
+NAPTOMPASSATR,Groceries,Groceries,YES
+CD-OPBAGUETTES,Groceries,Food and beverage,NO
+NAPTOMPASSATA,Groceries,Groceries,YES
+ParcelPost,Utilities,Transportation,NO
+STEAMRICE,Food and beverage,Food and beverage,YES
+MINARALWATER,Food and beverage,Food and beverage,YES
+GREENPEPBBQHALF,Food and beverage,Food and beverage,YES
+DALTADKA,Food and beverage,Food and beverage,YES
+SignatureMC,Food and beverage,Food and beverage,YES
+StrawberryMF,Food and beverage,Food and beverage,YES
+Hot,Food and beverage,Food and beverage,YES
+($4.75each),Food and beverage,Groceries,NO
+CafeLattex2,Food and beverage,Food and beverage,YES
+FreshSqueezedOrangeJuice,Food and beverage,Food and beverage,YES
+Hot,Food and beverage,Food and beverage,YES
+CafeLatte,Food and beverage,Food and beverage,YES
+($8.00each),Food and beverage,Groceries,NO
+SignatureMCx3,Food and beverage,Food and beverage,YES
+3-ENTREEPLATE,Food and beverage,Food and beverage,YES
+CHOWMEIN-1/2,Food and beverage,Food and beverage,YES
+CHOWMEIN-1/2,Food and beverage,Food and beverage,YES
+KUNGPAOCKN,Food and beverage,Food and beverage,YES
+CHEESERANGOONS,Food and beverage,Food and beverage,YES
+ORANGECKN,Food and beverage,Food and beverage,YES
+BAGEL,Food and beverage,Groceries,NO
+W/LOX&CC,Food and beverage,Food and beverage,YES
+112Oz.Coffee,Food and beverage,Food and beverage,YES
+COATS,Shopping,Shopping,YES
+COATS,Shopping,Shopping,YES
+COATS,Shopping,Shopping,YES
+COATS,Shopping,Shopping,YES
+COATS,Shopping,Shopping,YES
+OPENFOOD,Food and beverage,Food and beverage,YES
+OliveMarinateConPane,Food and beverage,Food and beverage,YES
+TagliatellePollo,Food and beverage,Food and beverage,YES
+CannelloniAllaCarna,Food and beverage,Groceries,NO
+GigantiRicottaErbette,Food and beverage,Food and beverage,YES
+PolloSalsaDiCrema,Food and beverage,Food and beverage,YES
+TiramisuPickMeUp,Food and beverage,Food and beverage,YES
+GelatiESorbetti,Food and beverage,Shopping,NO
+7.PinotGrigioDelVenet,Food and beverage,Food and beverage,YES
+BeefeaterGin,Food and beverage,Food and beverage,YES
+DIETT1,Food and beverage,Food and beverage,YES
+CLASSICT1,Food and beverage,Food and beverage,YES
+NDC:ADULT,Other,Food and beverage,NO
+APP-SEAREDAHI,Food and beverage,Food and beverage,YES
+FISHANDCHIPS,Food and beverage,Food and beverage,YES
+**SPICYCOLESLAW**,Food and beverage,Food and beverage,YES
+*CLAMCHOWDER*3.00EA,Food and beverage,Food and beverage,YES
+FISHTACOS,Food and beverage,Food and beverage,YES
+Tiramisu,Food and beverage,Food and beverage,YES
+GreatWhite,Food and beverage,Shopping,NO

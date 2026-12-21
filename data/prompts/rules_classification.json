@@ -1,0 +1,50 @@
+{
+  "rules": [
+    {
+      "id": "R1",
+      "name": "Unidentifiable strings",
+      "description": "If the item name is an internal code, abbreviation, random character sequence, or cannot be interpreted as a real product/service, assign Other. Do not infer a category from fragments."
+    },
+    {
+      "id": "R2",
+      "name": "Personal-care and health priority over Shopping",
+      "description": "Any grooming, hygiene, dental, pharmacy, skincare, wellness, or baby care product (incl. diapers/wipes) -> Health, Wellness and Personal Care. Household cleaning products (dish soap, floor cleaner, laundry detergent) are NOT personal care -> Shopping."
+    },
+    
+    {
+      "id": "R3",
+      "name": "Fuel and transport charges",
+      "description": "Fuel and transport charges -> Transportation, but only when the item name unambiguously names fuel or a transport service/part (e.g. \"Diesel\", \"Unleaded 95\", \"Grab Bike Fare\", \"Parking Fee\", \"Oil Change\"). Vehicle repair, maintenance, inspection, car wash, labor at auto shops, vehicle parts, car electronics/audio also fall here. Do not generate bare ambiguous tokens like \"Regular\" on their own -> always spell out what is regular (e.g. \"Regular Unleaded\", \"Regular Coffee\", \"Regular Fries\") so the category is unambiguous without needing any other item for context."
+    },
+    {
+      "id": "R4",
+      "name": "Groceries vs Food and beverage (naming style)",
+      "description": "Depends on how the name is WRITTEN, not where purchased: menu-style name (abbreviated, no full brand/retail format, e.g. \"Coke\", \"House Wine\") -> Food and beverage. Retail-style name (full product name, brand + volume/pack format, e.g. \"Coca-Cola 330ml Can\", \"AQUA 600ML\") -> Groceries. Same principle applies to non-drink food items with no clear indication of being prepared/served."
+    },
+    {
+      "id": "R5",
+      "name": "Each item name must be self-contained",
+      "description": "Every item name must be classifiable on its own, without relying on other items from the same (real or imagined) receipt for context. Do not generate short generic tokens (e.g. \"Regular\", \"Small\", \"Combo\") that only make sense next to sibling items; always include enough detail in the item name itself (product/service noun) to resolve the category unambiguously."
+    },
+    {
+      "id": "R6",
+      "name": "Specific over generic",
+      "description": "If undecided between a specific category and a broad one (Shopping or Other), choose the specific category. Other is a last resort (only via R1 or R9)."
+    },
+    {
+      "id": "R7",
+      "name": "Books/stationery vs games/newspapers",
+      "description": "Books and stationery -> Education (including fiction/novels, office supplies like paper clips/glue/pens). Newspapers and magazines -> Entertainment. All games (software, discs, digital codes) and gaming hardware -> Entertainment. Toys -> Shopping."
+    },
+    {
+      "id": "R8",
+      "name": "Packaging and disposable serving items",
+      "description": "Bags, containers, disposable utensils/plates that merely accompany a purchase -> Shopping, not Food and beverage, not Other."
+    },
+    {
+      "id": "R9",
+      "name": "Fees, taxes, and deposits",
+      "description": "If the charge type is identifiable, assign by nature: bank/loan/insurance/card fees and prepaid or contactless payment cards -> Financial; down payments (DP, DP.ORDER) -> Financial; recurring utility charges and parcel/postal delivery fees -> Utilities; transport/fuel charges, vehicle maintenance facility fees, rental loss/damage waivers -> Transportation. If the charge type is unclear, assign Other."
+    }
+  ]
+}

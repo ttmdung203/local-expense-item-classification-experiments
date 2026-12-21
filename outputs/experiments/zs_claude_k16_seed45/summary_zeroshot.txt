@@ -1,0 +1,33 @@
+============================================================
+claude-sonnet-5 (claude) — 16-shot, NO training on EICD
+============================================================
+[CONFIG] rules_file=rules_classification.json k=16 fewshot_seed=42 test=2622 ms_per_item=1202.62
+  INVALID answers (not mappable to a category, scored as wrong): 1
+[OVERALL ACCURACY]
+  accuracy    : 0.7990
+  macro F1    : 0.4645
+  weighted F1 : 0.8236
+  macro F1 (9 categories, test support > 0)   : 0.6193
+[CLASSIFICATION REPORT]
+                                    precision    recall  f1-score   support
+
+                 Food and beverage       0.96      0.82      0.89      1860
+                         Groceries       0.63      0.76      0.69       409
+                    Transportation       0.86      0.66      0.75        38
+                          Shopping       0.83      0.63      0.72       165
+                     Entertainment       0.45      0.71      0.56         7
+Health, Wellness and Personal Care       0.73      0.90      0.81        51
+                           Housing       0.00      0.00      0.00         0
+                         Utilities       0.67      0.67      0.67         6
+                         Education       0.00      0.00      0.00         0
+                            Travel       0.00      0.00      0.00         0
+                         Financial       0.07      1.00      0.13         1
+                             Other       0.24      0.78      0.37        85
+
+                         micro avg       0.80      0.80      0.80      2622
+                         macro avg       0.45      0.58      0.46      2622
+                      weighted avg       0.87      0.80      0.82      2622
+
+[SEEN vs UNSEEN ITEM NAMES (relative to train_sub)]
+  seen  : n=  362  acc=0.8619  macro F1 (classes with support, k=6)=0.7574
+  unseen: n= 2260  acc=0.7889  macro F1 (classes with support, k=9)=0.6176

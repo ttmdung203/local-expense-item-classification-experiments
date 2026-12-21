@@ -1,0 +1,43 @@
+model,n_seeds,metric,point,ci_low,ci_high
+final_bert-base-uncased,5,acc,0.7677,0.7545,0.782
+final_bert-base-uncased,5,macro_f1_9,0.3782,0.3338,0.4165
+final_bert-base-uncased,5,weighted_f1,0.7564,0.7412,0.7722
+final_deberta-v3-base,5,acc,0.76,0.7459,0.7739
+final_deberta-v3-base,5,macro_f1_9,0.2853,0.2666,0.3028
+final_deberta-v3-base,5,weighted_f1,0.747,0.7319,0.762
+final_deberta-v3-base_cw,5,acc,0.6873,0.6722,0.7031
+final_deberta-v3-base_cw,5,macro_f1_9,0.372,0.319,0.4162
+final_deberta-v3-base_cw,5,weighted_f1,0.7072,0.6927,0.7216
+final_distilbert-base-uncased,5,acc,0.7685,0.7545,0.7831
+final_distilbert-base-uncased,5,macro_f1_9,0.3804,0.3313,0.424
+final_distilbert-base-uncased,5,weighted_f1,0.7591,0.7431,0.7746
+final_pgkd_bert,5,acc,0.7603,0.7468,0.7742
+final_pgkd_bert,5,macro_f1_9,0.4139,0.355,0.4602
+final_pgkd_bert,5,weighted_f1,0.7538,0.7388,0.769
+final_qwen0.5B,5,acc,0.7634,0.7506,0.7766
+final_qwen0.5B,5,macro_f1_9,0.3459,0.3016,0.3789
+final_qwen0.5B,5,weighted_f1,0.7419,0.7272,0.7566
+final_qwen1.5B,5,acc,0.8196,0.8076,0.8316
+final_qwen1.5B,5,macro_f1_9,0.5033,0.4359,0.5453
+final_qwen1.5B,5,weighted_f1,0.8126,0.7993,0.8253
+final_tfidf | linsvc,1,acc,0.7895,0.7742,0.8047
+final_tfidf | linsvc,1,macro_f1_9,0.4235,0.3414,0.493
+final_tfidf | linsvc,1,weighted_f1,0.7632,0.7446,0.7818
+final_tfidf | logreg,1,acc,0.7822,0.7666,0.7975
+final_tfidf | logreg,1,macro_f1_9,0.4551,0.361,0.5174
+final_tfidf | logreg,1,weighted_f1,0.7638,0.7456,0.7809
+zs_claude_k16,5,acc,0.8014,0.7879,0.8151
+zs_claude_k16,5,macro_f1_9,0.6143,0.5413,0.6681
+zs_claude_k16,5,weighted_f1,0.825,0.8134,0.8369
+zs_qwen0.5B_k0,1,acc,0.6941,0.6773,0.7109
+zs_qwen0.5B_k0,1,macro_f1_9,0.1938,0.1692,0.2166
+zs_qwen0.5B_k0,1,weighted_f1,0.6531,0.6326,0.6726
+zs_qwen0.5B_k16,5,acc,0.642,0.6272,0.6564
+zs_qwen0.5B_k16,5,macro_f1_9,0.2064,0.1757,0.2386
+zs_qwen0.5B_k16,5,weighted_f1,0.6266,0.6096,0.6441
+zs_qwen1.5B_k0,1,acc,0.664,0.6461,0.6819
+zs_qwen1.5B_k0,1,macro_f1_9,0.276,0.2417,0.307
+zs_qwen1.5B_k0,1,weighted_f1,0.6838,0.6661,0.7012
+zs_qwen1.5B_k16,5,acc,0.7013,0.6869,0.7162
+zs_qwen1.5B_k16,5,macro_f1_9,0.2979,0.2706,0.3228
+zs_qwen1.5B_k16,5,weighted_f1,0.7041,0.6878,0.72

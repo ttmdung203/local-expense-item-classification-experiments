@@ -1,0 +1,60 @@
+{
+  "best_checkpoint": "./sweep_deberta-v3-base_lr5e-5/_ckpt/checkpoint-2225",
+  "per_epoch": [
+    {
+      "eval_loss": 1.0463,
+      "eval_accuracy": 0.5438,
+      "eval_macro_f1": 0.1248,
+      "eval_weighted_f1": 0.5887,
+      "eval_runtime": 3.1291,
+      "eval_samples_per_second": 357.29,
+      "eval_steps_per_second": 22.371,
+      "epoch": 1.0,
+      "step": 445
+    },
+    {
+      "eval_loss": 0.8293,
+      "eval_accuracy": 0.7379,
+      "eval_macro_f1": 0.182,
+      "eval_weighted_f1": 0.6958,
+      "eval_runtime": 3.1126,
+      "eval_samples_per_second": 359.186,
+      "eval_steps_per_second": 22.489,
+      "epoch": 2.0,
+      "step": 890
+    },
+    {
+      "eval_loss": 0.8057,
+      "eval_accuracy": 0.7424,
+      "eval_macro_f1": 0.2016,
+      "eval_weighted_f1": 0.7212,
+      "eval_runtime": 3.1379,
+      "eval_samples_per_second": 356.289,
+      "eval_steps_per_second": 22.308,
+      "epoch": 3.0,
+      "step": 1335
+    },
+    {
+      "eval_loss": 0.8048,
+      "eval_accuracy": 0.7549,
+      "eval_macro_f1": 0.2548,
+      "eval_weighted_f1": 0.7478,
+      "eval_runtime": 3.1105,
+      "eval_samples_per_second": 359.429,
+      "eval_steps_per_second": 22.505,
+      "epoch": 4.0,
+      "step": 1780
+    },
+    {
+      "eval_loss": 0.9162,
+      "eval_accuracy": 0.7612,
+      "eval_macro_f1": 0.2796,
+      "eval_weighted_f1": 0.7531,
+      "eval_runtime": 3.1029,
+      "eval_samples_per_second": 360.313,
+      "eval_steps_per_second": 22.56,
+      "epoch": 5.0,
+      "step": 2225
+    }
+  ]
+}

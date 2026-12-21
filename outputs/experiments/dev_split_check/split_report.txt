@@ -1,0 +1,20 @@
+seed=42 dev_ratio=0.15 n_splits=7
+train(original)=8235 train_sub=7117 dev=1118 (13.6%) test=2622
+unique names in train: 6385; names with >1 label: 0
+
+Category                              train    sub   dev devNames  test testSeen%
+Food and beverage                      5826   5028   798      656  1860      18.2
+Groceries                              1096    942   154      122   409       9.8
+Transportation                          165    145    20       19    38      21.1
+Shopping                                590    513    77       59   165       5.5
+Entertainment                            42     36     6        5     7       0.0
+Health, Wellness and Personal Care      172    152    20       15    51       5.9
+Housing                                   0      0     0        0     0       nan
+Utilities                                18     17     1        1     6      16.7
+Education                                22     21     1        1     0       nan
+Travel                                    0      0     0        0     0       nan
+Financial                                20     16     4        3     1       0.0
+Other                                   284    247    37       31    85       7.1
+
+TEST items whose normalised name appears in train: 405/2622 = 15.4%
+TEST unseen items: 2217

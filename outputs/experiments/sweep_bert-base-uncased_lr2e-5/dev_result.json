@@ -1,0 +1,20 @@
+{
+  "checkpoint": "bert-base-uncased",
+  "method": "full",
+  "seed": 42,
+  "lr": 2e-05,
+  "selection_metric": "macro_f1",
+  "train_file": "dev_split_s42/train_sub.jsonl",
+  "dev_file": "dev_split_s42/dev.jsonl",
+  "best_dev": {
+    "eval_loss": 1.0221,
+    "eval_accuracy": 0.7531,
+    "eval_macro_f1": 0.2626,
+    "eval_weighted_f1": 0.7431,
+    "eval_runtime": 1.4484,
+    "eval_samples_per_second": 771.91,
+    "eval_steps_per_second": 48.331,
+    "epoch": 5.0
+  },
+  "train_seconds": 582.6
+}

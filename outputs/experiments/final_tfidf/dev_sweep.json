@@ -1,0 +1,170 @@
+[
+  {
+    "model": "logreg",
+    "C": 0.1,
+    "class_weight": null,
+    "dev_macro_f1": 0.0833,
+    "dev_acc": 0.7138
+  },
+  {
+    "model": "logreg",
+    "C": 0.1,
+    "class_weight": "balanced",
+    "dev_macro_f1": 0.4738,
+    "dev_acc": 0.6655
+  },
+  {
+    "model": "logreg",
+    "C": 0.3,
+    "class_weight": null,
+    "dev_macro_f1": 0.1045,
+    "dev_acc": 0.7227
+  },
+  {
+    "model": "logreg",
+    "C": 0.3,
+    "class_weight": "balanced",
+    "dev_macro_f1": 0.5026,
+    "dev_acc": 0.6914
+  },
+  {
+    "model": "logreg",
+    "C": 1,
+    "class_weight": null,
+    "dev_macro_f1": 0.1639,
+    "dev_acc": 0.7388
+  },
+  {
+    "model": "logreg",
+    "C": 1,
+    "class_weight": "balanced",
+    "dev_macro_f1": 0.5207,
+    "dev_acc": 0.7397
+  },
+  {
+    "model": "logreg",
+    "C": 3,
+    "class_weight": null,
+    "dev_macro_f1": 0.2406,
+    "dev_acc": 0.7639
+  },
+  {
+    "model": "logreg",
+    "C": 3,
+    "class_weight": "balanced",
+    "dev_macro_f1": 0.5304,
+    "dev_acc": 0.7746
+  },
+  {
+    "model": "logreg",
+    "C": 10,
+    "class_weight": null,
+    "dev_macro_f1": 0.3704,
+    "dev_acc": 0.7835
+  },
+  {
+    "model": "logreg",
+    "C": 10,
+    "class_weight": "balanced",
+    "dev_macro_f1": 0.5467,
+    "dev_acc": 0.7952
+  },
+  {
+    "model": "logreg",
+    "C": 30,
+    "class_weight": null,
+    "dev_macro_f1": 0.445,
+    "dev_acc": 0.788
+  },
+  {
+    "model": "logreg",
+    "C": 30,
+    "class_weight": "balanced",
+    "dev_macro_f1": 0.5477,
+    "dev_acc": 0.7987
+  },
+  {
+    "model": "linsvc",
+    "C": 0.1,
+    "class_weight": null,
+    "dev_macro_f1": 0.1604,
+    "dev_acc": 0.7352
+  },
+  {
+    "model": "linsvc",
+    "C": 0.1,
+    "class_weight": "balanced",
+    "dev_macro_f1": 0.5205,
+    "dev_acc": 0.7809
+  },
+  {
+    "model": "linsvc",
+    "C": 0.3,
+    "class_weight": null,
+    "dev_macro_f1": 0.3507,
+    "dev_acc": 0.7683
+  },
+  {
+    "model": "linsvc",
+    "C": 0.3,
+    "class_weight": "balanced",
+    "dev_macro_f1": 0.5236,
+    "dev_acc": 0.7907
+  },
+  {
+    "model": "linsvc",
+    "C": 1,
+    "class_weight": null,
+    "dev_macro_f1": 0.464,
+    "dev_acc": 0.7943
+  },
+  {
+    "model": "linsvc",
+    "C": 1,
+    "class_weight": "balanced",
+    "dev_macro_f1": 0.5341,
+    "dev_acc": 0.7996
+  },
+  {
+    "model": "linsvc",
+    "C": 3,
+    "class_weight": null,
+    "dev_macro_f1": 0.4776,
+    "dev_acc": 0.7979
+  },
+  {
+    "model": "linsvc",
+    "C": 3,
+    "class_weight": "balanced",
+    "dev_macro_f1": 0.5357,
+    "dev_acc": 0.7943
+  },
+  {
+    "model": "linsvc",
+    "C": 10,
+    "class_weight": null,
+    "dev_macro_f1": 0.5504,
+    "dev_acc": 0.7987
+  },
+  {
+    "model": "linsvc",
+    "C": 10,
+    "class_weight": "balanced",
+    "dev_macro_f1": 0.5476,
+    "dev_acc": 0.797
+  },
+  {
+    "model": "linsvc",
+    "C": 30,
+    "class_weight": null,
+    "dev_macro_f1": 0.5485,
+    "dev_acc": 0.7934
+  },
+  {
+    "model": "linsvc",
+    "C": 30,
+    "class_weight": "balanced",
+    "dev_macro_f1": 0.5471,
+    "dev_acc": 0.7943
+  }
+]

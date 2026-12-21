@@ -1,0 +1,19 @@
+{
+  "checkpoint": "Qwen/Qwen2.5-1.5B",
+  "seed": 42,
+  "lr": 0.0001,
+  "selection_metric": "macro_f1",
+  "train_file": "dev_split_s42/train_sub.jsonl",
+  "dev_file": "dev_split_s42/dev.jsonl",
+  "best_dev": {
+    "eval_loss": 0.7632,
+    "eval_accuracy": 0.8122,
+    "eval_macro_f1": 0.4384,
+    "eval_weighted_f1": 0.8013,
+    "eval_runtime": 16.6532,
+    "eval_samples_per_second": 67.134,
+    "eval_steps_per_second": 4.203,
+    "epoch": 5.0
+  },
+  "train_seconds": 1422.6
+}

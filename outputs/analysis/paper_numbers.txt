@@ -1,0 +1,244 @@
+seen reference: data/dev_split_s42/train_sub.jsonl (7117 rows, the training subset)
+
+[0] DATA CHECK
+test N = 2622; categories K = 12; with test support = 9
+seen = 362 (13.8%), unseen = 2260 (86.2%)   <- paper: 362 (13.8%) / 2,260 (86.2%)
+TF-IDF classifiers found: ['TF-IDF | linsvc', 'TF-IDF | logreg']; used in paired table: TF-IDF | logreg
+
+[1] table_main_results  (mean±SD over runs; CI = bootstrap 95% CI of Macro-F1(9) run-mean)
+model                         n      Accuracy   Weighted F1   Macro-F1(9)           95% CI  Macro-F1(12)
+TF-IDF | linsvc               1         0.789         0.763         0.424   [0.341, 0.493]         0.318
+TF-IDF | logreg               1         0.782         0.764         0.455   [0.361, 0.517]         0.341
+DistilBERT                    5   0.768±0.010   0.759±0.009   0.380±0.019   [0.331, 0.424]   0.285±0.015
+BERT-base                     5   0.768±0.007   0.756±0.006   0.378±0.017   [0.334, 0.417]   0.284±0.013
+PGKD (BERT-base)              5   0.760±0.010   0.754±0.005   0.414±0.024   [0.355, 0.460]   0.310±0.018
+DeBERTa-v3-base               5   0.760±0.004   0.747±0.005   0.285±0.012   [0.267, 0.303]   0.214±0.009
+DeBERTa-v3-base (cw)          5   0.687±0.008   0.707±0.006   0.372±0.042   [0.319, 0.416]   0.279±0.032
+Qwen2.5-0.5B LoRA             5   0.763±0.028   0.742±0.046   0.346±0.115   [0.302, 0.379]   0.259±0.086
+Qwen2.5-1.5B LoRA             5   0.820±0.004   0.813±0.007   0.503±0.010   [0.436, 0.545]   0.377±0.008
+Qwen0.5B-Instruct 0-shot      1         0.694         0.653         0.194   [0.169, 0.217]         0.145
+Qwen0.5B-Instruct 16-shot     5   0.642±0.045   0.627±0.024   0.206±0.013   [0.176, 0.239]   0.155±0.010
+Qwen1.5B-Instruct 0-shot      1         0.664         0.684         0.276   [0.242, 0.307]         0.207
+Qwen1.5B-Instruct 16-shot     5   0.701±0.031   0.704±0.017   0.298±0.029   [0.271, 0.323]   0.223±0.022
+Claude 16-shot                5   0.801±0.002   0.825±0.002   0.614±0.017   [0.541, 0.668]   0.461±0.013
+  accuracy CI:
+    TF-IDF | linsvc              [0.774, 0.805]
+    TF-IDF | logreg              [0.767, 0.797]
+    DistilBERT                   [0.754, 0.783]
+    BERT-base                    [0.754, 0.782]
+    PGKD (BERT-base)             [0.747, 0.774]
+    DeBERTa-v3-base              [0.746, 0.774]
+    DeBERTa-v3-base (cw)         [0.672, 0.703]
+    Qwen2.5-0.5B LoRA            [0.751, 0.777]
+    Qwen2.5-1.5B LoRA            [0.808, 0.832]
+    Qwen0.5B-Instruct 0-shot     [0.677, 0.711]
+    Qwen0.5B-Instruct 16-shot    [0.627, 0.656]
+    Qwen1.5B-Instruct 0-shot     [0.646, 0.682]
+    Qwen1.5B-Instruct 16-shot    [0.687, 0.716]
+    Claude 16-shot               [0.788, 0.815]
+
+[2] table_paired_bootstrap  (Delta = first minus second; B=2000; Holm over m=9 per metric; p = 0 means p < 1/B = 0.0005)
+  Accuracy
+    model                        compared with                Delta             95% CI   p_raw  p_Holm
+    Qwen2.5-1.5B LoRA            TF-IDF | logreg            +0.037   [+0.024, +0.050]  0.0000  0.0000
+    Qwen2.5-1.5B LoRA            TF-IDF | linsvc            +0.030   [+0.017, +0.043]  0.0000  0.0000
+    Qwen2.5-1.5B LoRA            DistilBERT                 +0.051   [+0.039, +0.062]  0.0000  0.0000
+    Qwen2.5-1.5B LoRA            BERT-base                  +0.052   [+0.041, +0.063]  0.0000  0.0000
+    Qwen2.5-1.5B LoRA            PGKD (BERT-base)           +0.059   [+0.048, +0.070]  0.0000  0.0000
+    Qwen2.5-1.5B LoRA            DeBERTa-v3-base (cw)       +0.132   [+0.118, +0.147]  0.0000  0.0000
+    Qwen2.5-1.5B LoRA            Qwen2.5-0.5B LoRA          +0.056   [+0.047, +0.065]  0.0000  0.0000
+    Qwen2.5-1.5B LoRA            Qwen1.5B-Instruct 16-shot  +0.118   [+0.105, +0.131]  0.0000  0.0000
+    Qwen2.5-1.5B LoRA            Claude 16-shot             +0.018   [+0.003, +0.033]  0.0080  0.0080
+  Macro-F1(9)
+    model                        compared with                Delta             95% CI   p_raw  p_Holm
+    Qwen2.5-1.5B LoRA            TF-IDF | logreg            +0.048   [+0.001, +0.103]  0.0440  0.0440
+    Qwen2.5-1.5B LoRA            TF-IDF | linsvc            +0.080   [+0.027, +0.140]  0.0020  0.0040
+    Qwen2.5-1.5B LoRA            DistilBERT                 +0.123   [+0.067, +0.171]  0.0000  0.0000
+    Qwen2.5-1.5B LoRA            BERT-base                  +0.125   [+0.077, +0.166]  0.0000  0.0000
+    Qwen2.5-1.5B LoRA            PGKD (BERT-base)           +0.089   [+0.050, +0.128]  0.0000  0.0000
+    Qwen2.5-1.5B LoRA            DeBERTa-v3-base (cw)       +0.131   [+0.092, +0.167]  0.0000  0.0000
+    Qwen2.5-1.5B LoRA            Qwen2.5-0.5B LoRA          +0.157   [+0.115, +0.186]  0.0000  0.0000
+    Qwen2.5-1.5B LoRA            Qwen1.5B-Instruct 16-shot  +0.205   [+0.145, +0.247]  0.0000  0.0000
+    Qwen2.5-1.5B LoRA            Claude 16-shot             -0.111   [-0.170, -0.059]  0.0000  0.0000
+  extra: Qwen2.5-1.5B LoRA minus Qwen1.5B-Instruct 0-shot, Macro-F1(9): +0.227 [+0.163, +0.273] p=0.0000
+  extra: Qwen2.5-0.5B LoRA minus Qwen0.5B-Instruct 0-shot, Macro-F1(9): +0.152 [+0.101, +0.191] p=0.0000
+
+[3] PGKD minus BERT-base (paired bootstrap, raw p, not Holm-adjusted)
+  acc          -0.007 [-0.014, -0.001] p=0.0210
+  macro_f1_9   +0.036 [+0.007, +0.060] p=0.0120
+
+[3b] TF-IDF minus fine-tuned encoder (paired bootstrap; Holm over m=6 per metric)
+  Accuracy
+    model                        compared with                Delta             95% CI   p_raw  p_Holm
+    TF-IDF | logreg              DistilBERT                 +0.014   [+0.001, +0.026]  0.0370  0.0540
+    TF-IDF | logreg              BERT-base                  +0.014   [+0.002, +0.027]  0.0270  0.0540
+    TF-IDF | logreg              DeBERTa-v3-base (cw)       +0.095   [+0.077, +0.113]  0.0000  0.0000
+    TF-IDF | linsvc              DistilBERT                 +0.021   [+0.009, +0.034]  0.0010  0.0040
+    TF-IDF | linsvc              BERT-base                  +0.022   [+0.010, +0.034]  0.0020  0.0060
+    TF-IDF | linsvc              DeBERTa-v3-base (cw)       +0.102   [+0.084, +0.121]  0.0000  0.0000
+  Macro-F1(9)
+    model                        compared with                Delta             95% CI   p_raw  p_Holm
+    TF-IDF | logreg              DistilBERT                 +0.075   [+0.009, +0.123]  0.0170  0.0680
+    TF-IDF | logreg              BERT-base                  +0.077   [+0.013, +0.125]  0.0060  0.0300
+    TF-IDF | logreg              DeBERTa-v3-base (cw)       +0.083   [+0.024, +0.133]  0.0030  0.0180
+    TF-IDF | linsvc              DistilBERT                 +0.043   [-0.009, +0.095]  0.1310  0.1400
+    TF-IDF | linsvc              BERT-base                  +0.045   [-0.003, +0.090]  0.0700  0.1400
+    TF-IDF | linsvc              DeBERTa-v3-base (cw)       +0.052   [+0.006, +0.092]  0.0230  0.0690
+
+[4] table_seen_unseen  (mean over runs from predictions; last two columns = summary files, cross-check)
+model                         seen acc  seen MF1  unseen acc  unseen MF1  gap MF1  summ unseenMF1  summ seen n
+TF-IDF | linsvc                  1.000     1.000       0.756       0.356    0.644           0.356          362
+TF-IDF | logreg                  0.997     0.997       0.748       0.400    0.597           0.400          362
+DistilBERT                       0.996     0.853       0.732       0.344    0.509           0.344          362
+BERT-base                        0.998     0.897       0.731       0.333    0.564           0.333          362
+PGKD (BERT-base)                 0.994     0.958       0.723       0.364    0.594           0.364          362
+DeBERTa-v3-base                  0.943     0.692       0.731       0.262    0.430           0.262          362
+DeBERTa-v3-base (cw)             0.822     0.734       0.666       0.337    0.398           0.337          362
+Qwen2.5-0.5B LoRA                0.943     0.779       0.735       0.316    0.463           0.316          362
+Qwen2.5-1.5B LoRA                0.994     0.988       0.792       0.462    0.526           0.462          362
+Qwen0.5B-Instruct 0-shot         0.804     0.202       0.677       0.198    0.003           0.198          362
+Qwen0.5B-Instruct 16-shot        0.723     0.239       0.629       0.211    0.028           0.211          362
+Qwen1.5B-Instruct 0-shot         0.738     0.363       0.652       0.280    0.083           0.280          362
+Qwen1.5B-Instruct 16-shot        0.807     0.403       0.684       0.291    0.112           0.290          362
+Claude 16-shot                   0.857     0.771       0.792       0.607    0.164           0.607          362
+
+[5] table_per_category_f1  (mean F1 over runs, categories with test support)
+model                        Food and b  Groceries Transporta   Shopping Entertainm Health, We  Utilities  Financial      Other
+(test support)                     1860        409         38        165          7         51          6          1         85
+TF-IDF | linsvc                    0.88       0.56       0.58       0.45       0.44       0.33       0.29       0.00       0.28
+TF-IDF | logreg                    0.87       0.57       0.52       0.48       0.44       0.37       0.50       0.00       0.34
+DistilBERT                         0.87       0.53       0.52       0.49       0.32       0.30       0.04       0.00       0.34
+BERT-base                          0.87       0.51       0.50       0.52       0.24       0.31       0.10       0.00       0.36
+PGKD (BERT-base)                   0.87       0.51       0.52       0.50       0.27       0.43       0.28       0.00       0.33
+DeBERTa-v3-base                    0.88       0.50       0.34       0.48       0.00       0.05       0.00       0.00       0.33
+DeBERTa-v3-base (cw)               0.81       0.51       0.43       0.47       0.43       0.16       0.16       0.00       0.38
+Qwen2.5-0.5B LoRA                  0.87       0.49       0.41       0.41       0.16       0.24       0.26       0.00       0.26
+Qwen2.5-1.5B LoRA                  0.90       0.65       0.61       0.62       0.55       0.37       0.46       0.00       0.38
+Qwen0.5B-Instruct 0-shot           0.83       0.30       0.23       0.03       0.00       0.10       0.00       0.00       0.24
+Qwen0.5B-Instruct 16-shot          0.80       0.26       0.13       0.08       0.14       0.13       0.00       0.11       0.20
+Qwen1.5B-Instruct 0-shot           0.83       0.45       0.33       0.16       0.17       0.37       0.00       0.00       0.17
+Qwen1.5B-Instruct 16-shot          0.85       0.44       0.28       0.24       0.12       0.48       0.06       0.02       0.20
+Claude 16-shot                     0.89       0.70       0.75       0.72       0.51       0.81       0.61       0.16       0.38
+  SD DistilBERT               0.01 0.03 0.04 0.03 0.08 0.08 0.10 0.00 0.02
+  SD BERT-base                0.00 0.02 0.04 0.03 0.10 0.06 0.14 0.00 0.03
+  SD PGKD (BERT-base)         0.01 0.02 0.05 0.02 0.12 0.05 0.18 0.00 0.04
+  SD DeBERTa-v3-base          0.01 0.03 0.05 0.02 0.00 0.04 0.00 0.00 0.03
+  SD DeBERTa-v3-base (cw)     0.01 0.00 0.05 0.03 0.20 0.07 0.15 0.00 0.06
+  SD Qwen2.5-0.5B LoRA        0.02 0.10 0.23 0.14 0.16 0.17 0.16 0.00 0.15
+  SD Qwen2.5-1.5B LoRA        0.00 0.01 0.02 0.03 0.12 0.16 0.09 0.00 0.05
+  SD Qwen0.5B-Instruct 16-sho 0.04 0.07 0.03 0.09 0.03 0.03 0.00 0.04 0.05
+  SD Qwen1.5B-Instruct 16-sho 0.02 0.05 0.04 0.09 0.02 0.04 0.06 0.01 0.04
+  SD Claude 16-shot           0.00 0.01 0.02 0.01 0.07 0.01 0.10 0.03 0.01
+
+[6] Appendix B: per-run results
+model                        run                                   acc    wF1  MF1(9)  MF1(12)  unseenMF1
+TF-IDF | linsvc              final_tfidf                         0.789  0.763   0.424    0.318      0.356
+TF-IDF | logreg              final_tfidf                         0.782  0.764   0.455    0.341      0.400
+DistilBERT                   final_distilbert-base-uncased_seed  0.779  0.770   0.401    0.301      0.371
+DistilBERT                   final_distilbert-base-uncased_seed  0.752  0.746   0.367    0.275      0.336
+DistilBERT                   final_distilbert-base-uncased_seed  0.772  0.760   0.357    0.268      0.325
+DistilBERT                   final_distilbert-base-uncased_seed  0.772  0.764   0.378    0.284      0.349
+DistilBERT                   final_distilbert-base-uncased_seed  0.768  0.756   0.398    0.299      0.341
+                             range Macro-F1(9)                  0.357 to 0.401
+BERT-base                    final_bert-base-uncased_seed42      0.772  0.761   0.396    0.297      0.330
+BERT-base                    final_bert-base-uncased_seed44      0.771  0.761   0.367    0.275      0.333
+BERT-base                    final_bert-base-uncased_seed45      0.768  0.755   0.383    0.287      0.350
+BERT-base                    final_bert-base-uncased_seed46      0.773  0.760   0.391    0.293      0.334
+BERT-base                    final_bert-base-uncased_seed47      0.755  0.746   0.354    0.266      0.320
+                             range Macro-F1(9)                  0.354 to 0.396
+PGKD (BERT-base)             final_pgkd_bert_seed42              0.775  0.761   0.388    0.291      0.327
+PGKD (BERT-base)             final_pgkd_bert_seed44              0.765  0.753   0.407    0.305      0.344
+PGKD (BERT-base)             final_pgkd_bert_seed45              0.756  0.748   0.420    0.315      0.370
+PGKD (BERT-base)             final_pgkd_bert_seed46              0.757  0.751   0.452    0.339      0.403
+PGKD (BERT-base)             final_pgkd_bert_seed47              0.749  0.755   0.403    0.302      0.375
+                             range Macro-F1(9)                  0.388 to 0.452
+DeBERTa-v3-base              final_deberta-v3-base_seed42        0.763  0.752   0.285    0.214      0.258
+DeBERTa-v3-base              final_deberta-v3-base_seed44        0.760  0.740   0.276    0.207      0.258
+DeBERTa-v3-base              final_deberta-v3-base_seed45        0.753  0.746   0.300    0.225      0.274
+DeBERTa-v3-base              final_deberta-v3-base_seed46        0.764  0.749   0.294    0.221      0.271
+DeBERTa-v3-base              final_deberta-v3-base_seed47        0.760  0.747   0.271    0.203      0.250
+                             range Macro-F1(9)                  0.271 to 0.300
+DeBERTa-v3-base (cw)         final_deberta-v3-base_cw_seed42     0.690  0.710   0.374    0.280      0.328
+DeBERTa-v3-base (cw)         final_deberta-v3-base_cw_seed44     0.694  0.710   0.321    0.241      0.305
+DeBERTa-v3-base (cw)         final_deberta-v3-base_cw_seed45     0.690  0.712   0.423    0.317      0.376
+DeBERTa-v3-base (cw)         final_deberta-v3-base_cw_seed46     0.673  0.696   0.340    0.255      0.319
+DeBERTa-v3-base (cw)         final_deberta-v3-base_cw_seed47     0.690  0.709   0.403    0.302      0.355
+                             range Macro-F1(9)                  0.321 to 0.423
+Qwen2.5-0.5B LoRA            final_qwen0.5B_seed42               0.776  0.743   0.395    0.296      0.349
+Qwen2.5-0.5B LoRA            final_qwen0.5B_seed44               0.748  0.732   0.322    0.242      0.304
+Qwen2.5-0.5B LoRA            final_qwen0.5B_seed45               0.785  0.781   0.432    0.324      0.390
+Qwen2.5-0.5B LoRA            final_qwen0.5B_seed46               0.721  0.670   0.155    0.117      0.150
+Qwen2.5-0.5B LoRA            final_qwen0.5B_seed47               0.787  0.784   0.425    0.319      0.386
+                             range Macro-F1(9)                  0.155 to 0.432
+Qwen2.5-1.5B LoRA            final_qwen1.5B_seed42               0.824  0.819   0.517    0.387      0.473
+Qwen2.5-1.5B LoRA            final_qwen1.5B_seed44               0.823  0.820   0.511    0.383      0.475
+Qwen2.5-1.5B LoRA            final_qwen1.5B_seed45               0.819  0.807   0.497    0.373      0.450
+Qwen2.5-1.5B LoRA            final_qwen1.5B_seed46               0.819  0.813   0.501    0.376      0.463
+Qwen2.5-1.5B LoRA            final_qwen1.5B_seed47               0.813  0.803   0.491    0.368      0.450
+                             range Macro-F1(9)                  0.491 to 0.517
+Qwen0.5B-Instruct 0-shot     zs_qwen0.5B_k0                      0.694  0.653   0.194    0.145      0.198
+Qwen0.5B-Instruct 16-shot    zs_qwen0.5B_k16                     0.658  0.649   0.222    0.167      0.225
+Qwen0.5B-Instruct 16-shot    zs_qwen0.5B_k16_seed44              0.623  0.622   0.208    0.156      0.210
+Qwen0.5B-Instruct 16-shot    zs_qwen0.5B_k16_seed45              0.642  0.641   0.214    0.160      0.217
+Qwen0.5B-Instruct 16-shot    zs_qwen0.5B_k16_seed46              0.582  0.587   0.200    0.150      0.207
+Qwen0.5B-Instruct 16-shot    zs_qwen0.5B_k16_seed47              0.704  0.634   0.188    0.141      0.197
+                             range Macro-F1(9)                  0.188 to 0.222
+Qwen1.5B-Instruct 0-shot     zs_qwen1.5B_k0                      0.664  0.684   0.276    0.207      0.280
+Qwen1.5B-Instruct 16-shot    zs_qwen1.5B_k16                     0.717  0.729   0.345    0.258      0.338
+Qwen1.5B-Instruct 16-shot    zs_qwen1.5B_k16_seed44              0.723  0.709   0.296    0.222      0.281
+Qwen1.5B-Instruct 16-shot    zs_qwen1.5B_k16_seed45              0.653  0.682   0.296    0.222      0.285
+Qwen1.5B-Instruct 16-shot    zs_qwen1.5B_k16_seed46              0.724  0.697   0.267    0.200      0.264
+Qwen1.5B-Instruct 16-shot    zs_qwen1.5B_k16_seed47              0.689  0.704   0.287    0.215      0.285
+                             range Macro-F1(9)                  0.267 to 0.345
+Claude 16-shot               zs_claude_k16                       0.799  0.823   0.603    0.452      0.587
+Claude 16-shot               zs_claude_k16_seed44                0.804  0.826   0.615    0.461      0.607
+Claude 16-shot               zs_claude_k16_seed45                0.799  0.824   0.619    0.464      0.618
+Claude 16-shot               zs_claude_k16_seed46                0.802  0.826   0.639    0.479      0.636
+Claude 16-shot               zs_claude_k16_seed47                0.803  0.827   0.595    0.447      0.587
+                             range Macro-F1(9)                  0.595 to 0.639
+
+[7] Params, training time, latency (from summary files; median over runs)
+model                          total params    trainable  train h (med)  ms/item med    ms/item min-max
+DistilBERT                       66,962,700   66,962,700           0.10        0.548            0.5-0.6
+BERT-base                       109,491,468  109,491,468           0.16        0.999            1.0-1.0
+PGKD (BERT-base)                          -            -           3.07        1.099            1.1-1.1
+DeBERTa-v3-base                 184,431,372  184,431,372           0.33        2.319            2.3-2.4
+DeBERTa-v3-base (cw)            184,431,372  184,431,372           0.33        2.300            2.3-2.4
+Qwen2.5-0.5B LoRA               496,216,960    2,173,440           0.12        4.539            4.5-4.7
+Qwen2.5-1.5B LoRA             1,548,109,312    4,376,576           0.35       14.531          14.5-15.8
+Qwen0.5B-Instruct 0-shot                  -            -              -      353.650        353.6-353.6
+Qwen0.5B-Instruct 16-shot                 -            -              -      446.500        442.5-477.4
+Qwen1.5B-Instruct 0-shot                  -            -              -     1072.750      1072.8-1072.8
+Qwen1.5B-Instruct 16-shot                 -            -              -     1414.440      1405.0-1481.0
+Claude 16-shot                            -            -              -     1201.400      1152.5-1437.7
+  TF-IDF section 'TF-IDF char(2-5) + logreg': ms/item=0.0008 train_s=3.71
+  TF-IDF section 'TF-IDF char(2-5) + linsvc': ms/item=0.0007 train_s=0.59
+  Speed ratios (prompting ms/item divided by LoRA ms/item, same model size):
+    Qwen1.5B-Instruct 0-shot     / Qwen2.5-1.5B LoRA : median   73.8x   (range over runs 68.0x to 74.2x)
+    Qwen1.5B-Instruct 16-shot    / Qwen2.5-1.5B LoRA : median   97.3x   (range over runs 89.0x to 102.4x)
+    Qwen0.5B-Instruct 0-shot     / Qwen2.5-0.5B LoRA : median   77.9x   (range over runs 75.0x to 78.3x)
+    Qwen0.5B-Instruct 16-shot    / Qwen2.5-0.5B LoRA : median   98.4x   (range over runs 93.8x to 105.7x)
+    Claude 16-shot               / Qwen2.5-1.5B LoRA : median   82.7x   (range over runs 73.0x to 99.4x)
+
+[8] Prompting extras
+  answers outside label set, Qwen0.5B-Instruct 0-shot    : per run [3], mean 3.0
+  answers outside label set, Qwen0.5B-Instruct 16-shot   : per run [18, 28, 14, 13, 15], mean 17.6
+  answers outside label set, Qwen1.5B-Instruct 0-shot    : per run [73], mean 73.0
+  answers outside label set, Qwen1.5B-Instruct 16-shot   : per run [13, 5, 8, 9, 10], mean 9.0
+  answers outside label set, Claude 16-shot              : per run [0, 1, 1, 0, 0], mean 0.4
+  Claude, category Other: precision / recall / #predicted per run: 0.25/0.79/268; 0.26/0.81/261; 0.24/0.78/273; 0.25/0.82/282; 0.25/0.80/273
+    mean precision 0.25, mean recall 0.80, test support 85
+
+[9] Appendix D: PGKD per seed
+  final_pgkd_bert_seed42: best KD step 3; best dev Macro-F1 0.5012; test Macro-F1(9) 0.388; synthetic rows 1824, overlap with test names 0
+  final_pgkd_bert_seed44: best KD step 11; best dev Macro-F1 0.5701; test Macro-F1(9) 0.407; synthetic rows 1920, overlap with test names 2
+  final_pgkd_bert_seed45: best KD step 4; best dev Macro-F1 0.5175; test Macro-F1(9) 0.420; synthetic rows 1920, overlap with test names 0
+  final_pgkd_bert_seed46: best KD step 15; best dev Macro-F1 0.5687; test Macro-F1(9) 0.452; synthetic rows 1920, overlap with test names 0
+  final_pgkd_bert_seed47: best KD step 7; best dev Macro-F1 0.566; test Macro-F1(9) 0.403; synthetic rows 1915, overlap with test names 0
+
+[10] Numbers quoted in the text
+  Qwen2.5-1.5B LoRA Macro-F1(9) = 0.5033 +- 0.0105; accuracy = 0.8196 +- 0.0042
+  Macro-F1(12): Qwen2.5-1.5B LoRA 0.3775, BERT-base 0.2837, difference 0.094
+  vs published BERT-base 0.243: Qwen2.5-1.5B LoRA +0.134, BERT-base +0.041
+  Qwen2.5-1.5B LoRA minus TF-IDF | logreg, Macro-F1(9): 0.048
+  unseen Macro-F1 of the encoders: DistilBERT 0.344, BERT-base 0.333, DeBERTa-v3-base (cw) 0.337, PGKD (BERT-base) 0.364

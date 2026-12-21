@@ -1,0 +1,96 @@
+============================================================
+Qwen2.5-1.5B + LoRA (selected on dev_split_s42/dev.jsonl by macro_f1) — EICD
+============================================================
+
+[CONFIG]
+  checkpoint    : Qwen/Qwen2.5-1.5B
+  seed          : 46
+  max_len       : 32
+  batch_size    : 16
+  grad_accum    : 1
+  epochs        : 5
+  lr            : 0.0005
+  weight_decay  : 0.01
+  inner_patience: 3
+  warmup_steps  : 222
+  lora_r        : 16
+  lora_alpha    : 32
+  lora_dropout  : 0.05
+  target_modules: ['q_proj', 'k_proj', 'v_proj', 'o_proj']
+  dtype         : torch.float32
+  device        : mps
+  total_params  : 1548109312
+  trainable_params: 4376576
+  train_seconds : 1246.1
+  test_infer_ms_per_item: 14.52
+  train_file    : dev_split_s42/train_sub.jsonl
+  dev_file      : dev_split_s42/dev.jsonl
+  model_selection: dev_macro_f1
+  best_val_loss : 1.2644
+  best_val_macro_f1: 0.5286
+
+[OVERALL ACCURACY]
+  accuracy    : 0.8188
+
+  macro F1    : 0.3755
+  weighted F1 : 0.8132
+
+[CLASSIFICATION REPORT]
+                                    precision    recall  f1-score   support
+
+                 Food and beverage       0.89      0.93      0.91      1860
+                         Groceries       0.65      0.64      0.64       409
+                    Transportation       0.56      0.61      0.58        38
+                          Shopping       0.64      0.53      0.58       165
+                     Entertainment       0.38      0.43      0.40         7
+Health, Wellness and Personal Care       0.67      0.39      0.49        51
+                           Housing       0.00      0.00      0.00         0
+                         Utilities       0.60      0.50      0.55         6
+                         Education       0.00      0.00      0.00         0
+                            Travel       0.00      0.00      0.00         0
+                         Financial       0.00      0.00      0.00         1
+                             Other       0.50      0.27      0.35        85
+
+                          accuracy                           0.82      2622
+                         macro avg       0.41      0.36      0.38      2622
+                      weighted avg       0.81      0.82      0.81      2622
+
+[CONFUSION MATRIX]
+                              Food and b  Groceries   Transporta  Shopping    Entertainm  Health, We  Housing     Utilities   Education   Travel      Financial   Other     
+Food and beverage             1726        89          10          21          2           0           0           0           0           0           1           11        
+Groceries                     125         261         0           15          0           4           0           0           0           0           2           2         
+Transportation                6           1           23          3           0           1           0           0           0           0           0           4         
+Shopping                      32          30          2           88          2           5           0           1           0           0           1           4         
+Entertainment                 2           1           0           0           3           0           0           1           0           0           0           0         
+Health, Wellness and Persona  7           14          1           8           0           20          0           0           0           0           0           1         
+Housing                       0           0           0           0           0           0           0           0           0           0           0           0         
+Utilities                     2           0           0           0           0           0           0           3           0           0           0           1         
+Education                     0           0           0           0           0           0           0           0           0           0           0           0         
+Travel                        0           0           0           0           0           0           0           0           0           0           0           0         
+Financial                     0           0           0           0           0           0           0           0           1           0           0           0         
+Other                         39          8           5           2           1           0           0           0           1           0           6           23        
+
+[DISTRIBUTION COMPARISON — TEST SET]
+Category                           True  Predicted
+--------------------------------------------------
+Food and beverage                  1860       1939
+Groceries                           409        404
+Transportation                       38         41
+Shopping                            165        137
+Entertainment                         7          8
+Health, Wellness and Personal Care       51         30
+Housing                               0          0
+Utilities                             6          5
+Education                             0          2
+Travel                                0          0
+Financial                             1         10
+Other                                85         46
+
+[MACRO F1 — ZERO-SUPPORT ADJUSTED]
+  macro F1 (all 12 categories)                 : 0.3755
+  macro F1 (9 categories, test support > 0)   : 0.5007
+  categories with 0 test support                    : 3
+
+[SEEN vs UNSEEN ITEM NAMES (relative to the training records used)]
+  seen  : n=  362  acc=0.9972  macro F1 (classes with support, k=6)=0.9910
+  unseen: n= 2260  acc=0.7903  macro F1 (classes with support, k=9)=0.4632

@@ -1,0 +1,405 @@
+{"item_name": "TRAD KY TOAST CARTE", "receipt_index": 5, "source_dataset": "CORD", "category": "Food and beverage"}
+{"item_name": "EGG TART", "receipt_index": 6, "source_dataset": "CORD", "category": "Food and beverage"}
+{"item_name": "REDBEAN BREAD", "receipt_index": 6, "source_dataset": "CORD", "category": "Food and beverage"}
+{"item_name": "[REG] BLACK SAKURA", "receipt_index": 8, "source_dataset": "CORD", "category": "Food and beverage"}
+{"item_name": "CINNAMON SUGAR", "receipt_index": 10, "source_dataset": "CORD", "category": "Groceries"}
+{"item_name": "BASO KUAH", "receipt_index": 13, "source_dataset": "CORD", "category": "Food and beverage"}
+{"item_name": "A.MINERAL GELAS", "receipt_index": 13, "source_dataset": "CORD", "category": "Groceries"}
+{"item_name": "Iced Tea", "receipt_index": 14, "source_dataset": "CORD", "category": "Food and beverage"}
+{"item_name": "Lemon Tea (L)", "receipt_index": 15, "source_dataset": "CORD", "category": "Food and beverage"}
+{"item_name": "Caramel Small", "receipt_index": 15, "source_dataset": "CORD", "category": "Food and beverage"}
+{"item_name": "ES TEH TAWAR", "receipt_index": 21, "source_dataset": "CORD", "category": "Food and beverage"}
+{"item_name": "[MD] SOFT STEAMED CHEESEC", "receipt_index": 22, "source_dataset": "CORD", "category": "Food and beverage"}
+{"item_name": "[MD] SOFT STEAMED CHOCOCA", "receipt_index": 22, "source_dataset": "CORD", "category": "Food and beverage"}
+{"item_name": "TWIST DONUT", "receipt_index": 23, "source_dataset": "CORD", "category": "Food and beverage"}
+{"item_name": "REDBEAN BREAD", "receipt_index": 23, "source_dataset": "CORD", "category": "Food and beverage"}
+{"item_name": "5001-Corn Flakes Cookies", "receipt_index": 24, "source_dataset": "CORD", "category": "Food and beverage"}
+{"item_name": "5003-Chokoreto Cookies", "receipt_index": 24, "source_dataset": "CORD", "category": "Food and beverage"}
+{"item_name": "6002-Plastic Bag Medium", "receipt_index": 24, "source_dataset": "CORD", "category": "Shopping"}
+{"item_name": "TWIST STRAWBERRY DONUT", "receipt_index": 25, "source_dataset": "CORD", "category": "Food and beverage"}
+{"item_name": "TLJ CROQUETTE", "receipt_index": 25, "source_dataset": "CORD", "category": "Food and beverage"}
+{"item_name": "POTATO PEPPER BAGEL", "receipt_index": 25, "source_dataset": "CORD", "category": "Groceries"}
+{"item_name": "Teh Tawar", "receipt_index": 26, "source_dataset": "CORD", "category": "Food and beverage"}
+{"item_name": "PKT AYAM", "receipt_index": 27, "source_dataset": "CORD", "category": "Food and beverage"}
+{"item_name": "GULAI OTAK", "receipt_index": 27, "source_dataset": "CORD", "category": "Food and beverage"}
+{"item_name": "SAMGYOPSAL", "receipt_index": 28, "source_dataset": "CORD", "category": "Food and beverage"}
+{"item_name": "SUL LUNG TANG", "receipt_index": 28, "source_dataset": "CORD", "category": "Food and beverage"}
+{"item_name": "MAKOLI", "receipt_index": 28, "source_dataset": "CORD", "category": "Food and beverage"}
+{"item_name": "COLD OCHA", "receipt_index": 29, "source_dataset": "CORD", "category": "Food and beverage"}
+{"item_name": "BCA PROMO", "receipt_index": 29, "source_dataset": "CORD", "category": "Other"}
+{"item_name": "SKEWERED SHUMAI", "receipt_index": 29, "source_dataset": "CORD", "category": "Food and beverage"}
+{"item_name": "SKEWERED TOFU ROLL", "receipt_index": 29, "source_dataset": "CORD", "category": "Food and beverage"}
+{"item_name": "EBI TEMPURA", "receipt_index": 29, "source_dataset": "CORD", "category": "Food and beverage"}
+{"item_name": "KITSUNE UDON (KIDS)", "receipt_index": 29, "source_dataset": "CORD", "category": "Food and beverage"}
+{"item_name": "SALMON PESTO", "receipt_index": 31, "source_dataset": "CORD", "category": "Food and beverage"}
+{"item_name": "SALMON PESTO", "receipt_index": 31, "source_dataset": "CORD", "category": "Food and beverage"}
+{"item_name": "THAI ICED GREEN TEA", "receipt_index": 32, "source_dataset": "CORD", "category": "Food and beverage"}
+{"item_name": "HOT TUNA", "receipt_index": 33, "source_dataset": "CORD", "category": "Food and beverage"}
+{"item_name": "HOT TUNA", "receipt_index": 33, "source_dataset": "CORD", "category": "Food and beverage"}
+{"item_name": "TWIST DONUT", "receipt_index": 35, "source_dataset": "CORD", "category": "Food and beverage"}
+{"item_name": "BANANA DONUT", "receipt_index": 35, "source_dataset": "CORD", "category": "Food and beverage"}
+{"item_name": "FRANKFRUT SAUSAGE ROLL", "receipt_index": 35, "source_dataset": "CORD", "category": "Food and beverage"}
+{"item_name": "XXL Crispy Chicken", "receipt_index": 36, "source_dataset": "CORD", "category": "Food and beverage"}
+{"item_name": "Popcorn Salt (S)", "receipt_index": 37, "source_dataset": "CORD", "category": "Food and beverage"}
+{"item_name": "Mineral Water", "receipt_index": 41, "source_dataset": "CORD", "category": "Groceries"}
+{"item_name": "Mineral Water", "receipt_index": 41, "source_dataset": "CORD", "category": "Groceries"}
+{"item_name": "Cheese Tart", "receipt_index": 43, "source_dataset": "CORD", "category": "Food and beverage"}
+{"item_name": "Combo 1", "receipt_index": 44, "source_dataset": "CORD", "category": "Food and beverage"}
+{"item_name": "Lemon Tea (L).", "receipt_index": 45, "source_dataset": "CORD", "category": "Food and beverage"}
+{"item_name": "THAI ICED TEA", "receipt_index": 52, "source_dataset": "CORD", "category": "Food and beverage"}
+{"item_name": "THAI ICED TEA", "receipt_index": 52, "source_dataset": "CORD", "category": "Food and beverage"}
+{"item_name": "Mineral Water", "receipt_index": 53, "source_dataset": "CORD", "category": "Groceries"}
+{"item_name": "ROYAL CHEESE TART", "receipt_index": 55, "source_dataset": "CORD", "category": "Food and beverage"}
+{"item_name": "AIR MINERAL", "receipt_index": 56, "source_dataset": "CORD", "category": "Food and beverage"}
+{"item_name": "ICED TT", "receipt_index": 57, "source_dataset": "CORD", "category": "Food and beverage"}
+{"item_name": "Tea", "receipt_index": 59, "source_dataset": "CORD", "category": "Food and beverage"}
+{"item_name": "Nasi Putih", "receipt_index": 59, "source_dataset": "CORD", "category": "Food and beverage"}
+{"item_name": "AREM - AREM", "receipt_index": 61, "source_dataset": "CORD", "category": "Food and beverage"}
+{"item_name": "LEMPER", "receipt_index": 61, "source_dataset": "CORD", "category": "Food and beverage"}
+{"item_name": "MIKA SEDANG", "receipt_index": 61, "source_dataset": "CORD", "category": "Shopping"}
+{"item_name": "PLASTIK KECIL", "receipt_index": 61, "source_dataset": "CORD", "category": "Shopping"}
+{"item_name": "TEH KOTAK", "receipt_index": 61, "source_dataset": "CORD", "category": "Food and beverage"}
+{"item_name": "Combo 2", "receipt_index": 62, "source_dataset": "CORD", "category": "Food and beverage"}
+{"item_name": "PLASTIK 25", "receipt_index": 66, "source_dataset": "CORD", "category": "Shopping"}
+{"item_name": "CHEESE JOHN", "receipt_index": 67, "source_dataset": "CORD", "category": "Food and beverage"}
+{"item_name": "ICED TT", "receipt_index": 68, "source_dataset": "CORD", "category": "Food and beverage"}
+{"item_name": "[MD] SOFT MORNING ROLL", "receipt_index": 69, "source_dataset": "CORD", "category": "Food and beverage"}
+{"item_name": "REAL HONEY PANCAKE BREAD", "receipt_index": 69, "source_dataset": "CORD", "category": "Food and beverage"}
+{"item_name": "CUSTARD BRIOCHE", "receipt_index": 69, "source_dataset": "CORD", "category": "Food and beverage"}
+{"item_name": "UDANG RE", "receipt_index": 70, "source_dataset": "CORD", "category": "Food and beverage"}
+{"item_name": "AYM GR JUN NJAN", "receipt_index": 70, "source_dataset": "CORD", "category": "Food and beverage"}
+{"item_name": "SAPO TH SEAFOOD", "receipt_index": 70, "source_dataset": "CORD", "category": "Food and beverage"}
+{"item_name": "POCAI 3", "receipt_index": 70, "source_dataset": "CORD", "category": "Food and beverage"}
+{"item_name": "GURAME FILLET M", "receipt_index": 70, "source_dataset": "CORD", "category": "Food and beverage"}
+{"item_name": "BIHUN GORENG JJ", "receipt_index": 70, "source_dataset": "CORD", "category": "Food and beverage"}
+{"item_name": "ICED TEA", "receipt_index": 70, "source_dataset": "CORD", "category": "Food and beverage"}
+{"item_name": "NASI PUTIH", "receipt_index": 70, "source_dataset": "CORD", "category": "Food and beverage"}
+{"item_name": "1001-Choco Bun", "receipt_index": 73, "source_dataset": "CORD", "category": "Food and beverage"}
+{"item_name": "6001-Plastic Bag Small", "receipt_index": 73, "source_dataset": "CORD", "category": "Shopping"}
+{"item_name": "BLACKCURRANT", "receipt_index": 74, "source_dataset": "CORD", "category": "Food and beverage"}
+{"item_name": "SPRITE", "receipt_index": 74, "source_dataset": "CORD", "category": "Food and beverage"}
+{"item_name": "DINE FOR 2", "receipt_index": 74, "source_dataset": "CORD", "category": "Food and beverage"}
+{"item_name": "CHOCO PUFF", "receipt_index": 75, "source_dataset": "CORD", "category": "Food and beverage"}
+{"item_name": "CREAMY BEEF CLS FTC", "receipt_index": 75, "source_dataset": "CORD", "category": "Food and beverage"}
+{"item_name": "NEW ORIENTAL CHK RICE", "receipt_index": 75, "source_dataset": "CORD", "category": "Food and beverage"}
+{"item_name": "LIPTON PITCHER", "receipt_index": 75, "source_dataset": "CORD", "category": "Food and beverage"}
+{"item_name": "SC/P SUPER SUPREME", "receipt_index": 75, "source_dataset": "CORD", "category": "Food and beverage"}
+{"item_name": "CB/P BLACK PEPP BEEF", "receipt_index": 75, "source_dataset": "CORD", "category": "Food and beverage"}
+{"item_name": "BASO TAHU", "receipt_index": 76, "source_dataset": "CORD", "category": "Food and beverage"}
+{"item_name": "NASI PUTIH", "receipt_index": 76, "source_dataset": "CORD", "category": "Food and beverage"}
+{"item_name": "BASO TAHU", "receipt_index": 76, "source_dataset": "CORD", "category": "Food and beverage"}
+{"item_name": "NASI PUTIH", "receipt_index": 76, "source_dataset": "CORD", "category": "Food and beverage"}
+{"item_name": "TRIPPLE CHEESE", "receipt_index": 77, "source_dataset": "CORD", "category": "Food and beverage"}
+{"item_name": "Lemon Tea (L)", "receipt_index": 78, "source_dataset": "CORD", "category": "Food and beverage"}
+{"item_name": "1001-Choco Bun", "receipt_index": 79, "source_dataset": "CORD", "category": "Food and beverage"}
+{"item_name": "6001-Plastic Bag Small", "receipt_index": 79, "source_dataset": "CORD", "category": "Shopping"}
+{"item_name": "Viet Milk Coffee", "receipt_index": 80, "source_dataset": "CORD", "category": "Food and beverage"}
+{"item_name": "3002-Kyoto Choco Mochi", "receipt_index": 81, "source_dataset": "CORD", "category": "Food and beverage"}
+{"item_name": "1001-Choco Bun", "receipt_index": 81, "source_dataset": "CORD", "category": "Food and beverage"}
+{"item_name": "6001-Plastic Bag Small", "receipt_index": 81, "source_dataset": "CORD", "category": "Shopping"}
+{"item_name": "COOKIES AND CREAM", "receipt_index": 83, "source_dataset": "CORD", "category": "Food and beverage"}
+{"item_name": "Kroket", "receipt_index": 84, "source_dataset": "CORD", "category": "Food and beverage"}
+{"item_name": "Arem Arem", "receipt_index": 84, "source_dataset": "CORD", "category": "Food and beverage"}
+{"item_name": "Nasi Putih", "receipt_index": 85, "source_dataset": "CORD", "category": "Food and beverage"}
+{"item_name": "Ayam Pop", "receipt_index": 85, "source_dataset": "CORD", "category": "Food and beverage"}
+{"item_name": "Es Batu", "receipt_index": 85, "source_dataset": "CORD", "category": "Food and beverage"}
+{"item_name": "Cheezemania", "receipt_index": 86, "source_dataset": "CORD", "category": "Food and beverage"}
+{"item_name": "Mamamia", "receipt_index": 86, "source_dataset": "CORD", "category": "Food and beverage"}
+{"item_name": "STIX ECLAIRS", "receipt_index": 88, "source_dataset": "CORD", "category": "Food and beverage"}
+{"item_name": "ALMOND CREAM CHEESE", "receipt_index": 88, "source_dataset": "CORD", "category": "Food and beverage"}
+{"item_name": "XXL Crispy Chicken", "receipt_index": 89, "source_dataset": "CORD", "category": "Food and beverage"}
+{"item_name": "CIRENG PANDAWA", "receipt_index": 90, "source_dataset": "CORD", "category": "Food and beverage"}
+{"item_name": "- TICKET CP", "receipt_index": 92, "source_dataset": "CORD", "category": "Transportation"}
+{"item_name": "THAI ICED TEA (L)", "receipt_index": 93, "source_dataset": "CORD", "category": "Food and beverage"}
+{"item_name": "TAHU GORENG", "receipt_index": 94, "source_dataset": "CORD", "category": "Food and beverage"}
+{"item_name": "TEA", "receipt_index": 94, "source_dataset": "CORD", "category": "Food and beverage"}
+{"item_name": "BASO TAHU", "receipt_index": 95, "source_dataset": "CORD", "category": "Food and beverage"}
+{"item_name": "ES JERUK", "receipt_index": 95, "source_dataset": "CORD", "category": "Food and beverage"}
+{"item_name": "BBQ Chicken", "receipt_index": 96, "source_dataset": "CORD", "category": "Food and beverage"}
+{"item_name": "EARL GREY MILK TEA", "receipt_index": 98, "source_dataset": "CORD", "category": "Food and beverage"}
+{"item_name": "FL-Xmas 30 Off", "receipt_index": 99, "source_dataset": "CORD", "category": "Other"}
+{"item_name": "REGULARCA", "receipt_index": 2, "source_dataset": "wildreceipt", "category": "Transportation"}
+{"item_name": "BROCCOLI", "receipt_index": 6, "source_dataset": "wildreceipt", "category": "Groceries"}
+{"item_name": "CUCUMBERS", "receipt_index": 6, "source_dataset": "wildreceipt", "category": "Groceries"}
+{"item_name": "BANANAS", "receipt_index": 6, "source_dataset": "wildreceipt", "category": "Groceries"}
+{"item_name": "Coke", "receipt_index": 8, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "Coke", "receipt_index": 8, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "VeggieBurger", "receipt_index": 9, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "Mojito", "receipt_index": 10, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "CAPPUCCINO", "receipt_index": 15, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "COCACOLA", "receipt_index": 18, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "HOTTEA", "receipt_index": 21, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "Tomato", "receipt_index": 24, "source_dataset": "wildreceipt", "category": "Groceries"}
+{"item_name": "NESTLEWATER", "receipt_index": 25, "source_dataset": "wildreceipt", "category": "Groceries"}
+{"item_name": "Ocha", "receipt_index": 29, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "DietCoke", "receipt_index": 35, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "IcedTea", "receipt_index": 35, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "Mojito", "receipt_index": 37, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "GambasAjillo", "receipt_index": 39, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "Mushrooms", "receipt_index": 39, "source_dataset": "wildreceipt", "category": "Groceries"}
+{"item_name": "CORONA", "receipt_index": 42, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "MINERALWATER", "receipt_index": 42, "source_dataset": "wildreceipt", "category": "Groceries"}
+{"item_name": "Hot", "receipt_index": 43, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "COPERTO", "receipt_index": 44, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "ACQUA", "receipt_index": 44, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "Coffee", "receipt_index": 45, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "HotTea", "receipt_index": 45, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "FriesMD", "receipt_index": 47, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "SWEETLASSI", "receipt_index": 49, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "Evian", "receipt_index": 51, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "BeefRendang", "receipt_index": 51, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "REGULAR", "receipt_index": 52, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "Pepsi", "receipt_index": 54, "source_dataset": "wildreceipt", "category": "Groceries"}
+{"item_name": "Prepay:Bronze", "receipt_index": 56, "source_dataset": "wildreceipt", "category": "Other"}
+{"item_name": "AIRMILES", "receipt_index": 56, "source_dataset": "wildreceipt", "category": "Other"}
+{"item_name": "POUTINE", "receipt_index": 57, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "Medium", "receipt_index": 58, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "Medium", "receipt_index": 58, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "fountainsoda", "receipt_index": 58, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "grapes", "receipt_index": 59, "source_dataset": "wildreceipt", "category": "Groceries"}
+{"item_name": "LavaCake", "receipt_index": 62, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "ApplePie", "receipt_index": 62, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "ChocolateChipCooki", "receipt_index": 62, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "Cappuccino", "receipt_index": 63, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "Fry", "receipt_index": 65, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "Gurken", "receipt_index": 69, "source_dataset": "wildreceipt", "category": "Groceries"}
+{"item_name": "BAKINGSODA", "receipt_index": 73, "source_dataset": "wildreceipt", "category": "Groceries"}
+{"item_name": "BAKINGPOWDER", "receipt_index": 73, "source_dataset": "wildreceipt", "category": "Groceries"}
+{"item_name": "NAPPIES", "receipt_index": 79, "source_dataset": "wildreceipt", "category": "Health, Wellness and Personal Care"}
+{"item_name": "NAPPIES", "receipt_index": 79, "source_dataset": "wildreceipt", "category": "Health, Wellness and Personal Care"}
+{"item_name": "NAPPIES", "receipt_index": 79, "source_dataset": "wildreceipt", "category": "Health, Wellness and Personal Care"}
+{"item_name": "Pepsi", "receipt_index": 89, "source_dataset": "wildreceipt", "category": "Groceries"}
+{"item_name": "Orange", "receipt_index": 89, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "OnionRings", "receipt_index": 96, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "Coffee", "receipt_index": 102, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "IcedTea", "receipt_index": 105, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "CocaCola", "receipt_index": 106, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "YELLOWONIONS", "receipt_index": 107, "source_dataset": "wildreceipt", "category": "Groceries"}
+{"item_name": "Water", "receipt_index": 110, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "HOUSESALAD", "receipt_index": 111, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "DIETCOKE", "receipt_index": 116, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "SoftDrink", "receipt_index": 118, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "IceTea", "receipt_index": 118, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "Sapporo", "receipt_index": 118, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "CafeCortado", "receipt_index": 120, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "SOFTDRINKS", "receipt_index": 128, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "RAVIOLI", "receipt_index": 128, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "SOFTDRINKS", "receipt_index": 128, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "Edamame", "receipt_index": 131, "source_dataset": "wildreceipt", "category": "Groceries"}
+{"item_name": "PILAURICE", "receipt_index": 133, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "ROSEBOUQUET", "receipt_index": 138, "source_dataset": "wildreceipt", "category": "Shopping"}
+{"item_name": "ICECREAM", "receipt_index": 140, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "COCACOLA", "receipt_index": 140, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "COCACOLA", "receipt_index": 140, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "ORANGECKN", "receipt_index": 142, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "ORANGECKN", "receipt_index": 142, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "ORANGECKN", "receipt_index": 142, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "ORANGECKN", "receipt_index": 142, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "WHITERICE", "receipt_index": 142, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "ORANGECKN", "receipt_index": 142, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "ORANGECKN", "receipt_index": 142, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "FRIEDRICE", "receipt_index": 143, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "ORANGECKN", "receipt_index": 143, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "GRILLTERIYAKICKN", "receipt_index": 143, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "Hot", "receipt_index": 146, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "Stella", "receipt_index": 152, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "AGUA", "receipt_index": 165, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "HalfChicken", "receipt_index": 166, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "BANANAS", "receipt_index": 171, "source_dataset": "wildreceipt", "category": "Groceries"}
+{"item_name": "AppleJuice", "receipt_index": 172, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "HotTea", "receipt_index": 172, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "MineralWater", "receipt_index": 172, "source_dataset": "wildreceipt", "category": "Groceries"}
+{"item_name": "Cappuccino", "receipt_index": 181, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "SOFTDRINKS", "receipt_index": 184, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "GarlicNaan", "receipt_index": 188, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "ChickenTikka", "receipt_index": 188, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "Chickentikka", "receipt_index": 189, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "GarlicNaan", "receipt_index": 189, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "ALMEJASMARINERA", "receipt_index": 198, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "COCALIGHT", "receipt_index": 199, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "DietCoke", "receipt_index": 203, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "Rainbowroll", "receipt_index": 209, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "beef", "receipt_index": 209, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "Mustard", "receipt_index": 210, "source_dataset": "wildreceipt", "category": "Groceries"}
+{"item_name": "Bacon", "receipt_index": 210, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "COPERTO", "receipt_index": 212, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "FF", "receipt_index": 213, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "IcedTea", "receipt_index": 215, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "DietCoke", "receipt_index": 215, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "FriedRice", "receipt_index": 219, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "Corona", "receipt_index": 219, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "S&PCalamari", "receipt_index": 219, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "RainbowRoll", "receipt_index": 219, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "FF", "receipt_index": 222, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "FilterCoffee", "receipt_index": 223, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "Fishtacos", "receipt_index": 226, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "HOT", "receipt_index": 228, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "HOT", "receipt_index": 228, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "MASH", "receipt_index": 228, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "COFFEE", "receipt_index": 229, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "WATER", "receipt_index": 229, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "FRIES", "receipt_index": 229, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "COFFEE", "receipt_index": 229, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "WATER", "receipt_index": 229, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "SPLASH-30YEARNDWN", "receipt_index": 230, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "WATER", "receipt_index": 235, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "SUPERWASH", "receipt_index": 237, "source_dataset": "wildreceipt", "category": "Transportation"}
+{"item_name": "Coke", "receipt_index": 245, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "CANDY", "receipt_index": 246, "source_dataset": "wildreceipt", "category": "Groceries"}
+{"item_name": "TEA", "receipt_index": 251, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "Carbonara", "receipt_index": 252, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "NoTomato", "receipt_index": 260, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "Chips", "receipt_index": 260, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "Chips", "receipt_index": 260, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "ICEDTEA", "receipt_index": 261, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "LEMONADE", "receipt_index": 261, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "FrenchFries", "receipt_index": 264, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "BACON", "receipt_index": 264, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "FRIES", "receipt_index": 264, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "HotTea", "receipt_index": 264, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "LAMBSHANK", "receipt_index": 265, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "SALMON", "receipt_index": 265, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "SOUP", "receipt_index": 268, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "MISCFOOD", "receipt_index": 268, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "BANANAS", "receipt_index": 277, "source_dataset": "wildreceipt", "category": "Groceries"}
+{"item_name": "BANANAS", "receipt_index": 279, "source_dataset": "wildreceipt", "category": "Groceries"}
+{"item_name": "BANANAS", "receipt_index": 280, "source_dataset": "wildreceipt", "category": "Groceries"}
+{"item_name": "MERCHANDISE", "receipt_index": 281, "source_dataset": "wildreceipt", "category": "Shopping"}
+{"item_name": "SPECIAL", "receipt_index": 282, "source_dataset": "wildreceipt", "category": "Other"}
+{"item_name": "SPECIAL", "receipt_index": 282, "source_dataset": "wildreceipt", "category": "Other"}
+{"item_name": "Edamame", "receipt_index": 283, "source_dataset": "wildreceipt", "category": "Groceries"}
+{"item_name": "Edamame", "receipt_index": 284, "source_dataset": "wildreceipt", "category": "Groceries"}
+{"item_name": "Edamame", "receipt_index": 285, "source_dataset": "wildreceipt", "category": "Groceries"}
+{"item_name": "HEINEKEN", "receipt_index": 286, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "SOURS", "receipt_index": 286, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "SEABREEZE", "receipt_index": 286, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "PEACHSCHNAPS", "receipt_index": 286, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "F.ORANGEJUICE", "receipt_index": 286, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "NOTHING", "receipt_index": 286, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "Meal-SpcySand", "receipt_index": 287, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "SpcySand", "receipt_index": 287, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "FriesMD", "receipt_index": 287, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "SwtTeaMD", "receipt_index": 287, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "SwtTeaLG", "receipt_index": 288, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "FriesMD", "receipt_index": 288, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "SpcySand", "receipt_index": 288, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "Meal-SpcySand", "receipt_index": 288, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "Stella", "receipt_index": 291, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "OolongTea", "receipt_index": 296, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "OolongTea", "receipt_index": 297, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "Mojito", "receipt_index": 300, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "Peroni", "receipt_index": 300, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "BottleWater", "receipt_index": 300, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "FullService", "receipt_index": 302, "source_dataset": "wildreceipt", "category": "Transportation"}
+{"item_name": "ROOTBEER", "receipt_index": 305, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "ORANGE", "receipt_index": 305, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "Coke", "receipt_index": 307, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "ChocolateShake", "receipt_index": 307, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "Fries", "receipt_index": 307, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "Fries", "receipt_index": 307, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "EspressoMacchiato", "receipt_index": 312, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "EspressoMacchiato", "receipt_index": 312, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "Duvel", "receipt_index": 312, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "Duvel", "receipt_index": 312, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "AGUA", "receipt_index": 314, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "LimeJuice", "receipt_index": 317, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "ICEDLEMONTEA", "receipt_index": 318, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "FRENCHFRIES", "receipt_index": 318, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "FRENCHFRIES", "receipt_index": 318, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "DietCoke", "receipt_index": 322, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "MineralWater", "receipt_index": 329, "source_dataset": "wildreceipt", "category": "Groceries"}
+{"item_name": "FullPlatter-E", "receipt_index": 331, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "1/2-LH", "receipt_index": 331, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "1/2-LH", "receipt_index": 331, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "Corn(R)KV-EC", "receipt_index": 331, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "Corn(R)KV-EC", "receipt_index": 331, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "Coleslaw(R)-EC", "receipt_index": 331, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "Soda", "receipt_index": 332, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "FLATWHITE", "receipt_index": 334, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "SPATCHCOCK", "receipt_index": 334, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "FRESHORANGEJUICE", "receipt_index": 336, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "DIETCOKE", "receipt_index": 342, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "Reuben", "receipt_index": 344, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "Fries", "receipt_index": 344, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "ChickenWings", "receipt_index": 348, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "Coca-Cola", "receipt_index": 349, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "COFFEE", "receipt_index": 364, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "Platter", "receipt_index": 372, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "FILTERCOFFEE", "receipt_index": 374, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "CAESARSALAD", "receipt_index": 375, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "Bitterballen", "receipt_index": 377, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "DeliveryCharge", "receipt_index": 379, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "FriedPickles", "receipt_index": 381, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "Guacamole", "receipt_index": 386, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "ChickenBurrito", "receipt_index": 387, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "Guacamole", "receipt_index": 387, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "Chips&Guac", "receipt_index": 387, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "EggsBenedict", "receipt_index": 388, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "FRENCHFRIES", "receipt_index": 394, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "Cappuccino", "receipt_index": 396, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "BREADPUDDING", "receipt_index": 397, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "CRABCAKE", "receipt_index": 397, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "DUCK", "receipt_index": 397, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "GREYGOOSE", "receipt_index": 397, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "Dbl-Dbl", "receipt_index": 398, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "Fry", "receipt_index": 398, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "SOFTDRINK", "receipt_index": 399, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "SOFTDRINK", "receipt_index": 399, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "LEMONADE", "receipt_index": 400, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "GELATO", "receipt_index": 401, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "SORBET", "receipt_index": 401, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "Avocado", "receipt_index": 404, "source_dataset": "wildreceipt", "category": "Groceries"}
+{"item_name": "Chips", "receipt_index": 404, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "CheddarCheese", "receipt_index": 404, "source_dataset": "wildreceipt", "category": "Groceries"}
+{"item_name": "Chips", "receipt_index": 404, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "WHITERICE", "receipt_index": 406, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "Medium", "receipt_index": 409, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "SoftDrink", "receipt_index": 409, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "UNLEADED", "receipt_index": 410, "source_dataset": "wildreceipt", "category": "Transportation"}
+{"item_name": "REGULAR", "receipt_index": 410, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "UNLEADED", "receipt_index": 411, "source_dataset": "wildreceipt", "category": "Transportation"}
+{"item_name": "REGULAR", "receipt_index": 411, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "PRODUCT:UNLD", "receipt_index": 412, "source_dataset": "wildreceipt", "category": "Transportation"}
+{"item_name": "Coke", "receipt_index": 413, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "Rice", "receipt_index": 414, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "Ocha", "receipt_index": 415, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "Pickles", "receipt_index": 417, "source_dataset": "wildreceipt", "category": "Groceries"}
+{"item_name": "Lettuce", "receipt_index": 417, "source_dataset": "wildreceipt", "category": "Groceries"}
+{"item_name": "Mayo", "receipt_index": 417, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "GambasalAjillo", "receipt_index": 422, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "Flan", "receipt_index": 422, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "StillWater", "receipt_index": 423, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "DIETCOKE", "receipt_index": 424, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "Pepsi", "receipt_index": 425, "source_dataset": "wildreceipt", "category": "Groceries"}
+{"item_name": "GarlicBread", "receipt_index": 430, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "BreadPudding", "receipt_index": 432, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "Tea", "receipt_index": 434, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "Tea", "receipt_index": 434, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "BANANAS", "receipt_index": 441, "source_dataset": "wildreceipt", "category": "Groceries"}
+{"item_name": "softdrink", "receipt_index": 442, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "softdrink", "receipt_index": 442, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "BANANAS", "receipt_index": 443, "source_dataset": "wildreceipt", "category": "Groceries"}
+{"item_name": "WATER", "receipt_index": 445, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "CheddarCheese", "receipt_index": 446, "source_dataset": "wildreceipt", "category": "Groceries"}
+{"item_name": "UNLD", "receipt_index": 448, "source_dataset": "wildreceipt", "category": "Transportation"}
+{"item_name": "ChickenVindaloo", "receipt_index": 449, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "GarlicNaan", "receipt_index": 449, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "Cheesecake", "receipt_index": 450, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "ADDMUSH", "receipt_index": 454, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "SODA", "receipt_index": 454, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "FountainDrink", "receipt_index": 456, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "FountainDrink", "receipt_index": 456, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "CocaCola", "receipt_index": 459, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "PatatasBravas", "receipt_index": 459, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "ParcelPost", "receipt_index": 461, "source_dataset": "wildreceipt", "category": "Utilities"}
+{"item_name": "STEAMRICE", "receipt_index": 462, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "Hot", "receipt_index": 463, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "Hot", "receipt_index": 463, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "CHOWMEIN-1/2", "receipt_index": 464, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "CHOWMEIN-1/2", "receipt_index": 464, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "KUNGPAOCKN", "receipt_index": 464, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "ORANGECKN", "receipt_index": 464, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "OPENFOOD", "receipt_index": 467, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "FISHANDCHIPS", "receipt_index": 471, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "FISHTACOS", "receipt_index": 471, "source_dataset": "wildreceipt", "category": "Food and beverage"}
+{"item_name": "Tiramisu", "receipt_index": 471, "source_dataset": "wildreceipt", "category": "Food and beverage"}

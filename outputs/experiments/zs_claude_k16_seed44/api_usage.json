@@ -1,0 +1,13 @@
+{
+  "model": "claude-sonnet-5",
+  "max_tokens": 1024,
+  "tokens": {
+    "in": 45314,
+    "cache_write": 1868,
+    "cache_read": 4896028,
+    "out": 94283,
+    "thinking": 75483
+  },
+  "stopped_at_max_tokens": 0,
+  "n_items": 2622
+}
